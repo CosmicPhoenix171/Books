@@ -2,19 +2,36 @@
   "1": {
     "audio": "chapter-1.mp3",
     "timings": "chapter-1.json",
-    "duration": 2363.52,
-    "voice": "af_heart"
+    "duration": 2359.44,
+    "voice": "af_heart",
+    "source_sha256": "1a24250ad1d331fb26740ffcb4c978f3aa1c3afd2a0f213cd6b9f59f167a0ae0"
   },
   "2": {
     "audio": "chapter-2.mp3",
     "timings": "chapter-2.json",
-    "duration": 1793.19,
-    "voice": "af_heart"
+    "duration": 1818.045,
+    "voice": "af_heart",
+    "source_sha256": "8bd24ca0d921d49573fb0acc33bd451180b56123bb958f97680429b268d308c9"
   },
   "3": {
     "audio": "chapter-3.mp3",
     "timings": "chapter-3.json",
-    "duration": 1517.03,
-    "voice": "af_heart"
+    "duration": 1620.605,
+    "voice": "af_heart",
+    "source_sha256": "85d8aa5ae50dd6d9fa81d5775389031c9a5b2d8acdf382791ddaf952d43200a1"
+  },
+  "4": {
+    "audio": "chapter-4.mp3",
+    "timings": "chapter-4.json",
+    "duration": 1884.395,
+    "voice": "af_heart",
+    "source_sha256": "3ad330d8058ebf942e8be732f350cd84fa7b5fa638b10aedabaa50383405cd88"
+  },
+  "5": {
+    "audio": "chapter-5.mp3",
+    "timings": "chapter-5.json",
+    "duration": 2244.3,
+    "voice": "af_heart",
+    "source_sha256": "71e53911deabdbfe30cf355e106c7fa98e9ee5a128fb3005ea54d6e8a334cfe5"
   }
 }

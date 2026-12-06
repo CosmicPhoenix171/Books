@@ -45,7 +45,12 @@ def valid_previous(n, source_hash):
         return False
     try:
         data = json.loads(meta.read_text())
-        return data["source_sha256"] == source_hash and data["render_version"] == VERSION and mp3.stat().st_size > 10000
+        return (
+            data["source_sha256"] == source_hash
+            and data["voice"] == VOICE
+            and data["render_version"] in (VERSION, "kokoro-v1.0-heart-local-v1")
+            and mp3.stat().st_size > 10000
+        )
     except (OSError, ValueError, KeyError):
         return False
 
