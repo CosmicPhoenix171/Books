@@ -33,9 +33,7 @@ title: "Journey Through Worlds"
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/accidental-reaper/' | relative_url }}">The Accidental Reaper</a></h3><p>A cosmic paperwork mistake turns a college graduate into the afterlife’s newest employee.</p><a class="card-link" href="{{ '/accidental-reaper/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="development" data-search="G++ Fantasy · Science fiction A hobby programmer discovers a language capable of interacting with reality itself.">
-  <a class="book-cover" href="{{ '/g-plus-plus/' | relative_url }}" aria-label="Explore G++" style="--cover-bg:#142e37;--cover-ink:#9cf5e5">
-    <span class="cover-index">SV / 04</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 28 14 50l22 22m28-44 22 22-22 22M57 20 43 80"/><path d="M10 13h80v74H10z" opacity=".45"/></svg><span class="cover-label">Fantasy</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/g-plus-plus/' | relative_url }}" aria-label="Explore G++"><img src="{{ '/assets/covers/g-plus-plus.webp' | relative_url }}" alt="G++ book cover showing a programmer discovering a mysterious reality-tracking interface" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>5 chapters planned</div><h3><a href="{{ '/g-plus-plus/' | relative_url }}">G++</a></h3><p>A hobby programmer discovers a language capable of interacting with reality itself.</p><a class="card-link" href="{{ '/g-plus-plus/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="development" data-search="The Mortal Game Dark fantasy · Romance A goddess’s forbidden love condemns a mortal to a deadly competition for godhood.">
