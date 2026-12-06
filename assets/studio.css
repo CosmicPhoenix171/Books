@@ -34,3 +34,9 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:c
  .note-actions .btn{min-height:44px}
 }
 @media(max-height:460px) and (orientation:landscape){.playback-dock{display:flex;gap:8px}.dock-caption{flex:1}.dock-actions{width:auto}.dock-play{min-width:90px}}
+
+/* Official Still Operational portrait cover. */
+.studio-book-intro{display:grid;grid-template-columns:minmax(140px,200px) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,32px)}
+.studio-book-cover{display:block;width:100%;height:auto;max-width:200px;border:1px solid var(--edge);border-radius:10px;aspect-ratio:2/3;object-fit:contain}
+.studio-book-copy{min-width:0}.studio-book-copy h1{overflow-wrap:break-word}
+@media(max-width:700px){.studio-book-intro{grid-template-columns:minmax(0,1fr);gap:18px}.studio-book-cover{width:min(62vw,220px);max-width:100%;margin-inline:auto}}

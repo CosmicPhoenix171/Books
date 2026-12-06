@@ -23,9 +23,7 @@ title: "Journey Through Worlds"
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>4 chapters</div><h3><a href="{{ '/phoenix-rising/' | relative_url }}">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="{{ '/phoenix-rising/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Still Operational Military sci-fi A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.">
-  <a class="book-cover" href="{{ '/still-operational/' | relative_url }}" aria-label="Explore Still Operational" style="--cover-bg:#263142;--cover-ink:#dce4ec">
-    <span class="cover-index">SV / 02</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M28 22h44l8 20-11 17H31L20 42Zm4 37-9 17v14h16l7-31m22 0 9 17v14H61l-7-31M20 35 8 40v25h12m60-30 12 5v25H80M40 34h20v10H40z"/></svg><span class="cover-label">Military sci-fi</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/still-operational/' | relative_url }}" aria-label="Explore Still Operational"><img src="{{ '/assets/covers/still-operational.webp' | relative_url }}" alt="Still Operational cover showing the eight young mech pilots together in front of their combat mech" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>3 chapters</div><h3><a href="{{ '/still-operational/' | relative_url }}">Still Operational</a></h3><p>A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.</p><a class="card-link" href="{{ '/still-operational/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="development" data-search="The Accidental Reaper Supernatural fantasy A cosmic paperwork mistake turns a college graduate into the afterlife’s newest employee.">
