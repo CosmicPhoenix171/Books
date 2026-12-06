@@ -49,9 +49,7 @@ title: "Journey Through Worlds"
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/how-to-become-a-supervillain/' | relative_url }}">How to Become a Supervillain</a></h3><p>A man who loses everything begins to question whether justice ever existed.</p><a class="card-link" href="{{ '/how-to-become-a-supervillain/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="SCP-5437 Anomalous fiction An anomalous entity whose romantic attachments can alter the behavior of those around her.">
-  <a class="book-cover" href="{{ '/scp-5437/' | relative_url }}" aria-label="Explore SCP-5437" style="--cover-bg:#242b35;--cover-ink:#c8d3e3">
-    <span class="cover-index">SV / 07</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="34"/><path d="M50 14v17M81 68l-15-8M19 68l15-8"/><path d="M50 31 33 60h34Z"/><circle cx="50" cy="50" r="4"/></svg><span class="cover-label">Anomalous fiction</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/scp-5437/' | relative_url }}" aria-label="Explore SCP-5437"><img src="{{ '/assets/covers/scp-5437.webp' | relative_url }}" alt="SCP-5437 classified Foundation case file cover, marked Euclid, with a portrait of the subject and redacted containment records" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>Dossier</div><h3><a href="{{ '/scp-5437/' | relative_url }}">SCP-5437</a></h3><p>An anomalous entity whose romantic attachments can alter the behavior of those around her.</p><a class="card-link" href="{{ '/scp-5437/' | relative_url }}">Read dossier <span aria-hidden="true">↗</span></a></div>
 </article>
 </div>
