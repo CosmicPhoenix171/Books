@@ -18,7 +18,7 @@ let recordedCues=[],recordedAudio=$('studioAudio'),recordedReady=false,recordedA
 const norm=s=>String(s).replace(/…/g,'...').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').trim();
 const supported='speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const split=t=>t.match(/[^.!?…]+(?:[.!?…]+[”"’']?|$)/g)?.filter(x=>x.trim())||[t];
+const split=t=>{const matches=t.match(/[^.!?…]*[.!?…]+[”"’']?|[^.!?…]+$/g)||[t];const out=[];let leading='';for(const part of matches){if(part.trim()){out.push(leading+part);leading=''}else if(out.length)out[out.length-1]+=part;else leading+=part}if(leading&&out.length)out[out.length-1]+=leading;return out.length?out:[t]};
 function scrollToIndex(i){const el=document.querySelector('[data-i="'+i+'"]');if(el&&$('autoScroll').checked)el.scrollIntoView({behavior:'smooth',block:'center'})}
 function mark(i,doScroll=true){data.index=Math.max(0,Math.min(i,sentences.length-1));data.lastExcerpt=sentences[data.index]?.text||'';document.querySelectorAll('.sentence.active').forEach(el=>el.classList.remove('active'));const el=document.querySelector('[data-i="'+data.index+'"]');if(el){el.classList.add('active');if(doScroll)scrollToIndex(data.index)}const progress=((data.index+1)/Math.max(1,sentences.length)*100).toFixed(1)+'%';$('bar').style.width=progress;$('dockProgress').style.width=progress;save()}
 
@@ -321,7 +321,7 @@ function updateEngineUI(){
  : (heartMobile?'Live Kokoro Heart generation is desktop only. The device narrator is available as a lightweight fallback.':'The device narrator starts quickly and uses voices installed in your browser. Choose a voice below.');
 }
 if(supported){loadVoices();window.speechSynthesis.onvoiceschanged=loadVoices}
-if(!heartSupported&&data.engine==='heart')data.engine='browser';
+if(!heartSupported&&data.engine==='heart'){data.engine='browser';data.preferRecording=true}
 if(heartMobile){const opt=engineEl.querySelector('option[value="heart"]');if(opt){opt.disabled=true;opt.textContent='Kokoro Heart · desktop only'}}
 updateEngineUI();
 engineEl.onchange=e=>{
@@ -346,9 +346,13 @@ function captureSelection(){
  const excerpt=sel.toString().trim();if(!hits.length||!excerpt)return false;
  selectSentence(+hits[0].dataset.i,+hits[hits.length-1].dataset.i,excerpt);sel.removeAllRanges();return true;
 }
-$('highlightNote').addEventListener('pointerdown',e=>e.preventDefault());
-$('highlightNote').onclick=()=>{if(!captureSelection())setStatus('Select text in the chapter first, or tap a sentence to attach a note.')};
-root.addEventListener('mouseup',()=>{const sel=window.getSelection();if(sel&&!sel.isCollapsed&&root.contains(sel.anchorNode)&&root.contains(sel.focusNode))$('highlightNote').hidden=false});
+const floatingNote=document.createElement('button');floatingNote.type='button';floatingNote.className='btn primary selection-note';floatingNote.textContent='Add note to highlighted text';floatingNote.hidden=true;document.body.appendChild(floatingNote);
+function refreshSelection(){const sel=window.getSelection();floatingNote.hidden=!(sel&&!sel.isCollapsed&&sel.toString().trim()&&root.contains(sel.anchorNode)&&root.contains(sel.focusNode))}
+document.addEventListener('selectionchange',refreshSelection);
+for(const button of [$('highlightNote'),floatingNote]){
+ button.addEventListener('pointerdown',e=>e.preventDefault());
+ button.onclick=()=>{if(!captureSelection())setStatus('Select text in the chapter first, or tap a sentence to attach a note.');refreshSelection()};
+}
 $('clearSelection').onclick=()=>selectSentence(-1);
 function renderNotes(){const el=$('notes');$('count').textContent=data.notes.length+' note'+(data.notes.length===1?'':'s');el.replaceChildren();if(!data.notes.length){el.innerHTML='<p class="empty">No notes yet.</p>';return}data.notes.forEach(n=>{const wrap=document.createElement('div');wrap.className='note';const title=document.createElement('strong');title.textContent=n.unmatched?'PASSAGE CHANGED · REVIEW':n.sentence<0?'GENERAL NOTE':'PASSAGE '+(n.sentence+1)+(n.endSentence>n.sentence?'–'+(n.endSentence+1):'');wrap.appendChild(title);if(n.excerpt){const q=document.createElement('div');q.className='excerpt';q.textContent=n.excerpt;wrap.appendChild(q)}const p=document.createElement('p');p.textContent=n.text;wrap.appendChild(p);const actions=document.createElement('div');actions.className='note-actions';const jump=document.createElement('button');jump.className='btn small';jump.textContent='Go to text';jump.disabled=n.sentence<0||n.unmatched;jump.onclick=()=>{mark(n.sentence);document.querySelector('[data-i="'+n.sentence+'"]')?.scrollIntoView({behavior:'smooth',block:'center'})};const del=document.createElement('button');del.className='btn small';del.textContent='Delete';del.onclick=()=>{data.notes=data.notes.filter(x=>x.id!==n.id);save();renderNotes();markAnnotated()};actions.append(jump,del);wrap.appendChild(actions);el.appendChild(wrap)})}
 function markAnnotated(){document.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('annotated',data.notes.some(n=>!n.unmatched&&n.sentence>=0&&+el.dataset.i>=n.sentence&&+el.dataset.i<=(n.endSentence??n.sentence))))}
@@ -405,15 +409,15 @@ function playRecording(i){
 function syncRecording(){
  const t=recordedAudio.currentTime;data.recordedTime=t;
  const duration=recordedAudio.duration;
- if(Number.isFinite(duration)&&duration>0){const p=(100*t/duration)+'%';$('bar').style.width=p;$('dockProgress').style.width=p}
  if(recordedCues.length){
   let lo=0,hi=recordedCues.length-1;while(lo<hi){const mid=Math.ceil((lo+hi)/2);if(recordedCues[mid].start<=t)lo=mid;else hi=mid-1}
   const cue=recordedCues[lo];
   if(cue.paragraph!==recordedBlock){recordedBlock=cue.paragraph;const i=sentences.findIndex(s=>s.paragraph===cue.paragraph);if(i>=0){mark(i,!recordedAudio.paused);root.querySelectorAll('.recorded-active').forEach(el=>el.classList.remove('recorded-active'));blocks[cue.paragraph]?.classList.add('recorded-active')}}
  }
+ if(Number.isFinite(duration)&&duration>0){const p=(100*t/duration)+'%';$('bar').style.width=p;$('dockProgress').style.width=p}
  save();
 }
-recordedAudio.addEventListener('play',()=>{if(engineName()!=='recorded'){recordedAudio.pause();return}playing=true;paused=false;updateButtons();setStatus('Recorded Kokoro Heart · playing');syncRecording()});
+recordedAudio.addEventListener('play',()=>{if(engineName()!=='recorded'){recordedAudio.pause();return}playing=true;paused=false;updateButtons();setStatus('Recorded Kokoro Heart · playing'+(recordedCues.length?'':' · text-follow timing unavailable'));syncRecording()});
 recordedAudio.addEventListener('pause',()=>{if(engineName()!=='recorded')return;playing=false;paused=false;updateButtons();save()});
 recordedAudio.addEventListener('timeupdate',()=>{if(engineName()==='recorded')syncRecording()});
 recordedAudio.addEventListener('ended',()=>{setStatus('Chapter complete.');root.querySelectorAll('.recorded-active').forEach(el=>el.classList.remove('recorded-active'))});
@@ -433,20 +437,20 @@ async function initRecording(){
    audioUrl=new URL(item.audio,url);
    const revision=/^[a-f0-9]{64}$/.test(item.source_sha256||'')?'?v='+item.source_sha256:'';
    audioUrl.search=revision;
-   try{const tr=await fetch(new URL(item.timings+revision,url),{cache:'no-cache'});if(tr.ok){const v=await tr.json();if(v.paragraphs.length===blocks.length&&v.paragraphs.every((p,i)=>norm(p.text)===norm(blocks[i].textContent)))cues=v.paragraphs.map((p,i)=>({paragraph:i,start:p.start}));else return}}catch(e){return}
+   try{const tr=await fetch(new URL(item.timings+revision,url),{cache:'no-cache'});if(tr.ok){const v=await tr.json();if(v.paragraphs.length===blocks.length&&v.paragraphs.every((p,i)=>norm(p.text)===norm(blocks[i].textContent)))cues=v.paragraphs.map((p,i)=>({paragraph:i,start:p.start}))}}catch(e){/* Audio remains playable without timing alignment. */}
   }
   recordedCues=cues;recordedReady=true;
   const opt=document.createElement('option');opt.value='recorded';opt.textContent='Kokoro Heart · recorded audiobook';engineEl.prepend(opt);
   if(!data.manualEngineChoice||data.engine==='recorded'||data.preferRecording){stop();data.engine='recorded';data.preferRecording=false;const prior=oldRecorded();if(data.recordedTime===undefined&&Number.isFinite(prior.time))data.recordedTime=prior.time;save()}
   recordedAudio.src=audioUrl.href;recordedAudio.preload='metadata';
   $('studioDownload').href=audioUrl.href;$('studioDownload').download=exportName+'-Heart.mp3';$('studioDownload').hidden=false;
-  updateEngineUI();if(data.engine==='recorded')setStatus('Recorded Kokoro Heart ready · tap Play. No model download needed.');
+  updateEngineUI();if(data.engine==='recorded')setStatus('Recorded Kokoro Heart ready · tap Play. No model download needed.'+(recordedCues.length?'':' Text-follow timing is unavailable for this recording.'));
  }catch(e){if(data.engine==='recorded'){data.engine='browser';updateEngineUI();save()}}
 }
 function prepareManuscript(){
  blocks=Array.from(root.querySelectorAll('p,li,blockquote')).filter(el=>!el.querySelector('p,li,blockquote')&&el.textContent.trim()&&!el.closest('.book-detail'));
  for(const [p,el] of blocks.entries()){
-  const raw=el.textContent,parts=el.children.length?[raw]:split(raw);
+  const raw=el.textContent,parts=el.children.length?[raw]:bookId==='still-operational'?(raw.match(/[^.!?…]+(?:[.!?…]+[”"’']?|$)/g)?.filter(x=>x.trim())||[raw]):split(raw);
   const original=el.children.length?Array.from(el.childNodes):null;
   el.dataset.paragraph=p;el.replaceChildren();
   for(const s of parts){

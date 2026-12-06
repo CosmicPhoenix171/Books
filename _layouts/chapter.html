@@ -1,3 +1,5 @@
+---
+---
 {% assign chapters = site.pages | where: "book", page.book | sort: "chapter_number" %}
 {% assign book_url = '/table-of-contents/' %}
 {% assign book_name = page.book_title | default: page.book %}
@@ -22,7 +24,7 @@
 {% assign cover = page.image %}{% if page.book == 'atherien' %}{% assign cover = '/assets/covers/atherien.webp' %}{% endif %}
 {% if cover %}<meta property="og:image" content="{{ cover | absolute_url }}">{% endif %}
 <link rel="icon" href="{{ '/assets/brand.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=1"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=cover1">
+<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=2"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=cover1">
 </head><body>
 <header class="top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a> {{ book_name | escape }} <span>/ Reading Studio</span></div>
 <nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a></nav></header>
@@ -66,4 +68,4 @@
   <button class="btn dock-skip" id="dockNext" type="button" aria-label="Next sentence" title="Next sentence">↷</button>
  </div>
 </nav>
-<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=1" defer></script></body></html>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=2" defer></script></body></html>
