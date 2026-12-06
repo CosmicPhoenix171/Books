@@ -6,36 +6,35 @@ permalink: /table-of-contents/
 
 # Table of Contents
 
-## Atherien
+## [Atherien]({{ '/phoenix-rising/' | relative_url }})
 
 {% assign atherien_chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
-{% if atherien_chapters.size > 0 %}
 <div class="card-grid">
-  {% for chapter in atherien_chapters %}
+{% for chapter in atherien_chapters %}
   <a href="{{ chapter.url | relative_url }}" class="card">
-    <h3>Chapter {{ chapter.chapter_number }}</h3>
-    <p><strong>{{ chapter.title }}</strong></p>
-    <p style="color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem;">{{ chapter.content | strip_html | truncatewords: 25 }}</p>
+    <h3>{{ chapter.title | escape }}</h3>
+    <p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p>
   </a>
-  {% endfor %}
+{% endfor %}
 </div>
-{% else %}
-<p>No Atherien chapters published yet. As soon as you add files inside `phoenix-rising/` with `layout: chapter` and `book: atherien`, they'll appear here.</p>
-{% endif %}
 
-## The Accidental Reaper
+## [Still Operational]({{ '/still-operational/' | relative_url }})
+
+[Chapter One — Reading studio]({{ '/still-operational/' | relative_url }})
+
+## [The Accidental Reaper]({{ '/accidental-reaper/' | relative_url }})
 
 {% assign reaper_chapters = site.pages | where: "book", "accidental-reaper" | sort: "chapter_number" %}
 {% if reaper_chapters.size > 0 %}
 <div class="card-grid">
-  {% for chapter in reaper_chapters %}
-  <a href="{{ chapter.url | relative_url }}" class="card">
-    <h3>Chapter {{ chapter.chapter_number }}</h3>
-    <p><strong>{{ chapter.title }}</strong></p>
-    <p style="color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem;">{{ chapter.content | strip_html | truncatewords: 25 }}</p>
-  </a>
-  {% endfor %}
+{% for chapter in reaper_chapters %}
+  <a href="{{ chapter.url | relative_url }}" class="card"><h3>{{ chapter.title | escape }}</h3><p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p></a>
+{% endfor %}
 </div>
 {% else %}
-<p>No <em>Accidental Reaper</em> chapters published yet. As soon as you add files inside `accidental-reaper/` with `layout: chapter` and `book: accidental-reaper`, they'll appear here.</p>
+No chapters published yet.
 {% endif %}
+
+## [SCP-5437]({{ '/scp-5437/' | relative_url }})
+
+[Read the complete dossier]({{ '/scp-5437/' | relative_url }})

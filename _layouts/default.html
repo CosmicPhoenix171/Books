@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title | default: site.title | escape }} | {{ site.title | escape }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
     <style>
       :root {
         --bg: #020617;
@@ -33,7 +34,7 @@
         background: linear-gradient(90deg, var(--accent), var(--accent-strong));
         z-index: 9999;
         transition: width 150ms ease;
-        box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+
       }
 
       body {
@@ -60,7 +61,7 @@
         background: linear-gradient(135deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.7));
         border-radius: 1.5rem;
         padding: 1.5rem clamp(1.75rem, 4vw, 2.5rem);
-        box-shadow: 0 24px 60px rgba(15, 23, 42, 0.85);
+
         border: 1px solid rgba(148, 163, 184, 0.35);
         backdrop-filter: blur(22px);
       }
@@ -126,14 +127,14 @@
         letter-spacing: 0.04em;
         text-transform: uppercase;
         opacity: 0.9;
-        transition: background 160ms ease, color 160ms ease, transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
+        transition: background 160ms ease, color 160ms ease, transform 160ms ease, opacity 160ms ease;
       }
 
       .site-nav a:hover {
         background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.35), rgba(15, 23, 42, 0.95));
         color: #f9fafb;
         transform: translateY(-1px);
-        box-shadow: 0 14px 30px rgba(8, 47, 73, 0.6);
+
         opacity: 1;
       }
 
@@ -142,7 +143,7 @@
         border: 1px solid var(--border);
         border-radius: 1.25rem;
         padding: clamp(1.5rem, 4vw, 3rem);
-        box-shadow: 0 25px 60px rgba(2, 6, 23, 0.35);
+
         backdrop-filter: blur(12px);
       }
 
@@ -175,13 +176,13 @@
         border-radius: 0.75rem;
         font-weight: 700;
         letter-spacing: 0.02em;
-        box-shadow: 0 15px 35px rgba(14, 165, 233, 0.35);
-        transition: transform 180ms ease, box-shadow 180ms ease;
+
+        transition: transform 180ms ease;
       }
 
       .btn-primary:hover {
         transform: translateY(-1px) scale(1.01);
-        box-shadow: 0 25px 45px rgba(14, 165, 233, 0.45);
+
       }
 
       .chapter-nav {
@@ -236,7 +237,7 @@
 
       .card-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
         gap: 1.5rem;
         margin: 2rem 0;
       }
@@ -246,13 +247,13 @@
         border: 1px solid var(--border);
         border-radius: 1rem;
         padding: 1.75rem;
-        transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
+        transition: transform 180ms ease, background 180ms ease;
       }
 
       .card:hover {
         transform: translateY(-4px);
         background: rgba(56, 189, 248, 0.12);
-        box-shadow: 0 20px 45px rgba(14, 165, 233, 0.25);
+
       }
 
       .card h3 {
@@ -278,7 +279,7 @@
         border-radius: 999px;
         background: rgba(15, 23, 42, 0.6);
         border: 1px solid var(--border);
-        box-shadow: 0 20px 40px rgba(2, 6, 23, 0.35);
+
       }
 
       @media (max-width: 768px) {
@@ -302,9 +303,37 @@
           align-items: flex-start;
         }
       }
+      a:focus-visible, button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      .skip-link { position: absolute; top: -5rem; left: 1rem; z-index: 10000; padding: .65rem 1rem; background: var(--surface); color: var(--text); }
+      .skip-link:focus { top: 1rem; }
+      .chapter { max-width: 72ch; margin: auto; }
+      .chapter-content { font-family: Georgia, "Times New Roman", serif; font-size: var(--reader-font, 1.15rem); line-height: 1.85; overflow-wrap: break-word; }
+      .reader-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1.5rem 0; padding: .8rem 0; border-block: 1px solid var(--border); }
+      .reader-tools button, .reader-tools select { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: .45rem; padding: .35rem .75rem; }
+      .reader-tools label { color: var(--muted); }
+      .reader-tools button { cursor: pointer; }
+      .chapter-nav { flex-wrap: wrap; align-items: center; }
+      .card { min-width: 0; }
+      .card a, a.card { text-decoration: none; }
+      a.card { display: block; color: var(--text); }
+      .eyebrow { color: var(--muted); font-size: .8rem; text-transform: uppercase; letter-spacing: .1em; }
+      .book-actions { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+      .site-title { flex-wrap: wrap; }
+      @media (max-width: 480px) {
+        body { padding: .75rem .5rem; gap: 1rem; }
+        header, main { padding: 1.1rem .9rem; }
+        .site-nav a { font-size: .75rem; padding: .4rem .7rem; }
+        .card-grid { gap: .9rem; }
+        .card { padding: 1.15rem; }
+        .chapter-nav { flex-direction: row; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+      }
     </style>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header>
       <div class="site-header-inner">
         <div class="site-title-block">
@@ -314,15 +343,17 @@
           </div>
           <p class="site-tagline">{{ site.description }}</p>
         </div>
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}">Home</a>
           <a href="{{ '/phoenix-rising/' | relative_url }}">Atherien</a>
           <a href="{{ '/accidental-reaper/' | relative_url }}">Accidental Reaper</a>
+          <a href="{{ '/still-operational/' | relative_url }}">Still Operational</a>
           <a href="{{ '/scp-5437/' | relative_url }}">SCP-5437</a>
+          <a href="{{ '/table-of-contents/' | relative_url }}">Contents</a>
         </nav>
       </div>
     </header>
-    <main>
+    <main id="main-content">
       {{ content }}
     </main>
     <footer>
@@ -334,7 +365,7 @@
       window.addEventListener('scroll', function() {
         const scrollTop = document.documentElement.scrollTop || document.body.scrollTop;
         const scrollHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const scrollProgress = (scrollTop / scrollHeight) * 100;
+        const scrollProgress = scrollHeight > 0 ? Math.max(0, Math.min(100, (scrollTop / scrollHeight) * 100)) : 0;
         const bar = document.getElementById('progress-bar');
         if (bar) {
           bar.style.width = scrollProgress + '%';

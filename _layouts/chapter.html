@@ -1,24 +1,63 @@
 ---
 layout: default
 ---
-<article class="chapter">
-  {% if page.chapter_number %}
-  <p class="chapter-meta">Chapter {{ page.chapter_number }} · {{ page.book | upcase }}</p>
-  {% endif %}
-  <h2>{{ page.title }}</h2>
-  <div class="reading-time">📖 {{ content | number_of_words | divided_by: 200 }} min read</div>
-  
-  <div class="chapter-content">
-    {{ content }}
+{% assign chapters = site.pages | where: "book", page.book | sort: "chapter_number" %}
+{% assign book_url = '/table-of-contents/' %}
+{% assign book_name = page.book %}
+{% if page.book == 'atherien' %}{% assign book_url = '/phoenix-rising/' %}{% assign book_name = 'Atherien' %}{% endif %}
+{% if page.book == 'accidental-reaper' %}{% assign book_url = '/accidental-reaper/' %}{% assign book_name = 'The Accidental Reaper' %}{% endif %}
+{% assign prev = nil %}{% assign next = nil %}{% assign previous = nil %}{% assign found = false %}
+{% for item in chapters %}
+  {% if found %}{% assign next = item %}{% break %}{% endif %}
+  {% if item.url == page.url %}{% assign prev = previous %}{% assign found = true %}{% endif %}
+  {% assign previous = item %}
+{% endfor %}
+{% assign words = content | strip_html | number_of_words %}
+{% assign minutes = words | plus: 199 | divided_by: 200 %}
+<article class="chapter" data-book="{{ page.book | escape }}" data-chapter="{{ page.chapter_number }}">
+  <p class="chapter-meta"><a href="{{ book_url | relative_url }}">{{ book_name | escape }}</a> · Chapter {{ page.chapter_number }}</p>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="reading-time">{{ minutes }} min read · {{ words }} words</p>
+  <div class="reader-tools" aria-label="Reading settings">
+    <label for="reader-size">Text size</label>
+    <select id="reader-size"><option value="1">Small</option><option value="1.15" selected>Default</option><option value="1.35">Large</option><option value="1.6">Extra large</option></select>
+    <button id="resume-position" type="button" hidden>Resume reading</button>
   </div>
-  <nav class="chapter-nav">
-    {% if page.prev_url %}
-      <a href="{{ page.prev_url | relative_url }}">← Previous Chapter</a>
-    {% else %}
-      <span></span>
-    {% endif %}
-    {% if page.next_url %}
-      <a href="{{ page.next_url | relative_url }}">Next Chapter →</a>
-    {% endif %}
+  <div class="chapter-content">{{ content }}</div>
+  <nav class="chapter-nav" aria-label="Chapter navigation">
+    {% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← Previous</a>{% endif %}
+    <a href="{{ book_url | relative_url }}">All chapters</a>
+    {% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next →</a>{% else %}<span class="reading-time">Latest chapter</span>{% endif %}
   </nav>
 </article>
+<script>
+(function () {
+  const article = document.querySelector('.chapter');
+  const size = document.getElementById('reader-size');
+  const resume = document.getElementById('resume-position');
+  const key = 'sv:chapter:' + article.dataset.book + ':' + article.dataset.chapter;
+  const bookKey = 'sv:book:' + article.dataset.book;
+  const read = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
+  const write = (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} };
+  const savedSize = read('sv:reader-size');
+  if (Array.from(size.options).some(o => o.value === savedSize)) size.value = savedSize;
+  const applySize = () => document.documentElement.style.setProperty('--reader-font', size.value + 'rem');
+  applySize();
+  size.addEventListener('change', () => { applySize(); write('sv:reader-size', size.value); });
+  const saved = Number(read(key));
+  const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  if (saved > 0.01 && saved <= 1) {
+    resume.hidden = false;
+    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'instant'}); resume.hidden = true; });
+  }
+  let timer;
+  const save = () => {
+    const max = maxScroll();
+    if (max > 0) write(key, String(Math.max(0, Math.min(1, window.scrollY / max))));
+    write(bookKey, article.dataset.chapter);
+  };
+  write(bookKey, article.dataset.chapter);
+  window.addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
+  window.addEventListener('pagehide', () => { if (timer) { clearTimeout(timer); save(); } });
+})();
+</script>

@@ -6,13 +6,32 @@ permalink: /phoenix-rising/
 
 # Atherien
 
-Stella can’t figure out why Emma sent her mom a picture of a scratch on her necklace. Then her mom asks to come over, and a bad morning at college starts to feel like something else.
+Urban fantasy · Supernatural mystery · Work in progress
 
-[Begin Chapter One]({{ '/phoenix-rising/chapter-1/' | relative_url }}){: .btn-primary }
+Stella’s ordinary college life begins to unravel when a scratch appears on her phoenix pendant. Emma’s reaction and her mother’s sudden concern leave Stella wondering what they know that she doesn't.
+
+{% assign chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
+<div class="book-actions">
+  {% assign first = chapters | first %}
+  {% if first %}<a class="btn-primary" href="{{ first.url | relative_url }}">Begin Chapter One</a>{% endif %}
+  <a id="continue-reading" hidden>Continue reading</a>
+</div>
 
 ## Chapters
 
-{% assign chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
+<div class="card-grid">
 {% for chapter in chapters %}
-- [{{ chapter.title }}]({{ chapter.url | relative_url }})
+  <a class="card" data-chapter="{{ chapter.chapter_number }}" href="{{ chapter.url | relative_url }}">
+    <h3>{{ chapter.title | escape }}</h3>
+    <p>{{ chapter.content | markdownify | strip_html | truncatewords: 27 | escape }}</p>
+  </a>
 {% endfor %}
+</div>
+<script>
+try {
+  const saved = localStorage.getItem('sv:book:atherien');
+  const match = Array.from(document.querySelectorAll('[data-chapter]')).find(a => a.dataset.chapter === saved);
+  const link = document.getElementById('continue-reading');
+  if (match) { link.href = match.href; link.textContent = 'Continue Chapter ' + saved; link.hidden = false; }
+} catch (_) {}
+</script>

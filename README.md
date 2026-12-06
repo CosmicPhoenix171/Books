@@ -23,4 +23,6 @@ next_url: /phoenix-rising/chapter-<next>/   # omit for the last chapter
 ---
 ```
 
-The Table of Contents and the `[Previous]/[Next]` buttons update automatically once those values are set.
+The shared chapter layout automatically discovers adjacent chapters by `book` and `chapter_number`. Explicit `prev_url` and `next_url` are supported as fallbacks. The Atherien landing page and collection contents update automatically. The reader stores text size and the last visited chapter/scroll position locally in the browser; no account or backend is required.
+
+The public Atherien title is provisional. Keep the existing `/phoenix-rising/` URLs so bookmarks continue to work. The Google Docs lore bible is the manuscript source; only approved manuscript prose belongs on the public site, not the private outline or draft notes.
