@@ -26,7 +26,7 @@ layout: default
     <select id="reader-size"><option value="1">Small</option><option value="1.15" selected>Default</option><option value="1.35">Large</option><option value="1.6">Extra large</option></select>
     <button id="resume-position" type="button" hidden>Resume reading</button>
   </div>
-  {% if page.book == 'atherien' and page.chapter_number <= 3 %}
+  {% if page.book == 'atherien' and page.chapter_number <= 5 %}
   <section class="heart-reader recorded-reader" aria-label="Recorded audiobook" data-audio-dir="{{ '/assets/audio/atherien/' | relative_url }}">
     <p class="eyebrow">Recorded audio edition · Kokoro Heart</p>
     <h2>Listen to this chapter</h2>
@@ -51,12 +51,12 @@ layout: default
   </details>
   {% endif %}
   <div class="chapter-content">{{ content }}</div>
-  {% if page.book == 'atherien' and page.chapter_number <= 3 %}
+  {% if page.book == 'atherien' and page.chapter_number <= 5 %}
   <div class="heart-dock" id="heart-dock" hidden aria-label="Narration controls">
     <div><strong id="heart-dock-label">Kokoro Heart</strong><small id="heart-dock-count">Ready</small></div>
     <button type="button" id="heart-dock-back" aria-label="Previous passage">‹</button><button type="button" id="heart-dock-play">Pause</button><button type="button" id="heart-dock-next" aria-label="Next passage">›</button><button type="button" id="heart-dock-stop" aria-label="Stop narration">×</button>
   </div>
-  <script src="{{ '/assets/recorded-reader.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/recorded-reader.js' | relative_url }}?v=2" defer></script>
   <script src="{{ '/assets/heart-reader.js' | relative_url }}?v=3" defer></script>
   {% endif %}
   <nav class="chapter-nav" aria-label="Chapter navigation">

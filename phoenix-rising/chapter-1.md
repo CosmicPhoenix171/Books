@@ -60,13 +60,13 @@ I considered the idea for all of three seconds before dismissing it. I'd spent y
 
 I laughed and finished washing myself before reluctantly turning off the shower. The cold air immediately made me question that decision.
 
-I wrapped myself in a towel and scooped my necklace off the sink. Emma was waiting outside with a towel of her own.
+I wrapped myself in a towel, brushed my teeth and scooped my necklace off the sink. Emma was waiting outside with a towel of her own.
 
 “Left you some hot water,” I told her.
 
 “Sure you did.” Emma flicked her towel at my ankle as she slipped past me and shut the door. I heard the shower start again before I reached my bedroom.
 
-By the time I'd dried my hair, brushed my teeth, put on a little mascara and pulled on my jeans and cream-colored sweater, Emma had finished too.
+By the time I'd dried my hair, put on a little mascara and pulled on my jeans and cream-colored sweater, Emma had finished too.
 
 I fastened my necklace around my neck, adjusting the familiar pendant before giving myself one final look in the mirror.
 
@@ -74,9 +74,9 @@ Good enough.
 
 The smell of freshly brewed coffee greeted me as I entered the kitchen. Emma was at the counter, dressed for class, her damp blue hair pulled into a ponytail.
 
-“Look who finally decided to join the living,” Emma said, sliding a mug toward me.
+“There she is! I was starting to think I'd have to bring your coffee to your room,” Emma said, sliding a mug toward me.
 
-“Don't get used to it,” I replied, wrapping my hands around the warm ceramic.
+“Don't tempt me,” I replied, wrapping my hands around the warm ceramic.
 
 “Did you finish Professor Martin's assignment?” she asked, taking a bite of her toast.
 
@@ -96,7 +96,7 @@ A series of knocks at the front door interrupted our conversation.
 
 “Probably Lucas. He said something about stopping by this morning,” Emma replied, setting her toast down.
 
-She opened the door, letting in a rather unwelcome gust of cold air.
+She opened the door, letting in a gust of cold air.
 
 Our next-door neighbor stood on the mat in his black winter jacket, holding a long, shallow white bakery box. Big, rounded letters in orange and pink covered the lid. His brown hair poked out from beneath a knitted beanie, and his glasses immediately fogged up as he stepped into the apartment.
 
@@ -116,9 +116,9 @@ Emma was at my side before I had the lid halfway up. She slipped a hand under it
 
 The sweet smell was enough to make me forget all about the oatmeal I'd originally planned on having.
 
-“Lucas! We're supposed to be eating healthier,” Emma said, licking chocolate off her thumb.
+“Lucas! You know I can't resist the chocolate ones!” Emma exclaimed, licking chocolate off her thumb. “We're supposed to be eating healthier!”
 
-“Seriously, how are we supposed to maintain our figures when you keep bringing us stuff like this?” I added, carefully inspecting the selection before grabbing a glazed one.
+“I think we can postpone that until tomorrow,” I said, carefully inspecting the selection before grabbing a glazed one.
 
 Lucas stood there for a moment, looking between the two of us.
 
@@ -132,11 +132,11 @@ Lucas stood there for a moment, looking between the two of us.
 
 I nearly choked on my doughnut laughing.
 
-Lucas had been our best friend for years. He was a little taller than me, with a lean build, perpetually messy brown hair and a pair of rectangular glasses that seemed to spend more time sliding down his nose than actually sitting where they belonged.
+Lucas had been our best friend for years. He was a little taller than me, with a lean build, perpetually messy brown hair and a pair of rectangular glasses that seemed to spend more time sliding down his nose than actually sitting where they belonged. Since he didn't have a car of his own, he usually rode to college with us.
 
 He was also an enormous computer nerd.
 
-Not that I'd ever complain about that. Having a friend who could fix practically anything with a power button had saved Emma and me a considerable amount of money over the years.
+Not that I'd ever complain about that. Having a friend who could fix practically anything with a power button had saved Emma and me a lot of money over the years.
 
 Although his explanations usually went straight over my head.
 
@@ -148,11 +148,11 @@ Although his explanations usually went straight over my head.
 
 “I was working on a little project,” he said, pushing his glasses up.
 
-“Your little projects somehow always turn into three-week disasters,” Emma remarked, pouring him a mug of coffee.
+“Did you at least get it working?” Emma asked, pouring him a mug of coffee.
 
-“It's called programming. Things break,” Lucas explained, accepting the mug.
+“It was working until I tried to improve it,” Lucas replied, accepting the mug.
 
-“And then you spend six hours fixing something you broke while trying to fix something else,” I added, grinning at him.
+“So you fixed it until it broke?” I asked, grinning at him.
 
 “I don't appreciate how accurate that is,” he muttered, taking a sip.
 
@@ -160,7 +160,7 @@ Emma laughed as she returned to her seat.
 
 The three of us spent the next several minutes eating breakfast and complaining about our classes. Lucas was particularly enthusiastic about expressing his hatred for an assignment he'd been given earlier that week.
 
-I understood approximately half of what he was talking about. judging by the expression on Emma's face, she understood considerably less.
+I understood about half of what he was talking about. Judging by the expression on Emma's face, she wasn't doing much better.
 
 “So, basically, the program refuses to recognize the information I'm giving it, even though everything is formatted correctly,” Lucas explained, gesturing with his doughnut.
 
@@ -192,7 +192,7 @@ Lucas sighed and reached for his coffee.
 
 “And somehow I'm the bad influence,” he muttered.
 
-I couldn't help but smile.
+I smiled into my coffee.
 
 Mornings like these almost made getting up for college worthwhile.
 
@@ -216,9 +216,9 @@ The cold hit me almost immediately.
 
 A bitter wind swept through the parking lot, carrying loose snow across the pavement. I shoved my hands into my coat pockets and walked as quickly as I could without slipping on the patches of ice.
 
-“I swear, every winter I question why we live in Illinois,” Emma complained, tucking her chin into her coat.
+“Can we please move somewhere warm after graduation?” Emma pleaded, tucking her chin into her coat.
 
-“Because moving somewhere warmer requires money,” Lucas replied, adjusting his backpack.
+“Sure. As soon as we can afford it,” Lucas replied, adjusting his backpack.
 
 “Minor inconvenience,” I said, carefully stepping over a frozen puddle.
 
@@ -282,7 +282,7 @@ Our first class started at seven-thirty.
 
 “We'd better get moving, then,” Lucas said, fastening his seat belt.
 
-Fortunately, Illinois Central College wasn't particularly far from our apartment. Unfortunately, the roads were still covered in patches of snow and slush, making the drive a little slower than usual.
+Illinois Central College wasn't far from our apartment, but the patches of snow and slush made the drive a little slower than usual.
 
 The three of us listened to the radio as I carefully made my way toward campus, occasionally complaining about the temperature and the questionable abilities of the city's snowplows.
 
@@ -318,7 +318,7 @@ I glanced at the clock above the whiteboard.
 
 “Plenty of time,” I whispered, slipping into my seat.
 
-“You have a very questionable definition of plenty,” Emma replied, taking the seat beside me.
+“Stella, we had one minute!” Emma whispered, hurriedly taking the seat beside me.
 
 Lucas dropped his backpack beside his chair just as Professor Martin began addressing the class.
 
@@ -330,7 +330,7 @@ Although I was definitely looking into getting that remote start.
 
 “Good morning, everyone,” Professor Martin said, setting his coffee mug beside a stack of papers.
 
-A handful of students responded with a rather unenthusiastic good morning. The rest of us were apparently still debating whether being awake counted as participation.
+A handful of students mumbled a good morning. The rest of us were apparently still debating whether being awake counted as participation.
 
 Professor Martin was somewhere in his late forties, with short, graying hair and a pair of glasses that he occasionally removed when explaining something particularly important. He was one of the few professors who could make a ninety-minute lecture bearable, although his tendency to turn simple questions into philosophical debates occasionally made me regret raising my hand.
 
@@ -382,7 +382,7 @@ Professor Martin changed the slide. An illustration of a magnificent bird surrou
 
 I absentmindedly reached for the pendant around my neck, running my thumb along the familiar outline of its wings.
 
-I'd always liked Phoenixes, probably because of Mom. She had a particular fondness for them, and our house had accumulated a rather impressive collection of Phoenix ornaments over the years.
+I'd always liked Phoenixes, probably because of Mom. She had a particular fondness for them, and our house had accumulated an impressive collection of Phoenix ornaments over the years.
 
 Birthday presents for her were ridiculously easy.
 
@@ -412,11 +412,13 @@ She was staring at the illustration of the Phoenix, her expression unusually tho
 
 “You okay?” I whispered, leaning closer to her.
 
-“Yeah. Just thinking about something,” Emma replied, offering me a small smile before returning to her notes.
+“Hmm? Oh, yeah.” Emma smiled at me. “Sorry, I got a little distracted.”
+
+She lowered her eyes to her notebook and resumed writing.
 
 Professor Martin continued discussing the preservation of oral traditions, explaining how stories changed over generations and how historical events could gradually become unrecognizable through exaggeration and reinterpretation.
 
-I found myself paying considerably more attention than I'd expected.
+I was paying a lot more attention than I'd expected.
 
 There was something fascinating about the possibility that some of these stories might have originated from actual events, even if the supernatural elements were completely ridiculous.
 
@@ -458,17 +460,17 @@ I covered my mouth to hide my amusement.
 
 “What? They're basically humans with better hearing and an unhealthy obsession with trees,” Lucas explained, completely oblivious to the increasingly irritated expression on Emma's face.
 
-“There is considerably more to elves than that,” Emma replied, folding her arms.
+“They're not just people with pointy ears, Lucas!” Emma protested, folding her arms.
 
 “Someone's taking this assignment a little personally,” I teased, nudging her shoulder.
 
-Emma opened her mouth to respond before apparently thinking better of it.
+Emma opened her mouth to respond before thinking better of it.
 
-“Fine. Pick your stupid dragon,” she muttered, picking up her pen.
+“Fine! Pick your stupid dragon,” she muttered, picking up her pen.
 
 Lucas grinned triumphantly.
 
-I looked down at the illustrations again. My attention naturally drifted toward the Phoenix, although the idea of dragons existing in modern society was admittedly more interesting.
+I looked down at the illustrations again. My eyes went straight to the Phoenix, although the idea of dragons existing in modern society was more interesting.
 
 “Okay, hypothetically speaking, how would we even deal with something that powerful?” I asked, resting my chin against my hand.
 
@@ -490,7 +492,7 @@ That was actually a good point.
 
 I tried imagining what it would be like to possess enough power that ordinary humans posed little threat to me. Would I still consider myself equal to everyone else? Would someone with that kind of power even care about something as trivial as human laws?
 
-It was a rather uncomfortable thought.
+It was an uncomfortable thought.
 
 “Well, humanity doesn't exactly have the best reputation when it comes to accepting things that are different,” I said, twirling my pen between my fingers.
 
@@ -504,7 +506,7 @@ It was a rather uncomfortable thought.
 
 Before I could respond, a familiar voice interrupted our discussion.
 
-“Personally, I think we'd have more important things to worry about than imaginary animals,” Madison remarked from the table behind us.
+“You three are really getting into this, aren't you?” Madison remarked from the table behind us.
 
 Fantastic.
 
@@ -514,9 +516,15 @@ Madison was one of those girls who somehow managed to look like she'd stepped ou
 
 Unfortunately, her personality wasn't nearly as attractive.
 
-“Then perhaps you should discuss that with your own group,” Emma replied, barely bothering to look at her.
+Madison leaned forward slightly.
 
-“Just offering my opinion,” Madison said, examining her fingernails.
+“Emma, you sound like you're expecting one of them to show up and thank you.”
+
+One of the girls beside her laughed.
+
+“We're trying to finish our assignment, Madison,” Emma replied, turning back toward her paper.
+
+“Oh, don't let me interrupt. It's actually quite entertaining,” Madison said, smiling sweetly.
 
 “How generous of you,” I muttered, returning my attention to my paper.
 
@@ -550,7 +558,7 @@ The classroom erupted into the familiar sounds of chairs scraping against the fl
 
 “Thank God that's over,” Lucas said, stretching his arms above his head.
 
-“You might actually enjoy his lectures if you did the reading,” Emma replied, zipping up her backpack.
+“Oh, come on! That one was actually interesting,” Emma replied, zipping up her backpack.
 
 “Let's not get carried away,” Lucas said, slipping his arms into his jacket.
 
@@ -602,7 +610,7 @@ I still had no idea what I'd done to deserve her attention in the first place.
 
 I rolled my eyes and started walking away.
 
-“Cute sweater, by the way. Very... homemade,” Madison called after me.
+“Cute sweater, by the way,” Madison called after me. “Did your mom pick that out for you?”
 
 I glanced down at my cream-colored sweater.
 
@@ -610,11 +618,9 @@ Mom had bought it for me over Christmas.
 
 I happened to like it.
 
-“It's comfortable. I didn't realize I was supposed to dress for your approval,” I replied, turning back toward her.
+“Actually, she did,” I replied, turning back toward her. “Why?”
 
-Emma giggled beside me.
-
-“Oh, honey. You'd have to put in a little more effort than that,” Madison replied with a patronizing smile.
+“Oh, nothing. I just think it's adorable that she still shops for you,” Madison said, exchanging a knowing smile with her friends.
 
 “Come on, Stella. Let's go before we're late,” Emma said, linking her arm with mine.
 
@@ -646,17 +652,17 @@ Something stirred deep within me.
 
 The irritation I'd been feeling moments earlier gave way to an anger so sudden and intense that it caught me completely off guard. My heartbeat quickened, and an uncomfortable warmth began spreading throughout my chest.
 
-“What did you just say?” I demanded, taking a step toward her.
+“What did you just say?” I asked, taking a step toward her.
 
 Madison's laughter stopped.
 
 “Oh my God, it was a joke. Calm down,” Madison replied, taking half a step backward.
 
-“Then apologize,” I demanded.
+“Then apologize.” My fingers tightened around the pendant.
 
 “Excuse me?” Madison asked, visibly taken aback.
 
-“You heard me,” I replied, tightening my grip around the pendant.
+“You heard me,” I replied, keeping my eyes on her.
 
 I could feel my heartbeat pounding in my ears. The conversations around us seemed to fade as my attention narrowed entirely on Madison.
 
@@ -670,9 +676,11 @@ I wanted to wipe that smug expression off her face. I wanted her to regret ever 
 
 I barely acknowledged her.
 
-“Well?” I demanded, refusing to break eye contact with Madison.
+“Well?” I pressed, refusing to break eye contact with Madison.
 
-“Jesus, what's your problem?” Madison asked, stepping farther away.
+“Okay, seriously. Back off,” Madison said, stepping farther away.
+
+Her friends weren't laughing anymore.
 
 “Stella, come on,” Emma insisted, moving into my line of sight.
 
@@ -680,7 +688,7 @@ I looked at her reluctantly.
 
 There was something about her expression that made me hesitate. I'd rarely seen her look so concerned.
 
-“Seriously, Madison. Enough. Leave her alone,” Lucas said, stepping beside us.
+“Madison, you've made your point. Just go,” Lucas said, stepping beside us.
 
 “Whatever. Your friend's seriously messed up,” Madison muttered before walking away with her friends.
 
@@ -724,7 +732,7 @@ I absentmindedly rubbed my thumb across the Phoenix pendant and immediately noti
 
 It was warm.
 
-Not painfully so, but considerably warmer than I'd expected it to be.
+Not painfully so, but much warmer than it should've been.
 
 I lifted it away from my sweater and turned it between my fingers. A thin line ran across one of its wings. I rubbed my thumbnail over it, feeling the slightest imperfection in the metal.
 
@@ -736,7 +744,7 @@ Had that always been there?
 
 “Here, let me see,” Emma said, leaning toward me.
 
-Emma gently took the pendant between her fingers, tilting it toward the overhead lights. She went unusually quiet.
+Emma gently took the pendant between her fingers, tilting it toward the overhead lights and running her thumb over the little line. She went unusually quiet.
 
 “Emma?” I asked, watching her examine it.
 
@@ -768,7 +776,7 @@ Emma still had the little Phoenix in her left hand. With her right, she pulled o
 
 I laughed too. By the time we went our separate ways, we’d settled on pepperoni and were still arguing about the green peppers.
 
-As I walked, I found myself reflecting on the confrontation.
+On my way to class, I thought about what had happened.
 
 For all the horrible things Madison had said to me over the past several months, none of them had ever changed anything about my life.
 
@@ -788,7 +796,7 @@ Still, I couldn't shake how badly I'd wanted her to apologize.
 
 That bothered me more than anything Madison had actually said.
 
-Halfway to class, I reached under my sweater and felt the little Phoenix again. The silver had cooled. I tried rubbing my thumb over the line the way Emma had. My nail barely caught.
+Halfway to class, I reached for the little Phoenix again. The silver had cooled. I tried rubbing my thumb over the line the way Emma had. My nail barely caught.
 
 Mom had given me the necklace. Asking her about the scratch made sense. What I couldn’t figure out was why Emma had been in such a hurry to send her a picture. I’d been standing right there. She could’ve asked me.
 

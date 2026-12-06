@@ -25,15 +25,11 @@ Whatever. I needed a night out.
 
 Emma appeared from around the corner, holding a bowl of cereal.
 
-“Wait, seriously?” Emma asked, her eyes lighting up.
+“Ooh, dancing? We haven't done that in forever!” Emma exclaimed, setting her cereal down on the coffee table.
 
-“Yeah! When was the last time we went out and actually did something fun?” I asked.
+“Exactly! I need a night away from all this college crap,” I replied.
 
-“What? You didn't enjoy our exciting trip to the grocery store?” Emma teased, taking a bite of cereal.
-
-“As thrilling as that was, I think we can do better,” I replied.
-
-“Ooh! We could get dressed up!” Emma exclaimed, abandoning her cereal on the coffee table.
+“Wait! Does that mean we're getting dressed up?” Emma asked, her eyes lighting up.
 
 There she was.
 
@@ -49,9 +45,9 @@ I called Lucas and put him on speakerphone.
 
 “We're going to a club tonight. You're coming with us,” I announced.
 
-There was a rather lengthy silence.
+There was a long silence.
 
-“Unfortunately, I have homework,” Lucas replied.
+“Oh, would you look at that? I've suddenly got homework,” Lucas replied.
 
 “It's Friday. Do it tomorrow,” I countered.
 
@@ -107,13 +103,13 @@ Clothes covered my bed, shoes littered the floor, and Emma had somehow managed t
 
 “And freeze everything below our knees?” I asked.
 
-“Beauty requires sacrifice, Stella,” Emma declared.
+“But you'd look so cute in it!” Emma protested, holding the dress against me.
 
-“I'd prefer that sacrifice didn't involve frostbite,” I replied.
+“I'd prefer to look cute with all ten toes still attached,” I replied.
 
 Eventually, I settled on a fitted black top, dark jeans and a pair of heeled ankle boots. Emma chose a dark green dress with black tights and boots.
 
-She spent considerably more time doing her makeup than I did.
+She spent a lot more time doing her makeup than I did.
 
 I was standing in front of my mirror applying lipstick when Emma appeared behind me.
 
@@ -125,7 +121,7 @@ I was standing in front of my mirror applying lipstick when Emma appeared behind
 
 “At least it goes with something. Mom practically wants me to sleep and shower with this thing now,” I complained, putting the cap back on my lipstick.
 
-“Well, there are worse things she could ask you to do,” Emma replied with a playful smile.
+“Aww, she's just worried about you.” Emma gently straightened the pendant. “Besides, I think it looks really pretty on you.”
 
 “I suppose,” I admitted.
 
@@ -157,7 +153,7 @@ She finally emerged from her bedroom, carrying a small black purse.
 
 “Are you sure? We haven't reconsidered your shoes in at least twenty minutes,” I teased.
 
-“Oh, shut up!” Emma exclaimed, laughing as she pushed me toward the door.
+“Stella!” Emma laughed, pushing me toward the door.
 
 We stopped outside Lucas's apartment on our way out. I knocked twice and waited.
 
@@ -173,9 +169,11 @@ The door opened, revealing Lucas in a pair of sweatpants and an old T-shirt.
 
 “Your loss,” I replied.
 
-“Have fun. And try not to wake me up when you get home,” Lucas said, leaning against his doorframe.
+“Have fun, you two. Let me know when you get home,” Lucas said, leaning against his doorframe.
 
-“No promises!” Emma exclaimed.
+“Aww! Look at you worrying about us!” Emma exclaimed.
+
+“I'm worried about how much sleep I'm going to lose when you get back,” Lucas replied.
 
 Lucas shook his head and closed the door.
 
@@ -183,9 +181,9 @@ The two of us made our way outside, where the bitter February air immediately re
 
 “Next time we're doing this in July,” I complained, hurrying toward the Jeep.
 
-“But then we wouldn't get to complain about how cold it is!” Emma replied.
+“July! Yes, please!” Emma agreed, pulling her coat tighter.
 
-“I'm willing to make that sacrifice,” I assured her.
+“Glad we're in agreement,” I said.
 
 I started the Jeep while Emma connected her phone to the radio.
 
@@ -211,27 +209,25 @@ As we made our way through town, we passed restaurants filled with people enjoyi
 
 While we waited at a red light, Emma lowered the volume.
 
-“Feeling any better?” Emma asked.
+“You know, it's really nice seeing you smile again,” she said.
 
-“Actually, yeah,” I admitted.
+“Have I really been that miserable?” I asked.
 
-“Good! Because we're going to have an amazing night,” Emma said, reaching over to squeeze my arm.
+“A little.” She reached over and squeezed my arm. “But you've had a rough week. Tonight's just for us, okay?”
 
-I smiled.
-
-“I think I needed this,” I replied.
+I smiled. “I think I needed this,” I admitted.
 
 “Then we should do it more often!” Emma suggested.
 
 “Assuming we can afford it,” I added.
 
-“Minor inconvenience,” Emma replied, grinning.
+“We'll save up!” Emma said with a grin.
 
 I laughed as the traffic light turned green.
 
 By the time we reached the club, I was genuinely excited.
 
-Finding somewhere to park, however, proved to be considerably less exciting.
+Finding somewhere to park was another matter.
 
 “Oh! There's one!” Emma exclaimed, pointing toward an empty space.
 
@@ -259,7 +255,7 @@ The music hit me almost immediately.
 
 I could feel the bass vibrating beneath my feet and resonating through my chest. Brilliant violet and blue lights swept across the dance floor, illuminating the crowd in time with the music.
 
-People were everywhere. Some were dancing, others were gathered around tables, and a few were attempting to carry on conversations over music that was considerably louder than necessary.
+People were everywhere. Some were dancing, others were gathered around tables, and a few were attempting to carry on conversations over music that was louder than necessary.
 
 I loved it.
 
@@ -285,11 +281,13 @@ I turned toward Emma.
 
 “Are you trying to kill me?” I demanded.
 
-“Trust the process!” Emma exclaimed, laughing.
+“Sorry! Sorry!” Emma exclaimed, laughing as she grabbed my hands again.
 
-“What process?!” I shouted back.
+“You're a danger to everyone on this dance floor!” I shouted.
 
-She grabbed both of my hands and continued dancing.
+“Okay, okay! No more spinning!” she promised.
+
+Less than a minute later, she tried spinning me again.
 
 For the first time all week, I wasn't thinking about college, Madison or my mother's strange behavior.
 
@@ -307,11 +305,11 @@ Emma collapsed into her chair.
 
 “My feet are going to hate me tomorrow,” Emma complained, taking a long drink.
 
-“Beauty requires sacrifice, remember?” I replied.
+“At least you've still got all ten toes,” I replied.
 
-Emma gave me an offended look.
+Emma looked down at her boots.
 
-“I hate it when you remember things I say,” Emma muttered.
+“I'm not entirely convinced,” she muttered.
 
 I laughed.
 
@@ -331,7 +329,7 @@ I nearly spit out my drink.
 
 We dissolved into laughter.
 
-A little while later, a song came on that Emma apparently recognized within the first two seconds.
+A little while later, a song came on that Emma recognized within the first two seconds.
 
 “STELLA! COME ON!” Emma exclaimed, practically launching herself out of her chair.
 
@@ -365,9 +363,9 @@ We retrieved our coats and started toward the exit.
 
 “I could use some fresh air. I'll see you in a minute,” I assured her.
 
-“Okay! Don't leave without me!” Emma exclaimed.
+“Okay! Stay near the entrance. I'll only be a minute,” Emma said.
 
-“No promises!” I called back.
+“Where else would I go?” I replied with a grin.
 
 She stuck her tongue out at me before disappearing into the crowd.
 
@@ -375,9 +373,9 @@ Still smiling, I made my way outside.
 
 The cold air was surprisingly refreshing after spending the last couple of hours surrounded by people.
 
-Although I suspected that appreciation would last approximately thirty seconds.
+Give it thirty seconds and I'd probably be begging to go back inside.
 
-I buttoned my coat and stood near the entrance, watching small groups of people come and go.
+I fastened the lower buttons of my coat and stood near the entrance, watching small groups of people come and go.
 
 My ears were still ringing slightly from the music.
 
@@ -413,15 +411,15 @@ I moved farther along the side of the building, away from the groups gathered ar
 
 “I'm fine, Mom,” I assured her.
 
-“And everything's been all right with your necklace?” Mom asked.
+“Oh, before I forget, how's your necklace holding up?” Mom asked.
 
 I closed my eyes.
 
-There it was.
+Of course.
 
-“Yes, Mom. I'm still wearing it, and it hasn't gotten any worse,” I replied.
+“Yes, Mom. I'm still wearing it, and the crack hasn't gotten any worse,” I assured her.
 
-“Good. Be careful driving home, sweetheart,” Mom said.
+“Good. That's all I needed to know. You two be careful getting home, sweetheart,” Mom said.
 
 “I will. Love you,” I replied.
 
@@ -437,13 +435,13 @@ I wasn't about to ruin an otherwise wonderful evening by dwelling on it.
 
 I started making my way back toward the entrance when a man's voice caught my attention.
 
-“Hey, sweetheart,” a stranger called.
+“Hey. You got a second?” a stranger called.
 
 I turned toward him.
 
 He was standing near the mouth of the alley beside the building, dressed in a dark hooded sweatshirt beneath a heavy winter jacket.
 
-“Can I help you?” I asked.
+“Yeah?” I replied.
 
 He stepped closer.
 
@@ -479,25 +477,33 @@ Emma was somewhere inside the building, completely unaware of what was happening
 
 The man's attention shifted toward my necklace, visible beneath the open collar of my coat.
 
-“What's that worth?” the man asked, reaching toward it.
+“That necklace. Take it off,” the man ordered.
 
-“No!” I exclaimed, instinctively stepping backward.
+My hand instinctively went to the pendant.
+
+“Please, it's just something my mom gave me,” I pleaded.
+
+“I didn't ask where you got it,” he snapped, reaching toward my neck.
+
+I stepped backward.
 
 He shoved me against the brick wall.
 
-“Don't move!” the man shouted.
+“Don't move!” he shouted.
 
 I felt the cold metal of the gun press against my chest.
-
-“Please. Just take the purse. There's nothing valuable about the necklace,” I pleaded.
-
-“Then you won't miss it,” the man replied.
 
 He grabbed the pendant and yanked.
 
 I felt the chain dig painfully into the back of my neck before it snapped.
 
-The little Phoenix disappeared into his fist.
+A blinding pulse of golden-white light rippled outward from my chest, briefly illuminating the entire alley.
+
+The man recoiled, blinking rapidly as he stumbled back a step.
+
+For a moment, all I could see were white spots dancing across my vision.
+
+When my vision cleared, the little Phoenix was clutched in his fist.
 
 For several seconds, I stared at his hand.
 
@@ -509,17 +515,25 @@ Only this time, it was so overwhelming that I could barely think.
 
 “Give it back,” I demanded.
 
+The words came out before I'd even realized I was speaking.
+
 The man stared at me.
 
 “What?” he asked.
 
 “Give. It. Back,” I repeated.
 
+I knew I should've been terrified.
+
+He still had a gun. Every reasonable thought in my head should've been telling me to get away from him.
+
+But somehow, I wasn't afraid of him anymore.
+
 Heat began building deep within my chest, spreading through my shoulders and down my arms.
 
 My breathing grew heavier, and my fingers curled into fists.
 
-“Are you stupid? I've got a gun!” the man shouted, pushing it harder against me.
+“Are you stupid? I've got a gun!” the man shouted, stepping forward and pressing the barrel against my chest again.
 
 I barely acknowledged him.
 
@@ -571,9 +585,23 @@ I stared at it.
 
 Then I looked down at my own hand.
 
-There wasn't a mark on me.
+There wasn't a single burn.
 
-“What the fuck are you?!” the man screamed.
+But something wasn't right.
+
+My fingernails had elongated, tapering into sharp, slightly curved points.
+
+I slowly flexed my fingers.
+
+They almost looked like claws.
+
+“What the fuck...?” the man stammered.
+
+His eyes moved from my hand to my face.
+
+He took another step backward.
+
+“Stay away from me!” he shouted.
 
 He scrambled backward, nearly falling over before turning and running down the alley, my purse still hanging from his arm.
 
@@ -583,7 +611,7 @@ Although some part of me desperately wanted to.
 
 I stood there breathing heavily, watching him disappear around the corner, my hands trembling as the heat continued coursing through my body.
 
-What the hell had just happened?
+I couldn't make sense of any of it.
 
 My attention drifted toward the pavement.
 
@@ -591,7 +619,7 @@ There, beside the discarded gun, lay my little silver Phoenix and its broken cha
 
 Mom's words suddenly came back to me.
 
-*I don't want you taking this necklace off.*
+*Would you please keep it on? For me?*
 
 Oh, God.
 
@@ -643,9 +671,9 @@ Angrier than I'd ever been in my entire life.
 
 I closed my eyes and took several deep breaths, desperately trying to calm myself down.
 
-“Stella?”
+“Stella?” a familiar voice called.
 
-I recognized the voice immediately.
+I recognized it immediately.
 
 “Stella! What are you doing over here?” Emma called as her footsteps approached.
 
@@ -657,35 +685,37 @@ Tears were streaming down my cheeks, carrying streaks of black mascara with them
 
 Emma stopped dead in her tracks.
 
-Her eyes widened, and her lips parted slightly. For a moment, she looked absolutely terrified.
+Her eyes widened, and her lips parted slightly. For a moment, she looked terrified.
+
+Then something in her expression changed.
+
+“Stella, look at me, sweetie,” Emma said softly, approaching me.
 
 “Emma?” I managed to say.
 
-She quickly glanced toward the nightclub entrance before rushing over to me.
-
-“Oh, God. Stella,” Emma whispered, pulling me into her arms and gently pressing my face against her shoulder.
+She quickly glanced toward the nightclub entrance before pulling me into her arms and gently pressing my face against her shoulder.
 
 I couldn't remember when I'd started crying.
 
 I was terrified, confused, and still so unbelievably angry. Part of me wanted to scream, while another part desperately wanted someone to hold me.
 
-“Are you hurt?” Emma asked, keeping one hand against the back of my head.
-
-“I... I don't know,” I managed to reply.
-
-“What happened?” Emma asked.
+“What happened?” Emma asked, keeping one hand against the back of my head.
 
 “I got robbed,” I finally said, my voice cracking.
 
 Her entire body stiffened.
 
-“What?” Emma asked.
+“Where is he now?” Emma asked, looking past me into the alley.
 
-“He had a gun, Emma,” I explained, my voice beginning to break.
+“I don't know. He ran away,” I replied.
 
-I tried pulling away, but Emma gently guided my head back against her shoulder.
+“Did he hurt you?” she asked.
 
-“It's okay. Just stay with me for a minute,” Emma whispered, rubbing my back.
+“He had a gun, Emma,” I managed, my voice beginning to break.
+
+“Okay. I'm here now.” Emma pulled me closer. “You're not alone, sweetie.”
+
+I tried pulling away, but Emma gently guided my head back against her shoulder and rubbed my back.
 
 I didn't resist.
 
@@ -697,7 +727,13 @@ Emma loosened her embrace and brushed the hair away from my face, carefully stud
 
 She let out a quiet sigh of relief.
 
-Then her attention shifted downward.
+I glanced down at the broken pendant in my hand.
+
+My fingernails were back to normal.
+
+Had I imagined that earlier?
+
+Then Emma's attention shifted downward.
 
 “Stella, why is there blood on your jeans?” Emma asked.
 
@@ -705,11 +741,7 @@ Then her attention shifted downward.
 
 A dark red stain had spread across my left thigh. Near the center was a small tear in the denim.
 
-Emma immediately crouched in front of me.
-
-“Did he shoot you?!” Emma exclaimed.
-
-“No, I don't...”
+“Stella, I need you to look at me,” Emma said, crouching in front of me. “Did the gun go off?”
 
 The gunshot.
 
@@ -729,7 +761,7 @@ She carefully lowered me to the ground, supporting my back against the brick wal
 
 “Emma, it hurts!” I cried, squeezing my eyes shut.
 
-“I know, sweetie. I know. Just try to stay still,” Emma instructed, hurriedly retrieving her phone.
+“I've got you, sweetie. You're going to be okay,” Emma said, pressing her hand firmly against the wound. “I need you to stay still for me, okay?” She pulled out her phone with her free hand and put the call on speaker.
 
 I clutched the broken pendant against my chest as tears streamed down my face.
 
@@ -737,7 +769,11 @@ How had I not noticed?
 
 How the hell had I been walking around with a bullet wound without feeling anything?
 
-“Hello? I need an ambulance! My friend's been shot!” Emma exclaimed into her phone.
+“I need an ambulance. My friend's been shot,” Emma said into her phone.
+
+Her voice sounded remarkably steady.
+
+“We're outside the nightclub. She's conscious, but she's bleeding,” she told the dispatcher.
 
 My stomach began turning, and I suddenly felt lightheaded.
 
@@ -745,16 +781,20 @@ The surrounding buildings seemed to tilt slightly.
 
 “Emma?” I whimpered.
 
-“I'm right here, Stella,” Emma reassured me, taking hold of my hand.
+“I'm right here, sweetie,” she reassured me, setting her phone beside her knee and taking hold of my hand while maintaining pressure on my leg.
 
 “I think I'm going to be sick,” I muttered.
 
 My vision began to blur.
 
-“Stella? Hey, look at me!” Emma pleaded.
+“Stella? Look at me. Come on, sweetie. Stay with me,” Emma urged.
 
 I tried opening my eyes wider, but even that seemed to require more strength than I possessed.
 
-“STELLA!”
+“Stella?” Emma's voice wavered.
+
+I felt her fingers tighten around mine.
+
+“STELLA!” she cried.
 
 Her voice was the last thing I heard before everything went black.

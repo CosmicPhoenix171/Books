@@ -53,7 +53,7 @@ def main():
     torch.set_num_threads(min(4, os.cpu_count() or 1))
     pipeline = None
     manifest = {}
-    for n in (1, 2, 3):
+    for n in range(1, 6):
         src = ROOT / f"phoenix-rising/chapter-{n}.md"
         raw = src.read_bytes()
         source_hash = hashlib.sha256(raw).hexdigest()
@@ -74,6 +74,10 @@ def main():
                     for i, para in enumerate(paras):
                         start = position / RATE
                         for text in chunks(para):
+                            if not re.search(r"\w", text):
+                                stream.write(np.zeros(RATE, np.float32))
+                                position += RATE
+                                continue
                             for _, _, audio in pipeline(text, voice=VOICE, speed=1.0):
                                 if audio is None:
                                     raise RuntimeError(f"Empty audio for chapter {n} paragraph {i+1}")
@@ -98,7 +102,7 @@ def main():
                 data = {"chapter": n, "voice": VOICE, "render_version": VERSION, "source_sha256": source_hash, "duration": round(position / RATE, 3), "paragraphs": timings}
                 meta.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
         data = json.loads(meta.read_text())
-        manifest[str(n)] = {"audio": mp3.name, "timings": meta.name, "duration": data["duration"], "voice": VOICE}
+        manifest[str(n)] = {"audio": mp3.name, "timings": meta.name, "duration": data["duration"], "voice": VOICE, "source_sha256": source_hash}
         print(f"Chapter {n}: {data['duration']:.1f} seconds, {mp3.stat().st_size:,} bytes", flush=True)
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 

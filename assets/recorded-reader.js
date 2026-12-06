@@ -7,14 +7,15 @@ let cues=[], blocks=[], active=null, restored=false;
 const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catch(e){return {}}};
 const initial=read();
 function save(){try{localStorage.setItem(key,JSON.stringify({time:audio.currentTime||0,rate:audio.playbackRate||1,follow:$('recorded-follow').checked}))}catch(e){}}
-const norm=s=>s.replace(/\s+/g,' ').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').trim();
+const norm=s=>s.replace(/…/g,'...').replace(/\s+/g,' ').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').trim();
 async function init(){
  try{
   const response=await fetch(base+'manifest.json',{cache:'no-cache'});
   if(!response.ok)throw Error('not published');
   const manifest=await response.json(), item=manifest[String(chapter)];
-  if(!item||!/^chapter-[123]\.mp3$/.test(item.audio)||!/^chapter-[123]\.json$/.test(item.timings))throw Error('not published');
-  const file=base+item.audio;
+  if(!item||item.audio!==`chapter-${chapter}.mp3`||item.timings!==`chapter-${chapter}.json`)throw Error('not published');
+  const revision=/^[a-f0-9]{64}$/.test(item.source_sha256)?'?v='+item.source_sha256:'';
+  const file=base+item.audio+revision;
   audio.src=file;audio.hidden=false;$('recorded-tools').hidden=false;
   $('recorded-download').href=file;$('recorded-download').download='Atherien-Chapter-'+chapter+'-Heart.mp3';
   const mins=Math.round(Number(item.duration)/60);
@@ -22,7 +23,7 @@ async function init(){
   if([.85,1,1.15,1.3,1.5].includes(initial.rate)){$('recorded-speed').value=String(initial.rate);audio.playbackRate=initial.rate}
   if(typeof initial.follow==='boolean')$('recorded-follow').checked=initial.follow;
   try{
-   const res=await fetch(base+item.timings,{cache:'no-cache'});if(!res.ok)return;
+   const res=await fetch(base+item.timings+revision,{cache:'no-cache'});if(!res.ok)return;
    const data=await res.json();const candidates=Array.from(document.querySelector('.chapter-content').querySelectorAll('p,li,blockquote')).filter(el=>!el.querySelector('p,li,blockquote')&&el.textContent.trim());
    if(data.paragraphs.length===candidates.length&&data.paragraphs.every((x,i)=>norm(x.text)===norm(candidates[i].textContent))){cues=data.paragraphs;blocks=candidates}
   }catch(e){}
