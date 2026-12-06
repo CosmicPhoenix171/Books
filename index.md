@@ -43,9 +43,7 @@ title: "Journey Through Worlds"
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>Trilogy in development</div><h3><a href="{{ '/the-mortal-game/' | relative_url }}">The Mortal Game</a></h3><p>A goddess’s forbidden love condemns a mortal to a deadly competition for godhood.</p><a class="card-link" href="{{ '/the-mortal-game/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="development" data-search="How to Become a Supervillain Dark superhero fiction A man who loses everything begins to question whether justice ever existed.">
-  <a class="book-cover" href="{{ '/how-to-become-a-supervillain/' | relative_url }}" aria-label="Explore How to Become a Supervillain" style="--cover-bg:#3b222f;--cover-ink:#f3b3c3">
-    <span class="cover-index">SV / 06</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 13 81 27l-5 36-26 24-26-24-5-36Z"/><path d="m53 15-13 31 16 10-15 27m-18-48 20 6m14 17 20 4"/></svg><span class="cover-label">Dark superhero fiction</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/how-to-become-a-supervillain/' | relative_url }}" aria-label="Explore How to Become a Supervillain"><img src="{{ '/assets/covers/supervillain.webp' | relative_url }}" alt="How to Become a Supervillain cover showing a grieving man in damaged armor beside a torn family photograph in the rain" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/how-to-become-a-supervillain/' | relative_url }}">How to Become a Supervillain</a></h3><p>A man who loses everything begins to question whether justice ever existed.</p><a class="card-link" href="{{ '/how-to-become-a-supervillain/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="SCP-5437 Anomalous fiction An anomalous entity whose romantic attachments can alter the behavior of those around her.">
