@@ -196,3 +196,27 @@ img{max-width:100%;height:auto}
 }
 @media(max-height:460px) and (orientation:landscape){.site-header{position:static}html{scroll-padding-top:12px}}
 @media(hover:none){.book-card:hover,.card:hover{border-color:var(--border)}.btn-primary:hover,.btn-secondary:hover{filter:none}}
+
+/* Atherien narration: native reader and mobile playback dock. */
+.heart-reader{border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:16px;margin:20px 0}
+.heart-reader-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.heart-reader-head h2{font-size:22px;margin:0 0 12px}.heart-reader-head p{margin:0 0 4px}
+.heart-count{font-size:12px;color:var(--muted);text-align:right;max-width:42%}
+.heart-reader-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.heart-reader button,.heart-dock button,.heart-options select{min-height:44px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);border-radius:8px;font-size:14px;padding:8px 12px}
+.heart-reader .heart-primary{background:var(--button);color:var(--button-text);font-weight:700}
+.heart-reader button:disabled,.heart-options select:disabled{opacity:.55;cursor:default}
+.heart-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px;margin:12px 0}
+.heart-options label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);min-width:0}
+.heart-options select{width:100%;min-width:0;font-size:14px}
+.heart-follow{display:flex;gap:8px;align-items:center;min-height:44px;font-size:14px}
+.heart-follow input{accent-color:var(--accent);width:18px;height:18px}
+.heart-reader progress{display:block;width:100%;height:8px;accent-color:var(--accent);margin-top:14px}
+#heart-status{font-size:13px;color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere}
+.chapter-content .heart-active{background:var(--surface-2);outline:1px solid var(--accent);outline-offset:4px;border-radius:3px}
+.heart-dock{position:fixed;z-index:40;bottom:0;left:0;right:0;background:var(--surface);border-top:1px solid var(--border);padding:10px max(14px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left));display:flex;align-items:center;justify-content:center;gap:8px}
+.heart-dock>div{min-width:0;margin-right:8px;flex:0 1 230px}.heart-dock strong,.heart-dock small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.heart-dock small{color:var(--muted);font-size:12px}
+.heart-dock button{flex:none;min-width:44px}.heart-dock #heart-dock-play{min-width:70px;background:var(--button);color:var(--button-text)}
+body.heart-dock-open{padding-bottom:calc(85px + env(safe-area-inset-bottom,0px))}
+@media(max-width:700px){.heart-reader{padding:12px}.heart-reader-actions{gap:6px}.heart-reader-actions button{flex:1 1 20%;padding:8px 5px}.heart-options{grid-template-columns:1fr 1fr}.heart-options label:first-child{grid-column:1/-1}.heart-options select{font-size:16px}.heart-dock{gap:5px}.heart-dock>div{margin-right:0;flex:1}.heart-dock button{padding:8px 6px}.heart-dock strong{font-size:12px}.heart-dock small{font-size:10px}}
+@media(max-width:350px){.heart-dock>div{display:none}.heart-dock #heart-dock-play{flex:1}}

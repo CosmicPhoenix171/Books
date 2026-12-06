@@ -26,7 +26,29 @@ layout: default
     <select id="reader-size"><option value="1">Small</option><option value="1.15" selected>Default</option><option value="1.35">Large</option><option value="1.6">Extra large</option></select>
     <button id="resume-position" type="button" hidden>Resume reading</button>
   </div>
+  {% if page.book == 'atherien' and page.chapter_number <= 3 %}
+  <section class="heart-reader" aria-label="Audio narration">
+    <div class="heart-reader-head"><div><p class="eyebrow">Audio edition</p><h2>Listen with Kokoro Heart</h2></div><span class="heart-count" id="heart-count" aria-live="polite"></span></div>
+    <div class="heart-reader-actions"><button type="button" id="heart-play" class="heart-primary">Play</button><button type="button" id="heart-back" aria-label="Previous passage">Previous</button><button type="button" id="heart-next" aria-label="Next passage">Next</button><button type="button" id="heart-stop">Stop</button></div>
+    <div class="heart-options">
+      <label>Voice engine<select id="heart-engine"><option value="heart">Kokoro Heart (AI)</option><option value="browser">Device voice</option></select></label>
+      <label>Speed<select id="heart-speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select></label>
+      <label>AI processing<select id="heart-compute"><option value="auto">Automatic</option><option value="cpu">Compact CPU</option><option value="gpu">GPU if supported</option></select></label>
+    </div>
+    <label class="heart-follow"><input id="heart-follow" type="checkbox" checked> Follow along in the chapter</label>
+    <div class="heart-reader-actions"><button type="button" id="heart-generate">Generate entire chapter</button><button type="button" id="heart-cancel" hidden>Cancel generation</button></div>
+    <progress id="heart-progress" value="0" max="100" aria-label="Narration progress"></progress>
+    <p id="heart-status" role="status" aria-live="polite">Choose Play for on-demand narration, or generate the chapter first. Heart downloads its voice model on first use; generated audio is stored on this device when space is available.</p>
+  </section>
+  {% endif %}
   <div class="chapter-content">{{ content }}</div>
+  {% if page.book == 'atherien' and page.chapter_number <= 3 %}
+  <div class="heart-dock" id="heart-dock" hidden aria-label="Narration controls">
+    <div><strong id="heart-dock-label">Kokoro Heart</strong><small id="heart-dock-count">Ready</small></div>
+    <button type="button" id="heart-dock-back" aria-label="Previous passage">‹</button><button type="button" id="heart-dock-play">Pause</button><button type="button" id="heart-dock-next" aria-label="Next passage">›</button><button type="button" id="heart-dock-stop" aria-label="Stop narration">×</button>
+  </div>
+  <script src="{{ '/assets/heart-reader.js' | relative_url }}?v=1" defer></script>
+  {% endif %}
   <nav class="chapter-nav" aria-label="Chapter navigation">
     {% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← Previous</a>{% endif %}
     <a href="{{ book_url | relative_url }}">All chapters</a>
