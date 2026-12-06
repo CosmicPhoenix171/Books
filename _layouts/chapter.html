@@ -1,98 +1,69 @@
----
-layout: default
----
 {% assign chapters = site.pages | where: "book", page.book | sort: "chapter_number" %}
 {% assign book_url = '/table-of-contents/' %}
-{% assign book_name = page.book %}
+{% assign book_name = page.book_title | default: page.book %}
 {% if page.book == 'atherien' %}{% assign book_url = '/phoenix-rising/' %}{% assign book_name = 'Atherien' %}{% endif %}
 {% if page.book == 'accidental-reaper' %}{% assign book_url = '/accidental-reaper/' %}{% assign book_name = 'The Accidental Reaper' %}{% endif %}
 {% if page.book == 'g-plus-plus' %}{% assign book_url = '/g-plus-plus/' %}{% assign book_name = 'G++' %}{% endif %}
 {% if page.book == 'the-mortal-game' %}{% assign book_url = '/the-mortal-game/' %}{% assign book_name = 'The Mortal Game' %}{% endif %}
 {% if page.book == 'how-to-become-a-supervillain' %}{% assign book_url = '/how-to-become-a-supervillain/' %}{% assign book_name = 'How to Become a Supervillain' %}{% endif %}
+{% if page.book == 'scp-5437' %}{% assign book_url = '/' %}{% assign book_name = 'SCP-5437 Dossier' %}{% endif %}
 {% assign prev = nil %}{% assign next = nil %}{% assign previous = nil %}{% assign found = false %}
 {% for item in chapters %}
   {% if found %}{% assign next = item %}{% break %}{% endif %}
   {% if item.url == page.url %}{% assign prev = previous %}{% assign found = true %}{% endif %}
   {% assign previous = item %}
 {% endfor %}
-{% assign words = content | strip_html | number_of_words %}
-{% assign minutes = words | plus: 199 | divided_by: 200 %}
-<article class="chapter" data-book="{{ page.book | escape }}" data-chapter="{{ page.chapter_number }}">
-  <p class="chapter-meta"><a href="{{ book_url | relative_url }}">{{ book_name | escape }}</a> · Chapter {{ page.chapter_number }}</p>
-  <h1>{{ page.title | escape }}</h1>
-  <p class="reading-time">{{ minutes }} min read · {{ words }} words</p>
-  <div class="reader-tools" role="group" aria-label="Reading settings">
-    <label for="reader-size">Text size</label>
-    <select id="reader-size"><option value="1">Small</option><option value="1.15" selected>Default</option><option value="1.35">Large</option><option value="1.6">Extra large</option></select>
-    <button id="resume-position" type="button" hidden>Resume reading</button>
-  </div>
-  {% if page.book == 'atherien' and page.chapter_number <= 5 %}
-  <section class="heart-reader recorded-reader" aria-label="Recorded audiobook" data-audio-dir="{{ '/assets/audio/atherien/' | relative_url }}">
-    <p class="eyebrow">Recorded audio edition · Kokoro Heart</p>
-    <h2>Listen to this chapter</h2>
-    <p id="recorded-status" role="status" aria-live="polite">Checking for the pre-generated recording…</p>
-    <audio id="recorded-audio" controls preload="none" hidden></audio>
-    <div id="recorded-tools" hidden><label>Playback speed <select id="recorded-speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select></label> <label class="recorded-follow"><input type="checkbox" id="recorded-follow" checked> Follow text</label> <a id="recorded-download" download>Download MP3</a></div>
-  </section>
-  <details class="desktop-heart" id="desktop-heart" hidden><summary>Desktop only: live AI narration tools</summary>
-  <section class="heart-reader" aria-label="Desktop live audio narration">
-    <div class="heart-reader-head"><div><p class="eyebrow">Audio edition</p><h2>Listen with Kokoro Heart</h2></div><span class="heart-count" id="heart-count" aria-live="polite"></span></div>
-    <div class="heart-reader-actions"><button type="button" id="heart-play" class="heart-primary">Play</button><button type="button" id="heart-back" aria-label="Previous passage">Previous</button><button type="button" id="heart-next" aria-label="Next passage">Next</button><button type="button" id="heart-stop">Stop</button></div>
-    <div class="heart-options">
-      <label>Voice engine<select id="heart-engine"><option value="heart">Kokoro Heart (AI)</option><option value="browser">Device voice</option></select></label>
-      <label>Speed<select id="heart-speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select></label>
-      <label>AI processing<select id="heart-compute"><option value="auto">Automatic</option><option value="cpu">Compact CPU</option><option value="gpu">GPU if supported</option></select></label>
-    </div>
-    <label class="heart-follow"><input id="heart-follow" type="checkbox" checked> Follow along in the chapter</label>
-    <div class="heart-reader-actions"><button type="button" id="heart-generate">Generate entire chapter</button><button type="button" id="heart-cancel" hidden>Cancel generation</button></div>
-    <progress id="heart-progress" value="0" max="100" aria-label="Narration progress"></progress>
-    <p id="heart-status" role="status" aria-live="polite">Choose Play for on-demand narration, or generate the chapter first. Heart downloads its voice model on first use; generated audio is stored on this device when space is available.</p>
-  </section>
-  </details>
-  {% endif %}
-  <div class="chapter-content">{{ content }}</div>
-  {% if page.book == 'atherien' and page.chapter_number <= 5 %}
-  <div class="heart-dock" id="heart-dock" hidden aria-label="Narration controls">
-    <div><strong id="heart-dock-label">Kokoro Heart</strong><small id="heart-dock-count">Ready</small></div>
-    <button type="button" id="heart-dock-back" aria-label="Previous passage">‹</button><button type="button" id="heart-dock-play">Pause</button><button type="button" id="heart-dock-next" aria-label="Next passage">›</button><button type="button" id="heart-dock-stop" aria-label="Stop narration">×</button>
-  </div>
-  <script src="{{ '/assets/recorded-reader.js' | relative_url }}?v=2" defer></script>
-  <script src="{{ '/assets/heart-reader.js' | relative_url }}?v=3" defer></script>
-  {% endif %}
-  <nav class="chapter-nav" aria-label="Chapter navigation">
-    {% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← Previous</a>{% endif %}
-    <a href="{{ book_url | relative_url }}">All chapters</a>
-    {% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next →</a>{% else %}<span class="reading-time">Latest chapter</span>{% endif %}
-  </nav>
-</article>
-<script>
-(function () {
-  const article = document.querySelector('.chapter');
-  const size = document.getElementById('reader-size');
-  const resume = document.getElementById('resume-position');
-  const key = 'sv:chapter:' + article.dataset.book + ':' + article.dataset.chapter;
-  const bookKey = 'sv:book:' + article.dataset.book;
-  const read = k => { try { return localStorage.getItem(k); } catch (_) { return null; } };
-  const write = (k, v) => { try { localStorage.setItem(k, v); } catch (_) {} };
-  const savedSize = read('sv:reader-size');
-  if (Array.from(size.options).some(o => o.value === savedSize)) size.value = savedSize;
-  const applySize = () => document.documentElement.style.setProperty('--reader-font', size.value + 'rem');
-  applySize();
-  size.addEventListener('change', () => { applySize(); write('sv:reader-size', size.value); });
-  const saved = Number(read(key));
-  const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  if (saved > 0.01 && saved <= 1) {
-    resume.hidden = false;
-    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'instant'}); resume.hidden = true; });
-  }
-  let timer;
-  const save = () => {
-    const max = maxScroll();
-    if (max > 0) write(key, String(Math.max(0, Math.min(1, window.scrollY / max))));
-    write(bookKey, article.dataset.chapter);
-  };
-  write(bookKey, article.dataset.chapter);
-  window.addEventListener('scroll', () => { clearTimeout(timer); timer = setTimeout(save, 150); }, {passive:true});
-  window.addEventListener('pagehide', () => { if (timer) { clearTimeout(timer); save(); } });
-})();
-</script>
+
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090611">
+<title>{{ book_name | escape }} · {{ page.title | escape }} | Stellar Vail</title>
+{% assign cover = page.image %}{% if page.book == 'atherien' %}{% assign cover = '/assets/covers/atherien.webp' %}{% endif %}
+{% if cover %}<meta property="og:image" content="{{ cover | absolute_url }}">{% endif %}
+<link rel="icon" href="{{ '/assets/brand.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=1"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=cover1">
+</head><body>
+<header class="top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a> {{ book_name | escape }} <span>/ Reading Studio</span></div>
+<nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a></nav></header>
+<div class="layout"><main class="main"><div class="intro{% if cover %} studio-book-intro{% endif %}">
+{% if cover %}<img class="studio-book-cover" src="{{ cover | relative_url }}" alt="{{ book_name | escape }} cover" width="1024" height="1536">{% endif %}
+<div class="studio-book-copy"><div class="eyebrow">Manuscript · <span id="chapterRevision">{{ page.revision | default: 'Current manuscript' | escape }}</span></div><h1>{{ book_name | escape }}</h1><div class="subtitle">{{ page.title | escape }} · Reading and annotation studio</div>
+<div class="toolbar"><button class="btn small" id="bookmark">★ Save reading position</button><button class="btn small" id="restore">↩ Resume where I left off</button><button class="btn small" id="notesJump">✎ Notes</button><button class="btn small" id="highlightNote" type="button">Note highlighted text</button></div></div></div>
+<section class="controls" aria-label="Narration controls"><div class="eyebrow" style="margin-bottom:11px">Text-to-speech narration</div>
+<div class="controlrow"><button class="btn primary" id="play">▶ Play</button><button class="btn" id="stop">■ Stop</button><button class="btn" id="back">↶ Previous</button><button class="btn" id="next">Next ↷</button><span class="grow"></span><label for="speed">Speed <strong id="speedLabel">1.0×</strong></label><input id="speed" type="range" min="0.6" max="1.8" value="1" step="0.1"></div>
+<div class="setting"><label for="engine">Narration engine</label><select id="engine"><option value="heart">Kokoro Heart · natural AI voice</option><option value="browser">Device voices · quick fallback</option></select><p class="hint" id="engineHelp" style="margin:8px 0 0">Fast Heart uses GPU acceleration if supported (first download around 310 MB), otherwise the smaller CPU model. It prepares upcoming sentences and saves generated audio for faster replay.</p></div>
+<div id="heartLoading" class="heart-loading" hidden>
+  <div class="heart-loading-head"><strong id="heartStage">Loading Kokoro Heart</strong><span id="heartPercent" class="heart-loading-number">Preparing…</span></div>
+  <div id="heartTrack" class="heart-progress-track is-indeterminate" role="progressbar" aria-label="Kokoro Heart model download" aria-valuemin="0" aria-valuemax="100"><div id="heartFill" class="heart-progress-fill"></div></div>
+  <p id="heartDetails" class="heart-loading-details">Preparing the voice engine…</p>
+</div>
+<div class="setting"><label for="voice">Device narrator voice</label><select id="voice"><option value="">Default device voice</option></select></div>
+<div class="progress"><div id="bar"></div></div><p class="status" id="status">Press Play to begin. Tap a sentence to attach notes, then select Read selection to listen from it.</p>
+<audio id="studioAudio" controls preload="none" hidden aria-label="Recorded audiobook"></audio><a id="studioDownload" hidden download>Download Heart MP3</a></section>
+
+<article id="chapter" data-book="{{ page.book | escape }}" data-chapter="{{ page.chapter_number | default: 1 }}" data-title="{{ book_name | escape }}" data-chapter-title="{{ page.title | escape }}" data-revision="{{ page.revision | default: 'Current manuscript' | escape }}"{% if page.audio_manifest %} data-audio-manifest="{{ page.audio_manifest | relative_url }}"{% elsif page.book == 'atherien' %} data-audio-manifest="{{ '/assets/audio/atherien/manifest.json' | relative_url }}"{% endif %}>{{ content }}</article>
+<nav class="studio-navigation" aria-label="Chapter navigation">{% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% endif %}</nav></main>
+<aside class="side" id="notesPanel"><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
+<p class="hint">Tap a sentence or highlight a passage, then choose Notes on highlighted text. Your notes stay in this browser until exported.</p>
+<div class="eyebrow" style="margin-bottom:8px">Selected passage</div><div id="chosen" class="hint">No passage selected. A general chapter note will be created.</div>
+<label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
+<div class="toolbar"><button class="btn primary" id="addNote">Save note</button><button class="btn" id="playSelection">▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
+<hr><div class="sectionhead"><h2>Saved notes</h2></div><div id="notes"><p class="empty">No notes yet.</p></div>
+<hr><div class="toolbar"><button class="btn" id="exportNotes">↓ Export notes</button><button class="btn" id="exportAll">↓ Export review</button></div>
+<p class="hint" style="margin-top:12px">Export a review file and share it in ChatGPT when you want the chapter rewritten with your comments.</p>
+<hr><h2>Reading preferences</h2>
+<div class="setting"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"></div>
+<div class="setting"><label for="autoScroll"><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div>
+<p class="hint" style="margin-top:22px">Heart uses the original Kokoro neural voice. It requires a substantial first-time download and runs locally in the browser; performance varies by device. Device voices remain available if Heart does not load. Keep this page open while listening.</p>
+</aside></div>
+<nav class="playback-dock" aria-label="Persistent narration controls">
+ <div class="dock-progress" aria-hidden="true"><div id="dockProgress"></div></div>
+ <div class="dock-caption"><strong>{{ book_name | escape }} · {{ page.title | escape }}</strong><span id="dockStatus">Ready to listen</span></div>
+ <div class="dock-actions">
+  <button class="btn dock-skip" id="dockBack" type="button" aria-label="Previous sentence" title="Previous sentence">↶</button>
+  <button class="btn primary dock-play" id="dockPlay" type="button" aria-label="Play narration">▶ Play</button>
+  <button class="btn dock-skip" id="dockNext" type="button" aria-label="Next sentence" title="Next sentence">↷</button>
+ </div>
+</nav>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=1" defer></script></body></html>
