@@ -25,7 +25,7 @@ image: /assets/covers/atherien.webp
 {% for chapter in chapters %}
   <a class="card" data-chapter="{{ chapter.chapter_number }}" href="{{ chapter.url | relative_url }}">
     <h3>{{ chapter.title | escape }}</h3>
-    {% if chapter.chapter_number <= 3 %}<p class="eyebrow">Kokoro Heart audio available</p>{% endif %}
+    {% if chapter.chapter_number <= 3 %}<p class="eyebrow">Kokoro Heart audio edition</p>{% endif %}
     <p>{{ chapter.content | markdownify | strip_html | truncatewords: 27 | escape }}</p>
   </a>
 {% endfor %}

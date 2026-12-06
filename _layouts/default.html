@@ -8,7 +8,7 @@
 <title>{{ page.title | default: site.title | escape }} | Stellar Vail</title>
 {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{{ page.image | absolute_url }}">{% endif %}
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand.svg' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=heart1">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=recorded1">
 <script>try{const t=localStorage.getItem('sv:theme');if(['cosmic','night','paper'].includes(t))document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="{% if page.url == '/' %}home-page{% elsif page.layout == 'chapter' %}reading-page{% else %}inner-page{% endif %}">

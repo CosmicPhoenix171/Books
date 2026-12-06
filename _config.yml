@@ -5,3 +5,7 @@ baseurl: "/Books"
 markdown: kramdown
 permalink: pretty
 plugins: []
+
+exclude:
+  - scripts
+  - README.md

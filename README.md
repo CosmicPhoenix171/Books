@@ -32,3 +32,7 @@ The public Atherien title is provisional. Keep the existing `/phoenix-rising/` U
 ## Stellar Vail design
 
 Shared styles live in `assets/site.css`, with a lightweight SVG identity in `assets/brand.svg`. The homepage uses the existing Stellar Vail music site artwork and includes local search and availability filters. Cosmic, Night and Paper themes are stored in the browser. The standalone Still Operational reading studio retains its original narration and notes scripts.
+
+## Pre-generated Atherien narration
+
+The Render Atherien audiobooks workflow renders the existing Markdown of chapters 1–3 with Kokoro's af_heart voice at 24 kHz and encodes one 96 kbps MP3 per chapter, with paragraph timestamps. It commits the files to assets/audio/atherien and requests a Pages rebuild. Run the workflow manually if needed from Actions. If a token-based push does not trigger Pages, request a rebuild from the Pages settings or make a normal commit after the audio files are present. The website streams these files on phones; desktop live AI remains optional. Generated audio is not present until a successful render.

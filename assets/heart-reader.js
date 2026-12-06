@@ -3,6 +3,9 @@
 'use strict';
 const $=id=>document.getElementById(id), root=document.querySelector('.chapter-content'), article=document.querySelector('.chapter');
 if(!root||!$('heart-play'))return;
+const mobile=matchMedia('(max-width: 900px), (pointer: coarse)').matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+if(mobile)return;
+$('desktop-heart').hidden=false;
 const key='sv:heart:atherien:'+article.dataset.chapter, voice='af_heart', modelId='onnx-community/Kokoro-82M-v1.0-ONNX';
 const units=[];
 const blocks=Array.from(root.querySelectorAll('p,li,blockquote')).filter(el=>!el.querySelector('p,li,blockquote'));
@@ -117,6 +120,7 @@ async function speak(t){
  }catch(e){if(t===token&&sequence===speakSequence)stop('Heart could not play: '+(e?.message||'unknown error')+'. Try Compact CPU or Device voice.')}
 }
 function startAt(i){
+ document.getElementById('recorded-audio')?.pause();
  if(generating)return;
  token++;haltAudio();playing=true;paused=false;mark(i);
  if(settings.engine==='heart'){if(!AudioCtor){stop('Audio is not supported. Choose Device voice.');return}
@@ -132,6 +136,7 @@ function toggle(){
  status(paused?'Paused.':'Narration resumed.');update();
 }
 async function generateAll(){
+ document.getElementById('recorded-audio')?.pause();
  if(playing||generating||settings.engine!=='heart')return;
  if(!await db()){status('Persistent browser storage is unavailable. Use Play to generate on demand.');return}
  if(playing||generating||settings.engine!=='heart')return;

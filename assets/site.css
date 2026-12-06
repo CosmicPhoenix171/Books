@@ -220,3 +220,13 @@ img{max-width:100%;height:auto}
 body.heart-dock-open{padding-bottom:calc(85px + env(safe-area-inset-bottom,0px))}
 @media(max-width:700px){.heart-reader{padding:12px}.heart-reader-actions{gap:6px}.heart-reader-actions button{flex:1 1 20%;padding:8px 5px}.heart-options{grid-template-columns:1fr 1fr}.heart-options label:first-child{grid-column:1/-1}.heart-options select{font-size:16px}.heart-dock{gap:5px}.heart-dock>div{margin-right:0;flex:1}.heart-dock button{padding:8px 6px}.heart-dock strong{font-size:12px}.heart-dock small{font-size:10px}}
 @media(max-width:350px){.heart-dock>div{display:none}.heart-dock #heart-dock-play{flex:1}}
+
+.recorded-reader audio{display:block;width:100%;max-width:100%;margin:12px 0}
+.recorded-reader h2{font-size:22px;margin:4px 0 10px}
+#recorded-status{font-size:14px;color:var(--muted)}
+#recorded-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:14px}
+#recorded-tools select{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;min-height:44px;padding:6px 10px;color:var(--text);font-size:16px}
+.recorded-follow{display:flex;align-items:center;gap:6px;min-height:44px}
+#recorded-download{min-height:44px;display:flex;align-items:center}
+.desktop-heart{margin:16px 0}.desktop-heart summary{cursor:pointer;color:var(--muted);padding:8px 0}
+@media(max-width:900px),(pointer:coarse){.desktop-heart{display:none!important}}
