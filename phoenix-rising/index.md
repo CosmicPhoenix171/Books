@@ -2,20 +2,22 @@
 layout: default
 title: "Atherien"
 permalink: /phoenix-rising/
+image: /assets/covers/atherien.webp
 ---
 
-# Atherien
-
-Urban fantasy · Supernatural mystery · Work in progress
-
-Stella’s ordinary college life begins to unravel when a scratch appears on her phoenix pendant. Emma’s reaction and her mother’s sudden concern leave Stella wondering what they know that she doesn't.
-
+<section class="book-detail">
+<div class="book-detail-art"><img src="{{ '/assets/covers/atherien.webp' | relative_url }}" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async"></div>
+<div class="book-detail-copy"><p class="eyebrow">Stellar Vail original fiction</p><h1>Atherien</h1>
+<p class="eyebrow">Urban fantasy · Supernatural mystery · Work in progress</p>
+<p>Stella’s ordinary college life begins to unravel when a scratch appears on her phoenix pendant. Emma’s reaction and her mother’s sudden concern leave Stella wondering what they know that she doesn't.</p>
 {% assign chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
 <div class="book-actions">
   {% assign first = chapters | first %}
   {% if first %}<a class="btn-primary" href="{{ first.url | relative_url }}">Begin Chapter One</a>{% endif %}
   <a id="continue-reading" hidden>Continue reading</a>
 </div>
+</div>
+</section>
 
 ## Chapters
 

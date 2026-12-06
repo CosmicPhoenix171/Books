@@ -19,9 +19,7 @@ title: "Journey Through Worlds"
 </div>
 <div class="catalog">
 <article class="book-card" data-status="available" data-search="Atherien Urban fantasy A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.">
-  <a class="book-cover" href="{{ '/phoenix-rising/' | relative_url }}" aria-label="Explore Atherien" style="--cover-bg:#452342;--cover-ink:#ffe0ac">
-    <span class="cover-index">SV / 01</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 90C30 71 13 64 10 26c18 7 32 18 40 36 8-18 22-29 40-36-3 38-20 45-40 64Z"/><path d="M50 62c-8-14-9-26 0-43 9 17 8 29 0 43ZM20 41l24 32m36-32L56 73M50 90V74"/></svg><span class="cover-label">Urban fantasy</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/phoenix-rising/' | relative_url }}" aria-label="Explore Atherien"><img src="{{ '/assets/covers/atherien.webp' | relative_url }}" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>4 chapters</div><h3><a href="{{ '/phoenix-rising/' | relative_url }}">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="{{ '/phoenix-rising/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Still Operational Military sci-fi A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.">

@@ -102,3 +102,13 @@ a.card{display:block;text-decoration:none}
 @media(max-width:850px){.catalog{grid-template-columns:repeat(2,minmax(0,1fr))}.header-inner{gap:18px}.hero{min-height:310px}.site-main{padding-top:30px}}
 @media(max-width:560px){.header-inner{padding:10px 16px;gap:12px;flex-wrap:wrap;min-height:0}.brand img{width:34px;height:34px}.brand strong{font-size:13px}.brand small{font-size:9px}.theme-button{margin-left:auto;padding:8px}.theme-button span{display:none}.site-nav{order:3;width:100%;margin:0;gap:24px}.site-nav a{font-size:13px;padding:4px 0}.site-main{padding:20px 16px 44px}.hero{border-radius:14px;min-height:300px;padding:26px 22px;background-position:center,right center}.hero h1{font-size:44px}.hero p:not(.eyebrow){font-size:15px}.library-head{margin-top:32px;align-items:flex-start}.library-head h2{font-size:26px}.catalog{grid-template-columns:1fr;gap:14px}.book-cover{min-height:150px}.book-card-body{padding:17px}.library-controls{gap:12px}.filter-group{width:100%}.filter-group button{flex:1}.site-footer{width:calc(100% - 32px);flex-direction:column}.chapter-content{line-height:1.8}.chapter-nav{justify-content:flex-start}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Atherien cover: original portrait proportions, no cropped title or wings. */
+.catalog .book-cover{height:240px;min-height:240px}
+.book-cover-art{background:#130b20;padding:0;align-items:center;justify-content:center}
+.book-cover-art img{height:100%;width:100%;object-fit:contain;display:block}
+.book-detail{display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-bottom:36px}
+.book-detail-art{max-width:300px;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.book-detail-art img{display:block;width:100%;height:auto}
+.book-detail-copy h1{margin:.3em 0 .4em}.book-detail-copy p{max-width:60ch}
+@media(max-width:560px){.catalog .book-cover{height:230px;min-height:230px}.book-detail{grid-template-columns:1fr;gap:22px}.book-detail-art{width:min(70%,250px);margin:0 auto}.book-detail-copy h1{font-size:42px}}
