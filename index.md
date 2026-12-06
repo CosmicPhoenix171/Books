@@ -12,14 +12,14 @@ title: "Journey Through Worlds"
 </section>
 
 <section id="library" aria-labelledby="library-title">
-<div class="library-head"><div><p class="eyebrow">The collection</p><h2 id="library-title">Explore stories</h2><p id="result-count">7 projects</p></div><a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a></div>
+<div class="library-head"><div><p class="eyebrow">The collection</p><h2 id="library-title">Explore stories</h2><p id="result-count" aria-live="polite">7 projects</p></div><a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a></div>
 <div class="library-controls">
 <label class="search-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="book-search" type="search" placeholder="Search stories or genres" aria-label="Search stories or genres"></label>
 <div class="filter-group" aria-label="Filter stories"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="available" aria-pressed="false">Read now</button><button type="button" data-filter="development" aria-pressed="false">In development</button></div>
 </div>
 <div class="catalog">
 <article class="book-card" data-status="available" data-search="Atherien Urban fantasy A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.">
-  <a class="book-cover book-cover-art" href="{{ '/phoenix-rising/' | relative_url }}" aria-label="Explore Atherien"><img src="{{ '/assets/covers/atherien.webp' | relative_url }}" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async"></a>
+  <a class="book-cover book-cover-art" href="{{ '/phoenix-rising/' | relative_url }}" aria-label="Explore Atherien"><img src="{{ '/assets/covers/atherien.webp' | relative_url }}" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>4 chapters</div><h3><a href="{{ '/phoenix-rising/' | relative_url }}">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="{{ '/phoenix-rising/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Still Operational Military sci-fi A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.">

@@ -21,7 +21,7 @@ layout: default
   <p class="chapter-meta"><a href="{{ book_url | relative_url }}">{{ book_name | escape }}</a> · Chapter {{ page.chapter_number }}</p>
   <h1>{{ page.title | escape }}</h1>
   <p class="reading-time">{{ minutes }} min read · {{ words }} words</p>
-  <div class="reader-tools" aria-label="Reading settings">
+  <div class="reader-tools" role="group" aria-label="Reading settings">
     <label for="reader-size">Text size</label>
     <select id="reader-size"><option value="1">Small</option><option value="1.15" selected>Default</option><option value="1.35">Large</option><option value="1.6">Extra large</option></select>
     <button id="resume-position" type="button" hidden>Resume reading</button>
@@ -51,7 +51,7 @@ layout: default
   const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
   if (saved > 0.01 && saved <= 1) {
     resume.hidden = false;
-    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'auto'}); resume.hidden = true; });
+    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'instant'}); resume.hidden = true; });
   }
   let timer;
   const save = () => {

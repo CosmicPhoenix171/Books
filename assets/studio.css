@@ -1,1 +1,36 @@
 :root{--bg:#090611;--panel:#150f20;--panel2:#21172e;--text:#f5effb;--muted:#c1aed3;--accent:#a4e8ef;--edge:#423051;--reading:rgba(164,232,239,.20)}.top,.side,.playback-dock{background:#120d1d}.top{gap:18px;flex-wrap:wrap}.studio-home{color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:9px;letter-spacing:.12em;font-size:11px;font-weight:750}.studio-home img{width:32px;height:32px}.top .brand{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.top nav a{text-decoration:none;color:var(--muted);font-size:13px}.top nav a:hover,.top nav a[aria-current=page]{color:var(--accent)}.controls,.note,.heart-loading,select,textarea,input[type=text]{background:var(--panel)}.primary{color:#10121c}.note{border-radius:9px}#chapter .sentence:hover{background:rgba(164,232,239,.1)}@media(max-width:600px){.top{padding:12px 16px}.top nav{gap:12px!important}.top .brand{gap:8px}}
+/* Keep the narration and revision controls usable at narrow phone widths. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+.top,.layout,.main,.side,.controls,.controlrow,.setting,.dock-caption{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.top{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+#chapter{overflow-wrap:anywhere}
+@media(max-width:700px){
+ body{padding-bottom:calc(106px + env(safe-area-inset-bottom,0px))}
+ .top{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));gap:6px}
+ .top .brand{font-size:12px;line-height:1.4}
+ .top nav{width:100%;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px!important}
+ .top nav a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:12px;text-align:center}
+ .main{padding:20px max(15px,env(safe-area-inset-right)) 30px max(15px,env(safe-area-inset-left))}
+ .side{padding:20px max(15px,env(safe-area-inset-right)) 24px max(15px,env(safe-area-inset-left))}
+ .intro h1{font-size:clamp(32px,9vw,43px)}
+ .intro{padding-bottom:16px;margin-bottom:16px}
+ .toolbar{gap:6px;margin-top:14px}
+ .toolbar .btn,.controlrow .btn{min-height:44px;white-space:normal;font-size:13px;flex:1 1 auto}
+ .controls{padding:12px;margin-bottom:24px}
+ .controlrow{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .controlrow .grow{display:none}
+ .controlrow input[type=range]{width:100%;max-width:none;min-height:44px}
+ .setting select,.side textarea{font-size:16px;width:100%;min-height:44px}
+ .setting input[type=range]{min-height:44px;max-width:100%}
+ .playback-dock{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:6px max(12px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left));min-height:0}
+ .dock-caption{display:block;line-height:1.2}
+ .dock-caption strong{font-size:11px}
+ .dock-caption span{display:none}
+ .dock-actions{display:flex;gap:6px;width:100%;justify-content:center}
+ .dock-actions .btn{min-height:44px;padding:8px 10px}
+ .dock-play{flex:1;min-width:0;max-width:180px}
+ .dock-skip{min-width:44px}
+ .note-actions{flex-wrap:wrap}
+ .note-actions .btn{min-height:44px}
+}
+@media(max-height:460px) and (orientation:landscape){.playback-dock{display:flex;gap:8px}.dock-caption{flex:1}.dock-actions{width:auto}.dock-play{min-width:90px}}
