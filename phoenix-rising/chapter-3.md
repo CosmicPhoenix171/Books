@@ -1,211 +1,760 @@
 ---
 layout: chapter
-title: "The First Confrontation"
+title: "Chapter Three"
 chapter_number: 3
-book: phoenix-rising
+book: atherien
 prev_url: /phoenix-rising/chapter-2/
-next_url:
+next_url: /phoenix-rising/chapter-4/
 ---
 
-Chapter 3: The First Confrontation
+By Friday afternoon, I'd had more than enough of this week.
 
-Stella woke up feeling exhausted, having spent the entire night tossing and turning. Her mind had been consumed with worry about what Madison might do with the video and how it would affect her life. Dark circles under her eyes were a testament to her restless night. As she dragged herself out of bed, she noticed she was still in the clothes from the night before. She sniffed herself and cringed at the stale smell.
+Between college assignments, Madison's irritating existence and Mom's increasingly frequent messages asking how I was feeling, I was desperate for a little time to myself.
 
-“I need a shower,” she muttered to herself, heading to the bathroom.
+Even showering had become an inconvenience. Keeping my necklace on meant constantly untangling my hair from the chain.
 
-The apartment was silent in the early morning light. The faint hum of the refrigerator and the distant chirping of birds outside were the only sounds breaking the stillness. The wooden floors creaked softly under Stella's feet as she made her way to the bathroom. She closed the door behind her and turned on the shower, the sound of water rushing out of the faucet echoing gently in the small room.
+I'd already caught it twice that morning.
 
-Stella caught sight of the pendant around her neck in the mirror. The crack seemed larger now. She gently touched the pendant, feeling a twinge of fear.
+Whatever. I needed a night out.
 
-She slipped out of her clothes, standing briefly in front of the mirror. The cool air against her skin contrasted with the warmth of the shower that awaited her. The bathroom filled with steam as the water heated up, creating a warm, foggy cocoon. The scent of her lavender soap mixed with the steam, providing a familiar and comforting aroma. She stepped into the shower, letting the warm water cascade over her, and let out a deep sigh, trying to let the stress wash away with it.
+“Hey, Emma! What are we doing tonight?” I called from the living room.
 
-The water felt soothing against her skin, but her thoughts were anything but. Worst-case scenarios played out in her mind, each one more terrifying than the last.
+“Probably watching movies. Why?” Emma replied from the kitchen.
 
-They’ll come for me. I’ll be hunted. I’ll put everyone I care about in danger. Mom will find out, and she’ll be so angry. What if they take me away from her? I can’t let that happen.
+“Let's go dancing!” I suggested, sitting up on the couch.
 
-Stella leaned against the shower wall, feeling the tears mix with the water on her face. The weight of the situation was almost unbearable. She took deep breaths, trying to calm herself, but the fear and anxiety were overwhelming.
+Emma appeared from around the corner, holding a bowl of cereal.
 
-I have to find a way out of this. I can’t let Madison ruin everything. I need to control my powers. I need to protect my friends, my mom, myself.
+“Wait, seriously?” Emma asked, her eyes lighting up.
 
-After a long while, Stella finally turned off the water and stepped out of the shower, feeling a little more composed but still deeply troubled. She wrapped herself in a fluffy towel, the fabric soft against her skin, and took a moment to breathe in the clean, fresh scent. She dressed quickly and joined Emma and Lucas in the living room.
+“Yeah! When was the last time we went out and actually did something fun?” I asked.
 
-The living room was bathed in soft morning light, filtering through the sheer curtains. The scent of freshly brewed coffee hung in the air, mingling with the faint aroma of breakfast from a neighboring apartment. The room was cozy and familiar, but today it felt heavy with the weight of their collective anxiety.
+“What? You didn't enjoy our exciting trip to the grocery store?” Emma teased, taking a bite of cereal.
 
-Lucas was already at his computer, his fingers flying over the keyboard. The soft clicking of keys was a comforting sound, a reminder of his constant presence and support. Emma was leaning against the kitchen counter, a worried expression on her face. She held a steaming mug of tea, the herbal scent wafting gently through the air. They both looked up as Stella entered, her fatigue evident but a new determination in her eyes.
+“As thrilling as that was, I think we can do better,” I replied.
 
-“We need to get that recording from Madison,” Stella said, her voice edged with desperation.
+“Ooh! We could get dressed up!” Emma exclaimed, abandoning her cereal on the coffee table.
 
-Lucas turned from his computer, the screen reflecting a series of complex codes. “I could try hacking into her phone to delete the video,” he suggested, his tone thoughtful.
+There she was.
 
-Emma shook her head, setting down her mug with a soft clink. “That's too risky. If she catches on, it could make things worse. We should try talking to her first, reason with her.”
+“We should invite Lucas,” I suggested, reaching for my phone.
 
-Stella sighed, feeling the weight of the situation pressing down on her. “We have to do something,” she insisted, her voice breaking slightly. “I can't let this get out.”
+Emma immediately started laughing.
 
-They quickly debated their options, their anxiety growing with each passing moment. Lucas’s analytical mind clashed with Emma’s logical but empathetic approach, while Stella’s fear and desperation added to the urgency.
+“Oh, this should be good,” Emma said, dropping onto the couch beside me.
 
-“What if she doesn’t listen to reason?” Lucas asked, concern evident in his voice.
+I called Lucas and put him on speakerphone.
 
-Emma looked at Stella with a sympathetic gaze. “We’ll have to make her listen. Maybe if we show her how serious this is for you…”
+“What's up?” Lucas answered.
 
-Stella rubbed her temples, trying to stave off a headache. “I don’t think she cares about how this affects me. She just wants to make my life miserable.”
+“We're going to a club tonight. You're coming with us,” I announced.
 
-The room fell silent for a moment, each of them lost in their thoughts. The subtle cracks in Stella’s pendant seemed to mock her, reminding her of the instability of her powers and the danger they posed.
+There was a rather lengthy silence.
 
-“We need a backup plan,” Lucas finally said. “If reasoning doesn’t work, we need to be ready to act quickly.”
+“Unfortunately, I have homework,” Lucas replied.
 
-Emma nodded. “Agreed. But we also need to make sure Stella can stay calm. If her powers flare up…”
+“It's Friday. Do it tomorrow,” I countered.
 
-Stella looked down at the pendant, her fingers brushing over the cracks. “I know. I’ll try my best.”
+“I've also got some programming I need to finish,” Lucas added.
 
-With a plan, however uncertain, forming in their minds, the trio prepared to face Madison before their morning classes, the weight of the upcoming confrontation heavy on their shoulders.
+“Your computer will survive without you for one evening,” Emma assured him.
 
-Unbeknownst to Stella and Emma, Lucas was determined to hack into Madison's phone regardless of the outcome of their confrontation. His fingers flew over the keyboard, setting up programs and scripts that would help him gain access to her phone. If their plan to reason with Madison didn’t work, he was prepared to take matters into his own hands.
+“I'm feeling a little tired, too,” Lucas said.
 
-The morning air at Illinois Central College was crisp and filled with the bustling energy of students making their way to classes. The campus was alive with activity, the sounds of laughter and conversation blending with the rustling of leaves and the distant hum of cars. Stella, Emma, and Lucas walked together, each lost in their own thoughts about the impending confrontation with Madison.
+“Take a nap,” I suggested.
 
-Stella's heart pounded in her chest, a constant reminder of her anxiety. She glanced around nervously, feeling as if everyone could see right through her. The pendant around her neck felt heavier than usual, the crack seeming to pulse with her every heartbeat.
+“I think I might be getting sick,” Lucas replied.
 
-As they turned a corner, they spotted Madison leaning casually against a lamppost, her phone in hand and a smug smile on her face. Stella’s stomach dropped, and she instinctively reached for Emma’s hand, seeking comfort.
+Emma covered her mouth, struggling not to laugh.
 
-“Well, well, if it isn’t my favorite trio,” Madison sneered, pushing herself off the lamppost and sauntering toward them.
+“Lucas, are you seriously developing an illness as we're having this conversation?” I asked.
 
-Stella's throat went dry. “What do you want, Madison?” she asked, trying to keep her voice steady.
+“It's entirely possible,” Lucas replied.
 
-Madison’s smile widened. “Oh, just a little chat. I have some... terms to discuss with you after class.”
+“What are your symptoms?” Emma asked, leaning toward my phone.
 
-Stella’s mind raced. Terms? What could she possibly want? She could feel the crack in her pendant more pronounced than ever.
+“An overwhelming desire not to go to a nightclub,” Lucas admitted.
 
-“What’s this about, Madison?” Lucas demanded, stepping forward protectively.
+I burst out laughing.
 
-Madison chuckled. “All in good time, Lucas. It’s more fun this way. Besides, I think Stella needs some time to... think it over.” She glanced at Stella, her eyes gleaming with malice. “You wouldn’t want everyone to know about your little secret, would you?”
+“You could've just said that in the first place!” I exclaimed.
 
-Stella’s face flushed with a mix of anger and fear. “This isn’t fair, Madison. Why are you doing this?”
+“I figured eventually one of my excuses would work,” Lucas replied.
 
-Madison shrugged, as if the answer were obvious. “Because I can. And because it’s fun to see you squirm.” She leaned in closer to Stella, her voice a low whisper. “Meet me near the woods after class, or you’ll regret it.”
+“Fine. Enjoy your exciting evening alone,” I said.
 
-Stella felt a shiver run down her spine. Madison’s threat hung heavy in the air, and she knew she had no choice but to comply. “Fine. Near the woods after class,” she managed to say, her voice barely above a whisper.
+“Oh, believe me, I will,” Lucas replied.
 
-Madison straightened up, her smug smile returning. “Good. I knew you’d see things my way. See you then.” She gave Lucas a long, mischievous look, her eyes traveling up and down his figure. Then, with a final smirk, she turned and walked into the classroom.
+After hanging up, I tossed my phone onto the couch.
 
-Stella stood frozen for a moment, her mind racing with the implications of Madison’s words. Lucas placed a comforting hand on her shoulder. “We’ll figure this out, Stella. We always do.”
+“His loss!” Emma declared, grabbing my hand and pulling me to my feet.
 
-Emma nodded in agreement, her face set in determination. “We need to stay calm and think this through. We’ll meet her, hear what she has to say, and then come up with a plan.”
+“Emma, it's barely four,” I protested.
 
-Stella took a deep breath, trying to steady herself. “You’re right. We need to stay focused.”
+“Exactly! We've got plenty of time to figure out what we're wearing!” Emma exclaimed.
 
-Lucas glanced at his watch, realizing the time. He gave Stella and Emma a concerned look. “I have to get to my class now. I’ll meet you both after. Stay strong, okay?”
+Apparently, I'd created a monster.
 
-Stella managed a weak smile. “Thanks, Lucas. See you after class.”
+For the next couple of hours, my bedroom gradually transformed into something resembling the aftermath of a department store clearance sale.
 
-As Lucas walked away, giving Madison a distasteful headshake as he passed by, Stella and Emma headed into their own classroom. The weight of the situation pressed down on Stella, but the support of her friends gave her a glimmer of hope. She just had to make it through the day without losing control.
+Clothes covered my bed, shoes littered the floor, and Emma had somehow managed to empty half my wardrobe without finding anything she considered appropriate.
 
-The professor was already in the midst of the lecture when they took their seats. Stella tried to focus, but her mind kept drifting. She caught fragments of the lecture as her thoughts wandered.
+“What about this?” Emma asked, holding up a black dress.
 
-"...cults have always been a subject of fascination and fear throughout history..."
+“It's February,” I reminded her.
 
-Stella shifted in her seat, her eyes glazing over as she thought about the pendant around her neck, the crack seemingly larger now.
+“We'll wear coats!” Emma replied.
 
-"...some believe that cults still exist today, operating in the shadows and influencing various aspects of society..."
+“And freeze everything below our knees?” I asked.
 
-The words cut through her thoughts, bringing her back to the present. She glanced around the classroom, seeing Emma's focused expression and Madison's smug smile from a few rows ahead.
+“Beauty requires sacrifice, Stella,” Emma declared.
 
-"...there are even conspiracy theories suggesting that some cults have managed to infiltrate government bodies, exerting control over political decisions..."
+“I'd prefer that sacrifice didn't involve frostbite,” I replied.
 
-Stella’s heart raced. The idea of secretive, powerful groups hiding in plain sight felt all too real. She shook her head, trying to clear her thoughts.
+Eventually, I settled on a fitted black top, dark jeans and a pair of heeled ankle boots. Emma chose a dark green dress with black tights and boots.
 
-"...whether or not these theories hold any truth, the fear of the unknown and the unseen continues to captivate and terrify us..."
+She spent considerably more time doing her makeup than I did.
 
-Stella took a deep breath, attempting to ground herself. She glanced at the clock repeatedly, counting down the minutes until the inevitable meeting. The pendant felt like a ticking time bomb around her neck, the crack a constant reminder of her precarious situation.
+I was standing in front of my mirror applying lipstick when Emma appeared behind me.
 
-When the class finally ended, Stella gathered her things slowly, her heart heavy with apprehension. Emma gave her a supportive smile, though worry was evident in her eyes.
+“You look amazing!” Emma exclaimed, resting her hands on my shoulders.
 
-As they walked out of the classroom, Stella took a deep breath, steeling herself for the confrontation that awaited her. She could feel the eyes of her friends on her, their concern palpable.
+“So do you,” I replied, smiling at her reflection.
 
-“We’re here for you, Stella,” Emma said quietly. “No matter what happens.”
+“And the silver necklace goes perfectly with that top!” Emma added, straightening my collar.
 
-Stella nodded, grateful for their support, but the fear of what was to come overshadowed everything else. She could only hope that whatever Madison had in store wouldn’t destroy the fragile balance she was desperately trying to maintain.
+“At least it goes with something. Mom practically wants me to sleep and shower with this thing now,” I complained, putting the cap back on my lipstick.
 
-With each step toward their meeting place near the woods, the tension grew, the reality of the situation sinking in deeper. The pendant around Stella’s neck felt heavier than ever, the crack now a glaring reminder of her fragile control. As they approached the secluded area where Madison had demanded they meet, Stella knew that her life was about to change, one way or another.
+“Well, there are worse things she could ask you to do,” Emma replied with a playful smile.
 
+“I suppose,” I admitted.
 
-As the final bell rang, signaling the end of class, a cold wave of anxiety washed over Stella. She gathered her belongings slowly, her hands trembling slightly. Emma gave her a reassuring smile, though worry clouded her eyes.
+I glanced down at the little Phoenix.
 
-“Let’s get this over with,” Emma said, her voice steady but carrying an undercurrent of tension.
+The fracture hadn't noticeably changed since Monday, which was reassuring. Unfortunately, that hadn't stopped Mom from checking on me practically every day.
 
-They made their way to the secluded area Madison had specified. Hidden away from the prying eyes of other students, the location was perfect for a private confrontation. Tall trees surrounded the small clearing, their branches swaying gently in the breeze. The sun filtered through the leaves, casting dappled shadows on the ground, creating an eerie atmosphere.
+I loved her dearly, but sometimes I wished she'd remember that I wasn't a little girl anymore.
 
-Madison was already there, leaning against a tree with a smug expression on her face. She looked up as they approached, her smile widening like a predator spotting its prey.
+Tonight, I wasn't going to worry about any of it.
 
-“Glad you could make it,” Madison said, her tone dripping with sarcasm.
+I was going to have fun.
 
-“What do you want, Madison?” Stella asked, struggling to keep her voice steady despite the fear gnawing at her insides.
+“Ready?” I called, grabbing my Jeep keys from the kitchen counter.
 
-Madison straightened up and sauntered toward them, her eyes gleaming with malice. “It’s simple, really. Lucas becomes my boyfriend, or I post the video.”
+“Almost!” Emma shouted from her bedroom.
 
-Emma’s eyes widened in shock. “You can’t be serious! That’s blackmail!”
+I pulled on my coat and checked my phone.
 
-Madison shrugged nonchalantly. “Call it what you want. The fact is, I have the video, and I can do whatever I want with it.”
+8:12.
 
-Lucas stepped forward, his face a mix of anger and disbelief. “This is insane, Madison. You’re taking things way too far.”
+We'd somehow managed to spend most of the afternoon getting ready.
 
-Madison’s gaze shifted to Lucas, and she gave him a sweet but sinister smile. “Well, it's not like either of them are dating you, so it shouldn't matter.”
+Although, in my defense, at least forty minutes of that had been spent waiting for Emma.
 
-Stella’s hands clenched into fists, the pendant around her neck growing warmer. She could feel her anger rising, the heat spreading through her body. She struggled to keep her emotions in check, but the pendant began to show signs of strain, cracking more visibly.
+She finally emerged from her bedroom, carrying a small black purse.
 
-Madison’s eyes flicked to the pendant, and she raised her phone, ready to record. “Go ahead, Stella. Show everyone what you really are.”
+“Okay! Now I'm ready!” Emma announced, slipping into her coat.
 
-The words were a trigger. Stella felt the heat surge within her, small flames flickering around her fingertips. The air around her grew warmer, and a faint glow emanated from her skin.
+“Are you sure? We haven't reconsidered your shoes in at least twenty minutes,” I teased.
 
-Emma stepped closer to Stella, her expression one of concern. “Stella, calm down. Don’t let her get to you.”
+“Oh, shut up!” Emma exclaimed, laughing as she pushed me toward the door.
 
-Stella took a deep breath, trying to steady herself, but the pendant’s crack continued to grow. She could feel her control slipping, the fear and anger intertwining.
+We stopped outside Lucas's apartment on our way out. I knocked twice and waited.
 
-Lucas, seeing the escalating situation, stepped in front of Madison, blocking her phone. “Fine, I'll be your boyfriend,” he said, his voice heavy with resignation. “Just don’t post the video.”
+The door opened, revealing Lucas in a pair of sweatpants and an old T-shirt.
 
-Madison’s smile widened triumphantly. “Smart choice, Lucas. I knew you’d come around.”
+“Last chance!” I announced.
 
-As Madison lowered her phone, the tension in the air remained thick. Stella’s powers were still on the brink of bursting free, the pendant barely holding them in check. Lucas turned to Stella and Emma, giving a subtle nod, signaling them to leave.
+“Absolutely not,” Lucas replied.
 
-Emma touched Stella’s arm gently, wincing as her skin made contact with Stella’s heated skin. She pushed through the pain, knowing they needed to act quickly. “We need to get out of here. Now.”
+“Look how cute we are! How could you possibly say no?” Emma asked, striking a pose.
 
-Madison, satisfied with her victory, watched them with a smug expression as they turned to leave. The pendant around Stella’s neck pulsed with heat, the crack a constant reminder of her fragile control.
+“Quite easily, actually,” Lucas said.
 
-As they started to run away, Madison’s taunts followed them. “Remember, Stella, I’m always watching. One wrong move, and everyone will know your secret.”
+“Your loss,” I replied.
 
-Stella’s heart pounded in her chest, the fear of exposure looming over her. She knew they had to find a way to deal with Madison and protect her secret, but for now, they had to escape before her powers completely spiraled out of control.
+“Have fun. And try not to wake me up when you get home,” Lucas said, leaning against his doorframe.
 
-Stella and Emma hurried into the woods, the heat from the cracked pendant growing more intense with each step. The sounds of campus life faded away, replaced by the rustling leaves and chirping birds. The familiar path they had walked many times before now seemed foreboding, shadows casting eerie shapes that danced with their every movement.
+“No promises!” Emma exclaimed.
 
-Stella’s mind raced as they ran deeper into the forest. The fear of losing control was consuming her, and the pressure building inside her chest felt like a ticking time bomb. Each breath she took seemed to fuel the fire within, the pendant around her neck radiating a searing heat that burned against her skin.
+Lucas shook his head and closed the door.
 
-Emma glanced over at Stella, worry etched on her face. “We’re almost there, just a little further,” she urged, trying to keep her voice calm despite her own rising panic. The trees around them grew denser, the canopy above blocking out much of the sunlight and casting the forest floor in a dim, greenish glow.
+The two of us made our way outside, where the bitter February air immediately reminded me that dressing up had its disadvantages.
 
-Finally, they reached a secluded spot deep in the woods, far from prying eyes. Stella slowed to a stop, clutching at the pendant around her neck. The crack running through it seemed larger now, glowing ominously. She took a deep, shuddering breath, trying to steady herself, but it was too late. The pendant shuddered violently before shattering with a deafening crack, releasing a fiery explosion that knocked Emma off her feet.
+“Next time we're doing this in July,” I complained, hurrying toward the Jeep.
 
-Emma was thrown backward, her back slamming against a tree. She crumpled to the ground, gasping for breath. Pain radiated through her body as she struggled to sit up. When she finally managed to look up, her eyes widened in horror and awe. Fiery wings had erupted from Stella’s back, the feathers made of pure flame that flickered and danced in the air. Stella stood at the center of a fiery maelstrom, her body surrounded by an intense, blazing aura.
+“But then we wouldn't get to complain about how cold it is!” Emma replied.
 
-“Stella!” Emma shouted, but her voice was drowned out by the roaring flames. Stella’s clothes had caught fire, the fabric disintegrating into ash as the flames consumed it. The heat was unbearable, waves of scorching air radiating from her. Emma’s own clothes had caught fire from the explosion, and she quickly patted at the flames, trying to extinguish them.
+“I'm willing to make that sacrifice,” I assured her.
 
-Overwhelmed by the transformation and the release of energy, Stella collapsed to the ground, unconscious. The fiery wings flickered and faded, but the flames continued to lick at her body. Emma, despite the searing pain from her burns, forced herself to her feet. She knew she had to act quickly. Summoning every ounce of strength she had left, she reached out with her elven magic, calling upon the forces of nature to aid her.
+I started the Jeep while Emma connected her phone to the radio.
 
-Dark clouds began to gather overhead, swirling ominously as Emma concentrated. Her magic drew upon the life force of the surrounding plants and trees, their vibrant green leaves withering and turning to dust as she channeled their energy. The air grew thick with tension, the sound of thunder rumbling in the distance.
+“Okay, we need something to get us in the mood!” Emma declared, scrolling through her playlist.
 
-With a final, desperate plea, Emma summoned a powerful rainstorm. The sky opened up, releasing a torrential downpour that drenched the forest in seconds. The rain hissed and sizzled as it hit the flames, steam rising in thick clouds. Slowly, the flames around Stella began to subside, the intense heat giving way to a more bearable warmth.
+A few seconds later, music filled the Jeep.
 
-Emma stumbled over to Stella, her legs barely supporting her weight. She fell to her knees beside her friend, reaching out to touch her shoulder. Stella’s skin was hot to the touch, her body still radiating heat. Emma’s heart pounded in her chest as she realized with horror that Stella’s heart had stopped.
+Emma turned the volume up and immediately started singing along.
 
-“No, no, no,” Emma whispered, panic rising in her throat. She pressed her fingers to Stella’s neck, feeling for a pulse but finding nothing. Tears streamed down her face as she tried to revive her friend, pressing her hands against Stella’s chest in a futile attempt to restart her heart.
+I couldn't remember the last time I'd heard her get an entire verse right, but that certainly didn't stop her from trying.
 
-Realizing she had no other choice, Emma closed her eyes and called upon her healing magic. The energy flowed through her, a powerful but dangerous force. She focused on Stella, willing her to come back, drawing more life force from the surrounding forest. The trees and plants continued to wither and die, their life force draining away to fuel the magic.
+“You know those aren't the words, right?” I asked, pulling out of the parking lot.
 
-The process was agonizingly slow, each second feeling like an eternity. Emma’s body trembled with the effort, her own injuries beginning to heal as she channeled the magic. She felt her strength waning, the toll of the magic taking its effect. But she couldn’t stop. She wouldn’t stop. Not until Stella was safe.
+“They are now!” Emma replied, continuing to sing.
 
-Gradually, Stella’s heart began to beat again. Emma could feel the faint, rhythmic thumping under her hands, a sign that her friend was returning to life. She let out a sob of relief, continuing to channel the healing magic until Stella’s breathing stabilized.
+I laughed and joined in.
 
-Emma collapsed next to Stella, utterly exhausted. Her vision blurred as she struggled to stay conscious, her body demanding rest after the immense effort. She glanced around, seeing the devastation her magic had caused. The once lush and vibrant forest was now a wasteland of withered plants and dead trees, the life force drained to save Stella.
+We were probably butchering the song beyond recognition.
 
-The rain continued to pour, washing away the soot and ash from the charred remains of the forest. Emma lay beside Stella, the rain mingling with her tears. She reached out and grasped Stella’s hand, holding it tightly. “We’re going to get through this,” she whispered, her voice hoarse. “We’re going to figure this out.”
+Thankfully, nobody else had to listen to us.
 
-As the rainstorm continued, Emma heard a faint sound in the distance. Straining her ears, she realized it was Lucas, calling out their names. Relief washed over her, knowing help was on the way. She closed her eyes, letting the sound of Lucas’s voice and the falling rain lull her into a sense of calm.
+As we made our way through town, we passed restaurants filled with people enjoying their Friday evening. Traffic was heavier than usual, and it seemed like everyone had decided to go out at the same time.
 
-The scene ended with the rain pouring down, leaving Stella and Emma huddled together in the misty, rain-soaked woods. The shattered remains of the pendant lay between them, symbolizing the challenges they had yet to face. As Lucas's voice grew closer, Emma allowed herself to relax, the scene fading to black as the rain continued to fall.
+While we waited at a red light, Emma lowered the volume.
+
+“Feeling any better?” Emma asked.
+
+“Actually, yeah,” I admitted.
+
+“Good! Because we're going to have an amazing night,” Emma said, reaching over to squeeze my arm.
+
+I smiled.
+
+“I think I needed this,” I replied.
+
+“Then we should do it more often!” Emma suggested.
+
+“Assuming we can afford it,” I added.
+
+“Minor inconvenience,” Emma replied, grinning.
+
+I laughed as the traffic light turned green.
+
+By the time we reached the club, I was genuinely excited.
+
+Finding somewhere to park, however, proved to be considerably less exciting.
+
+“Oh! There's one!” Emma exclaimed, pointing toward an empty space.
+
+A car coming from the opposite direction pulled into it before I could.
+
+“Traitor,” I muttered.
+
+Emma burst out laughing.
+
+We eventually found a space near the far end of the parking lot. I shut off the Jeep, tucked my keys into my coat pocket and grabbed my purse.
+
+Even from inside the vehicle, I could hear the faint thumping of music coming from the building.
+
+“Oh my God! I haven't been dancing in forever!” Emma exclaimed, unfastening her seat belt.
+
+“Then we'd better make up for lost time,” I replied.
+
+We hurried toward the entrance and joined the line of people waiting to get inside.
+
+Fortunately, the line moved fairly quickly.
+
+After showing our IDs, paying the cover charge and checking our coats, we finally stepped inside.
+
+The music hit me almost immediately.
+
+I could feel the bass vibrating beneath my feet and resonating through my chest. Brilliant violet and blue lights swept across the dance floor, illuminating the crowd in time with the music.
+
+People were everywhere. Some were dancing, others were gathered around tables, and a few were attempting to carry on conversations over music that was considerably louder than necessary.
+
+I loved it.
+
+“COME ON!” Emma shouted, grabbing my hand.
+
+“WE JUST GOT HERE!” I shouted back, laughing as she dragged me toward the dance floor.
+
+Apparently, there would be no easing into the evening.
+
+Within minutes, Emma and I were dancing together, laughing whenever one of us attempted something particularly ridiculous.
+
+Neither of us was especially talented.
+
+Emma, however, possessed enough confidence for the both of us.
+
+At one point, she attempted to spin me around and nearly sent me crashing into another girl.
+
+“Sorry!” I exclaimed, quickly steadying myself.
+
+The girl laughed and gave me a reassuring wave.
+
+I turned toward Emma.
+
+“Are you trying to kill me?” I demanded.
+
+“Trust the process!” Emma exclaimed, laughing.
+
+“What process?!” I shouted back.
+
+She grabbed both of my hands and continued dancing.
+
+For the first time all week, I wasn't thinking about college, Madison or my mother's strange behavior.
+
+I wasn't worried about assignments or what I might've forgotten to do.
+
+I was simply having fun.
+
+And God, had I missed this.
+
+After nearly an hour of dancing, we finally decided to give our legs a break.
+
+We made our way toward the counter and ordered something to drink before finding an unoccupied table.
+
+Emma collapsed into her chair.
+
+“My feet are going to hate me tomorrow,” Emma complained, taking a long drink.
+
+“Beauty requires sacrifice, remember?” I replied.
+
+Emma gave me an offended look.
+
+“I hate it when you remember things I say,” Emma muttered.
+
+I laughed.
+
+We spent several minutes watching the people on the dance floor.
+
+There was one guy in particular who appeared to be attempting some combination of breakdancing and fighting an invisible opponent.
+
+“Lucas should've come,” I remarked, pointing him out to Emma.
+
+“Oh my God! Imagine Lucas trying to do that!” Emma exclaimed.
+
+I nearly spit out my drink.
+
+“He'd pull something within thirty seconds,” I replied.
+
+“Twenty,” Emma countered.
+
+We dissolved into laughter.
+
+A little while later, a song came on that Emma apparently recognized within the first two seconds.
+
+“STELLA! COME ON!” Emma exclaimed, practically launching herself out of her chair.
+
+I barely had time to finish my drink before she pulled me back toward the dance floor.
+
+So much for resting.
+
+The next hour seemed to disappear entirely.
+
+We danced, took a few pictures together and even joined a group of girls who were celebrating someone's birthday.
+
+By the time I checked my phone again, it was getting close to eleven.
+
+My feet hurt, my hair was a mess, and I was fairly certain I'd sweated off most of my makeup.
+
+It had been worth every second.
+
+“Think we should call it a night?” I asked, leaning closer to Emma so she could hear me.
+
+“Probably. Unless you want to carry me back to the Jeep,” Emma replied.
+
+“Absolutely not,” I said, laughing.
+
+We retrieved our coats and started toward the exit.
+
+“Wait! I need to use the bathroom before we leave,” Emma announced.
+
+“Okay. I'll be right outside,” I replied, pulling on my coat.
+
+“You don't want to wait here?” Emma asked.
+
+“I could use some fresh air. I'll see you in a minute,” I assured her.
+
+“Okay! Don't leave without me!” Emma exclaimed.
+
+“No promises!” I called back.
+
+She stuck her tongue out at me before disappearing into the crowd.
+
+Still smiling, I made my way outside.
+
+The cold air was surprisingly refreshing after spending the last couple of hours surrounded by people.
+
+Although I suspected that appreciation would last approximately thirty seconds.
+
+I buttoned my coat and stood near the entrance, watching small groups of people come and go.
+
+My ears were still ringing slightly from the music.
+
+I pulled out my phone to check the time.
+
+10:54.
+
+Before I could put it away, Mom's name appeared on the screen.
+
+Seriously?
+
+Even at eleven at night?
+
+“Hey, Mom,” I answered.
+
+“Hello, sweetheart! Are you still out?” Mom asked.
+
+“Yeah. Emma's using the bathroom, and then we're heading home,” I explained.
+
+“Did you have fun?” Mom asked.
+
+“Lots! I think Emma and I are going to regret wearing these shoes tomorrow, though,” I replied, laughing.
+
+“Well, I'm glad you enjoyed yourselves,” Mom said.
+
+Someone behind me let out a particularly obnoxious drunken laugh.
+
+I moved farther along the side of the building, away from the groups gathered around the entrance.
+
+“Sorry, it's a little loud out here,” I explained.
+
+“That's all right. I won't keep you. I just wanted to make sure you were doing okay,” Mom replied.
+
+“I'm fine, Mom,” I assured her.
+
+“And everything's been all right with your necklace?” Mom asked.
+
+I closed my eyes.
+
+There it was.
+
+“Yes, Mom. I'm still wearing it, and it hasn't gotten any worse,” I replied.
+
+“Good. Be careful driving home, sweetheart,” Mom said.
+
+“I will. Love you,” I replied.
+
+“Love you too,” Mom answered.
+
+I ended the call and slipped my phone back into my purse.
+
+I really needed to have a conversation with her about this whole necklace situation.
+
+Tomorrow, though.
+
+I wasn't about to ruin an otherwise wonderful evening by dwelling on it.
+
+I started making my way back toward the entrance when a man's voice caught my attention.
+
+“Hey, sweetheart,” a stranger called.
+
+I turned toward him.
+
+He was standing near the mouth of the alley beside the building, dressed in a dark hooded sweatshirt beneath a heavy winter jacket.
+
+“Can I help you?” I asked.
+
+He stepped closer.
+
+That's when I noticed the gun.
+
+My entire body went rigid.
+
+“Give me your purse,” the man demanded, pointing the gun directly at my chest.
+
+For a moment, I genuinely couldn't comprehend what was happening.
+
+A gun.
+
+An actual fucking gun.
+
+“Okay! Okay, just take it!” I exclaimed, hurriedly slipping the strap off my shoulder.
+
+My hands were shaking so badly that I nearly dropped it.
+
+He snatched the purse from me and slipped its strap over his forearm.
+
+“Phone too,” the man demanded.
+
+“It's in the purse. Everything's in there,” I replied, holding up my empty hands.
+
+My heart was pounding so hard that I could feel it throughout my entire body.
+
+I wanted to scream.
+
+I wanted to run.
+
+Emma was somewhere inside the building, completely unaware of what was happening.
+
+The man's attention shifted toward my necklace, visible beneath the open collar of my coat.
+
+“What's that worth?” the man asked, reaching toward it.
+
+“No!” I exclaimed, instinctively stepping backward.
+
+He shoved me against the brick wall.
+
+“Don't move!” the man shouted.
+
+I felt the cold metal of the gun press against my chest.
+
+“Please. Just take the purse. There's nothing valuable about the necklace,” I pleaded.
+
+“Then you won't miss it,” the man replied.
+
+He grabbed the pendant and yanked.
+
+I felt the chain dig painfully into the back of my neck before it snapped.
+
+The little Phoenix disappeared into his fist.
+
+For several seconds, I stared at his hand.
+
+Something stirred deep within me.
+
+It was the same feeling I'd experienced with Madison on Monday.
+
+Only this time, it was so overwhelming that I could barely think.
+
+“Give it back,” I demanded.
+
+The man stared at me.
+
+“What?” he asked.
+
+“Give. It. Back,” I repeated.
+
+Heat began building deep within my chest, spreading through my shoulders and down my arms.
+
+My breathing grew heavier, and my fingers curled into fists.
+
+“Are you stupid? I've got a gun!” the man shouted, pushing it harder against me.
+
+I barely acknowledged him.
+
+He'd taken something that belonged to me.
+
+Something Mom had given me.
+
+Something I'd treasured for as long as I could remember.
+
+And I wanted it back.
+
+Without thinking, I grabbed the hand holding the gun.
+
+“Get your hands off me!” the man yelled.
+
+He tried pulling away, but I refused to let go.
+
+The heat inside me intensified.
+
+My fingers felt almost unbearably hot, yet there was no pain.
+
+Suddenly, his expression changed.
+
+“What the hell?!” the man exclaimed, desperately trying to free his hand.
+
+He screamed.
+
+The gun slipped from his fingers and struck the pavement.
+
+**BANG!**
+
+The deafening sound echoed throughout the alley, leaving my ears ringing.
+
+My entire body jolted, but I refused to let go.
+
+“LET GO! LET FUCKING GO!” the man screamed.
+
+I could smell something burning.
+
+The little Phoenix fell from his other hand, landing beside the gun.
+
+I released him.
+
+He stumbled backward, clutching his injured hand against his chest.
+
+The skin across his fingers and the back of his hand was red and blistered.
+
+I stared at it.
+
+Then I looked down at my own hand.
+
+There wasn't a mark on me.
+
+“What the fuck are you?!” the man screamed.
+
+He scrambled backward, nearly falling over before turning and running down the alley, my purse still hanging from his arm.
+
+I didn't follow him.
+
+Although some part of me desperately wanted to.
+
+I stood there breathing heavily, watching him disappear around the corner, my hands trembling as the heat continued coursing through my body.
+
+What the hell had just happened?
+
+My attention drifted toward the pavement.
+
+There, beside the discarded gun, lay my little silver Phoenix and its broken chain.
+
+Mom's words suddenly came back to me.
+
+*I don't want you taking this necklace off.*
+
+Oh, God.
+
+What had I done?
+
+I slowly crouched down and picked up the pendant.
+
+The broken chain dangled between my fingers as I turned the little Phoenix over in my palm.
+
+Something was missing.
+
+Its wing.
+
+I frantically searched the pavement until I spotted a small piece of silver near the base of the brick wall. Picking it up, I tried fitting it against the pendant where the fracture had been.
+
+It fit perfectly.
+
+“Shit. No, no, no,” I whispered, fighting back tears.
+
+I pressed the two pieces together, knowing perfectly well that it wouldn't accomplish anything.
+
+Mom was going to be furious.
+
+No. Furious probably wasn't the right word.
+
+She'd spent the entire week reminding me not to take it off, and now I'd somehow managed to break the one thing she'd entrusted to me.
+
+I couldn't even put it back on.
+
+My hands were shaking so badly that I nearly dropped the broken wing.
+
+Why was I still shaking?
+
+The man was gone. I was safe.
+
+At least, I thought I was.
+
+I looked down the alley, half expecting him to come back.
+
+Part of me hoped he would.
+
+The realization made me feel sick.
+
+He'd pointed a gun at me, stolen my belongings and threatened to kill me. I should've been relieved that he'd run away.
+
+Instead, I was still angry.
+
+Angrier than I'd ever been in my entire life.
+
+I closed my eyes and took several deep breaths, desperately trying to calm myself down.
+
+“Stella?”
+
+I recognized the voice immediately.
+
+“Stella! What are you doing over here?” Emma called as her footsteps approached.
+
+I turned toward her.
+
+Her smile disappeared almost instantly.
+
+Tears were streaming down my cheeks, carrying streaks of black mascara with them. My jaw was clenched, my breathing was uneven, and my fingers were wrapped tightly around the broken pendant.
+
+Emma stopped dead in her tracks.
+
+Her eyes widened, and her lips parted slightly. For a moment, she looked absolutely terrified.
+
+“Emma?” I managed to say.
+
+She quickly glanced toward the nightclub entrance before rushing over to me.
+
+“Oh, God. Stella,” Emma whispered, pulling me into her arms and gently pressing my face against her shoulder.
+
+I couldn't remember when I'd started crying.
+
+I was terrified, confused, and still so unbelievably angry. Part of me wanted to scream, while another part desperately wanted someone to hold me.
+
+“Are you hurt?” Emma asked, keeping one hand against the back of my head.
+
+“I... I don't know,” I managed to reply.
+
+“What happened?” Emma asked.
+
+“I got robbed,” I finally said, my voice cracking.
+
+Her entire body stiffened.
+
+“What?” Emma asked.
+
+“He had a gun, Emma,” I explained, my voice beginning to break.
+
+I tried pulling away, but Emma gently guided my head back against her shoulder.
+
+“It's okay. Just stay with me for a minute,” Emma whispered, rubbing my back.
+
+I didn't resist.
+
+I was too overwhelmed to question why she was holding me so tightly.
+
+Gradually, the overwhelming heat that had been coursing through my body began to diminish.
+
+Emma loosened her embrace and brushed the hair away from my face, carefully studying me.
+
+She let out a quiet sigh of relief.
+
+Then her attention shifted downward.
+
+“Stella, why is there blood on your jeans?” Emma asked.
+
+“Blood?” I repeated, looking down.
+
+A dark red stain had spread across my left thigh. Near the center was a small tear in the denim.
+
+Emma immediately crouched in front of me.
+
+“Did he shoot you?!” Emma exclaimed.
+
+“No, I don't...”
+
+The gunshot.
+
+I'd heard it when the gun struck the pavement.
+
+“Oh, no,” I whispered.
+
+Almost immediately, an intense burning sensation shot through my thigh.
+
+“AH! FUCK!” I screamed, instinctively reaching for my leg.
+
+My knee buckled beneath me.
+
+“Stella!” Emma exclaimed, catching me before I hit the pavement.
+
+She carefully lowered me to the ground, supporting my back against the brick wall.
+
+“Emma, it hurts!” I cried, squeezing my eyes shut.
+
+“I know, sweetie. I know. Just try to stay still,” Emma instructed, hurriedly retrieving her phone.
+
+I clutched the broken pendant against my chest as tears streamed down my face.
+
+How had I not noticed?
+
+How the hell had I been walking around with a bullet wound without feeling anything?
+
+“Hello? I need an ambulance! My friend's been shot!” Emma exclaimed into her phone.
+
+My stomach began turning, and I suddenly felt lightheaded.
+
+The surrounding buildings seemed to tilt slightly.
+
+“Emma?” I whimpered.
+
+“I'm right here, Stella,” Emma reassured me, taking hold of my hand.
+
+“I think I'm going to be sick,” I muttered.
+
+My vision began to blur.
+
+“Stella? Hey, look at me!” Emma pleaded.
+
+I tried opening my eyes wider, but even that seemed to require more strength than I possessed.
+
+“STELLA!”
+
+Her voice was the last thing I heard before everything went black.

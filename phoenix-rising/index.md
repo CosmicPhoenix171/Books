@@ -1,24 +1,18 @@
 ---
 layout: default
-title: "Phoenix Rising"
+title: "Atherien"
 permalink: /phoenix-rising/
 ---
 
-# 🔥 Phoenix Rising
+# Atherien
 
-When Stella's Phoenix-shaped pendant shatters, her suppressed fire powers explode into existence—along with the threat of those who hunt her kind. Navigate college life, complicated friendships, and deadly secrets in this contemporary urban fantasy.
+Stella can’t figure out why Emma sent her mom a picture of a scratch on her necklace. Then her mom asks to come over, and a bad morning at college starts to feel like something else.
 
-[Begin Chapter 1]({{ '/phoenix-rising/chapter-1/' | relative_url }}){: .btn-primary }
+[Begin Chapter One]({{ '/phoenix-rising/chapter-1/' | relative_url }}){: .btn-primary }
 
-<div class="card-grid">
-  <div class="card">
-    <h3>📚 The Story</h3>
-    <p>Follow Stella, Emma, and Lucas as ancient powers collide with modern life at Illinois Central College. Every choice matters when you're the last Phoenix.</p>
-  </div>
-  <div class="card">
-    <h3>🎭 The Cast</h3>
-    <p><strong>Stella Aurelia Ignis</strong> – Phoenix heir struggling with newfound powers<br>
-    <strong>Emma</strong> – Mysterious friend with secrets of her own<br>
-    <strong>Lucas</strong> – Tech genius caught in supernatural chaos</p>
-  </div>
-</div>
+## Chapters
+
+{% assign chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
+{% for chapter in chapters %}
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
+{% endfor %}

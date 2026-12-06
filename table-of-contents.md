@@ -6,12 +6,12 @@ permalink: /table-of-contents/
 
 # Table of Contents
 
-## Phoenix Rising
+## Atherien
 
-{% assign phoenix_chapters = site.pages | where: "book", "phoenix-rising" | sort: "chapter_number" %}
-{% if phoenix_chapters.size > 0 %}
+{% assign atherien_chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
+{% if atherien_chapters.size > 0 %}
 <div class="card-grid">
-  {% for chapter in phoenix_chapters %}
+  {% for chapter in atherien_chapters %}
   <a href="{{ chapter.url | relative_url }}" class="card">
     <h3>Chapter {{ chapter.chapter_number }}</h3>
     <p><strong>{{ chapter.title }}</strong></p>
@@ -20,7 +20,7 @@ permalink: /table-of-contents/
   {% endfor %}
 </div>
 {% else %}
-<p>No Phoenix Rising chapters published yet. As soon as you add files inside `phoenix-rising/` with `layout: chapter` and `book: phoenix-rising`, they'll appear here.</p>
+<p>No Atherien chapters published yet. As soon as you add files inside `phoenix-rising/` with `layout: chapter` and `book: atherien`, they'll appear here.</p>
 {% endif %}
 
 ## The Accidental Reaper

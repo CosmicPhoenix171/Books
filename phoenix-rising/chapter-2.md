@@ -1,278 +1,714 @@
 ---
 layout: chapter
-title: "Awakening"
+title: "Chapter Two"
 chapter_number: 2
-book: phoenix-rising
+book: atherien
 prev_url: /phoenix-rising/chapter-1/
 next_url: /phoenix-rising/chapter-3/
 ---
 
-Chapter 2: Awakening
+By the time I reached Professor Hendricks's classroom, most of the anger I'd been feeling had settled into a rather unpleasant headache.
 
-Stella and Emma walked silently to their Jeep, each lost in their own thoughts. The revelation from Stella's mom weighed heavily on them. As Stella turned the ignition, the familiar rumble of the engine brought her a small measure of comfort, but it did little to ease the swirling anxiety in her mind.
+Wonderful. It wasn't even ten in the morning, and I was already looking forward to going home.
 
-The drive back to their apartment was quiet, the air thick with tension and unspoken worries. Stella's hands gripped the steering wheel tightly, knuckles white, as she navigated through the familiar streets of Washington. Emma glanced at her occasionally, concern etched on her face, but she remained silent, respecting Stella’s need for space.
+I found an empty seat near the middle of the classroom and took off my coat, draping it over the back of my chair. Biology wasn't necessarily my favorite subject, but I enjoyed it considerably more than some of my other classes.
 
-Finally, they pulled into the parking lot of their cozy two-bedroom apartment, located within walking distance of Illinois Central College. The building, a modest brick structure, had always felt like a safe haven, but now it seemed almost ominous, a reminder of the unknown dangers Stella faced.
+At least there were usually definitive answers to the questions we were asked.
 
-Stella turned off the engine and exhaled deeply, resting her forehead on the steering wheel for a moment. “I still can’t believe all this is real,” she muttered.
+I pulled out my notebook and textbook, then checked my phone. Mom hadn't sent me anything about the picture Emma had taken.
 
-Emma reached out and placed a hand on her shoulder. “We’ll figure it out, Stella. We always do. You’re not alone in this.”
+Perhaps she was busy.
 
-Stella lifted her head and forced a smile. “Thanks, Emma. I don’t know what I’d do without you.”
+I opened my messages and considered sending her something myself, but before I could decide what to write, Professor Hendricks entered the classroom.
 
-They exited the Jeep and made their way up the stairs to their apartment. The familiar creak of the steps under their feet was oddly comforting. Inside, the warmth and coziness of their home contrasted sharply with the cold, hard reality of Stella’s new truth.
+“Good morning, everyone. I hope you all had a decent weekend,” Professor Hendricks said, setting her belongings on the desk.
 
-Stella dropped her keys on the kitchen counter and sank into the couch, feeling the weight of the day pressing down on her. Emma sat next to her, close but giving her space to process.
+She was a woman in her early thirties with shoulder-length brown hair and thin-framed glasses. Unlike Professor Martin, she had a habit of speaking considerably faster than I could write.
 
-“You know, if anyone can handle this, it’s you,” Emma whispered, leaning in closer. “You’re strong, Stella. Stronger than you think.”
+I'd learned that the hard way last semester.
 
-Stella sighed, glancing down at her cracked and glowing pendant. “I just… I never imagined something like this. It feels like a dream, or a nightmare. I don’t even know where to start,” she whispered back, her voice barely audible.
+“We'll be picking up where we left off on Friday, so go ahead and open your textbooks to chapter six,” Professor Hendricks instructed, turning on her computer.
 
-Emma leaned back, staring at the ceiling for a moment before whispering, “We’ll start with what your mom said. Training, learning to control your powers. One step at a time.”
+I flipped through my textbook until I found the right chapter.
 
-“Shh,” Stella said quickly, glancing toward the hallway. “What if Lucas hears you?”
+Cellular respiration.
 
-Emma nodded, lowering her voice further. “Right, sorry. We’ll be careful. But you know he’d help if he knew.”
+Just the thought of trying to memorize another biological process made me wish I'd brought some coffee with me.
 
-Stella nodded, though she still felt overwhelmed. “I guess you’re right. It’s just… a lot to take in.”
+For the first twenty minutes, I managed to keep up reasonably well. Professor Hendricks walked us through the different stages of cellular respiration, occasionally stopping to draw diagrams on the whiteboard.
 
-Emma gave her a reassuring smile. “We’ll get through it together. And hey, at least you have a cool superpower. Not everyone can say that.”
+I was halfway through copying one of those diagrams when my phone vibrated against my desk.
 
-Stella chuckled softly, appreciating Emma’s attempt to lighten the mood. “Yeah, I suppose so. Just wish it came with a manual.”
+Mom.
 
-They sat in silence for a few moments longer, each lost in thought, before Stella finally stood up. “I’m going to make some tea. Want some?”
+I waited until Professor Hendricks turned toward the whiteboard before discreetly checking the message.
 
-“Sure,” Emma replied, watching Stella walk to the kitchen. She could see the determination beginning to replace the fear in Stella’s eyes, and it gave her hope. They would face whatever came next, together.
+*Emma sent me a picture of your necklace. Are you still wearing it?*
 
-As Stella stood in the kitchen, watching the water boil for tea, her thoughts drifted back to the conversation she had with her mother earlier that day. The memory replayed vividly in her mind.
+I frowned.
 
-Her mother had been clear: the pendant couldn’t be fixed. It had done its job for as long as it could, but now that it was cracked, its abilities were failing. Stella needed to keep wearing it to help control the power leakage, and they had to keep her powers a secret. The dangers of being a Phoenix were real and immediate; people would want to capture or harm her because of her abilities. The weight of her mother’s words still pressed heavily on her.
+Of all the questions she could've asked, that wasn't the one I'd been expecting.
 
-The sound of the kettle whistling brought Stella back to the present. She poured the hot water into two mugs and carried them to the living room, handing one to Emma.
+*Yeah. I think I might've scratched it somehow,* I typed back.
 
-“Thanks,” Emma said, taking a sip. “Feeling any better?”
+Her response came almost immediately.
 
-Stella sat down, wrapping her hands around the warm mug. “A little. I was just thinking about what my mom said. About keeping this a secret and staying safe.”
+*Did anything unusual happen this morning?*
 
-Emma nodded, her voice a whisper. “It’s a lot to take in, but we’ll figure it out. One step at a time, remember?”
+Well, that was a loaded question.
 
-“Yeah,” Stella replied, taking a deep breath. “One step at a time.”
+I considered telling her about Madison, but knowing Mom, she'd probably insist on having an unpleasant conversation with someone at the college.
 
-They sipped their tea in silence, letting the warmth and quiet calm them. Stella looked at Emma, seeing the concern and support in her friend’s eyes.
+The last thing I needed was my mother fighting my battles for me.
 
-A few moments later, the front door opened, and Lucas walked in, his laptop bag slung over his shoulder. He paused when he saw them, sensing the heavy atmosphere.
+*Got into an argument with Madison. Nothing serious,* I replied.
 
-“Hey, what’s going on?” Lucas asked, looking between them.
+Three little dots appeared beneath my message, disappeared, then appeared again.
 
-Stella and Emma exchanged a quick glance before Stella forced a small smile. “Nothing much, just a long day. How was yours?”
+*Are you feeling all right?*
 
-Lucas raised an eyebrow, clearly not convinced but decided not to push it. “It was okay. Worked on some coding stuff, attended a couple of classes. You know, the usual.”
+*I'm fine, Mom. Just a little tired.*
 
-He set his bag down and joined them in the living room, sitting across from Stella and Emma. He leaned back, trying to lighten the mood. “So, in one of my programming classes today, the professor tried to explain recursion. Half the class looked like they were about to have an existential crisis. One guy even asked if recursion was a type of pizza topping. We all lost it.”
+I slipped my phone beneath my notebook as Professor Hendricks turned back toward the class.
 
-Lucas chuckled at the memory, expecting to hear at least a chuckle from his friends, but he was met with silence. He looked at Stella and Emma, noticing their distant expressions.
+“Now, can anyone tell me how ATP is used within the cell?” Professor Hendricks asked, scanning the room.
 
-“Uh, did I say something wrong? Or is there something I should know about?” Lucas asked, his concern growing.
+I suddenly became extremely interested in finishing my diagram.
 
-Stella shook her head, trying to force a smile. “No, it’s nothing you did. We’re just… processing a lot right now.”
+Fortunately, someone near the front volunteered an answer.
 
-Emma nodded in agreement, glancing at Stella for a moment before looking back at Lucas. “Yeah, it’s just been one of those days.”
+My phone vibrated again.
 
-Lucas nodded slowly, his expression softening. “Alright, well, if you guys need to talk or anything, I’m here. Just let me know.”
+I resisted the temptation to check it for approximately thirty seconds.
 
-Stella nodded, grateful for his offer but unsure how much she could share. “Thanks, Lucas. We appreciate it.”
+*I'd like to take a look at your necklace myself. What time are you getting home today?*
 
-They continued to sip their tea, the silence slowly becoming more comfortable with Lucas's presence. Despite everything that had happened, there was a small comfort in the normalcy of their evening routine.
+*Probably around four. We're going grocery shopping after class. Lucas and Emma want to make homemade pizza tonight,* I replied.
 
-The next morning, Stella woke up feeling a strange, pulsing warmth emanating from her chest. She rubbed her eyes, glancing at the clock and realizing it was earlier than she intended to wake up. Unable to fall back asleep, she decided to get up and make breakfast.
+*That sounds nice. I'll stop by this evening.*
 
-Stella quietly moved to the kitchen, not wanting to wake Emma or Lucas. She caught a glimpse of herself in the mirror: her long, wavy black hair was a tangled mess, and she wore an oversized, worn-out T-shirt that slipped off one shoulder, revealing a hint of her collarbone. The shirt was just long enough to cover her underwear, giving a modest yet relaxed look. Her long legs felt the coolness of the floor as she padded barefoot across the apartment.
+Another message appeared before I could respond.
 
-The apartment was silent, and she hoped the routine of cooking would help distract her from the unsettling warmth in her chest. As she cracked eggs into a bowl and started whisking, she tried to focus on the task at hand. The familiar sounds and smells of breakfast usually comforted her, but today, the warmth was a constant distraction.
+*And sweetheart, please keep your necklace on until I've had a chance to look at it.*
 
-Suddenly, a surge of heat coursed through her body. She gasped, feeling a burning sensation in her fingertips. Before she could react, a burst of flames shot out from her hands, igniting the frying pan in front of her.
+I stared at the message.
 
-“Ah!” Stella cried out, stumbling back in shock, her heart racing.
+Mom had always been particular about me wearing the necklace, but I'd never really questioned it. I figured it was simply one of those sentimental things parents got attached to.
 
-Lucas, hearing the commotion, rushed into the kitchen. “Stella, what’s going on?” he exclaimed, eyes wide as he saw the flames licking the air.
+Still, between Emma's reaction earlier and Mom's messages, I was beginning to wonder if there was something about the necklace I didn't know.
 
-He quickly grabbed a fire extinguisher from under the sink and aimed it at the pan, releasing a burst of foam that smothered the fire. Just as the flames were extinguished, Emma came running in, alarmed by the noise.
+Maybe it was a family heirloom.
 
-“Stella, are you okay?” Emma asked, her voice filled with concern as she took in the scene, her eyes scanning Stella for any injuries.
+That would certainly explain why she was so concerned about a little scratch.
 
-Stella stood there, staring at the charred remains in the frying pan, her heart pounding. “I… I must have left the burner on too high,” she stammered, trying to cover up the truth, her hands still trembling. The lie tasted bitter on her tongue, but what else could she say?
+*I will. Love you,* I typed.
 
-Lucas, attempting to lighten the mood, gave a nervous chuckle. “Well, I guess we know who won’t be winning any cooking competitions anytime soon.”
+*Love you too, sweetheart.*
 
-Emma shot him a sharp look, her eyes flashing with irritation. “Lucas, this is serious! Can’t you see she’s upset?”
+I put my phone on silent and slipped it into my coat pocket.
 
-Lucas’s expression turned serious as he looked back at Stella. “I'm sorry, Stella. Are you sure you're okay?”
+When I returned my attention to the whiteboard, Professor Hendricks had already moved on to another diagram.
 
-Stella nodded, though her hands were still trembling. “Yeah, I think so. Just a little shaken up.”
+Great.
 
-Emma wrapped an arm around Stella's shoulders, guiding her to sit down at the kitchen table. “You need to sit and relax for a minute.”
+I looked down at my notebook, then back at the board.
 
-Stella sank into the chair, trying to calm her racing heart. Emma handed her a glass of water, which she gratefully accepted. The cool liquid soothed her dry throat, but her mind was still racing.
+Somewhere between Mom asking about my necklace and making plans for this evening, I'd apparently missed an entire explanation.
 
-Lucas finished cleaning up the mess from the fire extinguisher, glancing back at Stella every few moments with concern. He put the fire extinguisher back under the sink and walked over to sit down at the table with them.
+“Hey, what did she say about this part?” I whispered, pointing toward an unfinished section of my notes.
 
-Emma squeezed Stella's hand reassuringly. “We need to be more careful. This could have been a lot worse.”
+The girl sitting beside me glanced at my notebook before sliding hers closer.
 
-Stella nodded, feeling tears prickling at the corners of her eyes. She leaned closer to Emma, her voice barely above a whisper, “I know. I just... I just don't know how to control it.” The words felt heavy, the fear of her uncontrollable powers weighing on her.
+“Here. You can copy mine,” she whispered.
 
-Emma's eyes softened. “We'll figure it out together. One step at a time.”
+“Thank you. You're a lifesaver,” I replied, quickly filling in the missing information.
 
-Lucas, trying to ease the tension, added, “Maybe we should all take it easy today. No more surprises.”
+For the remainder of the lecture, I made a conscious effort to pay attention. Between the diagrams, explanations and occasional questions from Professor Hendricks, I eventually managed to put the events of the morning out of my mind.
 
-Stella took a deep breath and nodded. “Yeah, that's probably a good idea.”
+By the time class ended, my headache had mostly disappeared.
 
-Lucas, satisfied with their responses, got up. “I'll give you both some space and get ready for my classes,” he said, leaving the kitchen to prepare for his day.
+“Don't forget to review today's material before our next class. There may or may not be a quiz,” Professor Hendricks announced as everyone began packing up.
 
-Once Lucas was out of earshot, Emma turned to Stella with a more serious expression. “Stella, I think you need to practice controlling your... situation. Maybe we should go to the woods where it's safe. I’ll help as much as I can.”
+A collective groan filled the classroom.
 
-Stella looked up, hope flickering in her eyes. “Do you really think that will work?”
+“I'll take that as enthusiasm,” Professor Hendricks added with an amused smile.
 
-Emma nodded confidently. “It’s worth a try. We need to find a way for you to manage it. The woods are secluded; it’s the perfect place to practice.”
+I laughed quietly and gathered my things.
 
-Stella sighed, feeling a mix of fear and relief. “Okay. Let’s do it.”
+A quiz.
 
-As they settled into a more comfortable conversation, the incident lingered in their minds. Stella knew she had to find a way to control her powers, not just for her safety, but for the safety of those she cared about. The support of her friends gave her a glimmer of hope, even as the reality of her situation loomed large.
+Of course.
 
-Stella retreated to her room, her mind swirling with the morning’s events. She needed guidance, and she knew only one person who could provide it. Taking a deep breath, she dialed her mother’s number. The phone rang a few times before her mother’s concerned voice came through.
+Because apparently, my day hadn't been exciting enough already.
 
-“Stella, is everything alright?”
+The rest of my morning was considerably less eventful, which suited me just fine.
 
-“Mom, something happened this morning. I… I lost control,” Stella said, her voice trembling.
+By lunchtime, I'd almost forgotten about my encounter with Madison, although every now and then, I caught myself wondering why I'd reacted the way I had.
 
-“What do you mean?” her mother asked, her tone becoming more serious.
+At least I hadn't run into her again.
 
-“I was making breakfast, and suddenly flames shot out of my hands. I almost set the kitchen on fire,” Stella explained, tears welling up in her eyes.
+After purchasing a chicken sandwich and a bottle of water, I spotted Emma and Lucas sitting at a table near the cafeteria windows. Emma waved enthusiastically when she noticed me approaching.
 
-Her mother sighed deeply. “Stella, remember what we talked about. Your powers are tied to your emotions. The more calm and centered you are, the better you can manage them. This is why the exercises are so important.”
+“Stella! Over here!” Emma called, moving her backpack off the empty chair beside her.
 
-“I know, Mom, but it’s hard. I was just making breakfast, and suddenly everything went wrong,” Stella said, frustration and fear mingling in her voice.
+I sat down and unwrapped my sandwich.
 
-“Maybe you should consider taking a break from college until you get this under control. It’s too dangerous,” her mother suggested, her voice filled with concern.
+“How were your classes?” I asked.
 
-“No, Mom! I can’t just quit college. My life is here, and I’ve worked so hard to get this far,” Stella replied, her voice rising with determination.
+“Pretty good! Although I've got another essay to write by Friday,” Emma replied, dipping a French fry into some ketchup.
 
-“I understand, but your safety is more important than anything else. If something were to happen…” her mother trailed off, the fear evident in her voice.
+“I've decided that whoever invented homework was a terrible human being,” Lucas announced between bites of his burger.
 
-“I’ll manage, Mom. I’ll do the exercises, and I’ll be careful. But I can’t just give up everything,” Stella insisted, tears of frustration streaming down her face.
+“Coming from the guy who voluntarily programs things in his spare time,” I remarked.
 
-“Alright, but promise me you’ll take this seriously. Practice the exercises every day and call me if anything else happens,” her mother finally relented.
+“That's different. Nobody grades my personal projects,” Lucas replied.
 
-“I promise, Mom. I’ll be careful,” Stella said, her voice softening.
+“Except us when they don't work,” Emma teased, stealing a fry from his tray.
 
-“Stay strong, Stella. You can do this. One step at a time,” her mother reassured her.
+Lucas looked down at his food.
 
-After the call ended, Stella took a deep breath and rejoined Emma in the living room, her resolve firm.
+“Excuse you. You have your own,” he protested.
 
-Emma looked up, concern etched on her face. “How did it go?”
+“Yours taste better,” Emma replied with an innocent smile.
 
-“Mom reminded me about the exercises,” Stella began, her voice shaking with suppressed emotion. “But then she suggested I take a break from college. I can't believe she even suggested that. She knows how much this means to me.”
+I laughed and took a bite of my sandwich.
 
-Emma's eyes widened in surprise. “She wants you to quit college?”
+“Oh! Before I forget, I started our shopping list,” Emma said, retrieving her phone.
 
-Stella nodded, tears welling up again. “Yeah, but I told her I couldn’t do that. I need to find a way to manage this while keeping my life intact.”
+She opened her notes and began reading aloud.
 
-Emma wrapped her arms around Stella in a comforting hug. Just as Stella started crying, Lucas walked in.
+“Pizza dough, mozzarella, pepperoni, tomato sauce, green peppers, mushrooms...” Emma trailed off as she scrolled through the list.
 
-“Hey, have you guys seen my—” Lucas began, then stopped awkwardly when he saw Stella crying. He stood there for a moment, unsure of what to do. “Uh, I’ll just… look somewhere else,” he mumbled, slowly backing out of the room.
+“More pepperoni,” Lucas suggested.
 
-Emma pulled back, looking Stella in the eyes. “We’ll figure this out together. You’re not alone in this.”
+“I already put pepperoni,” Emma replied.
 
-Stella felt a wave of gratitude for her friend’s unwavering support. “Thanks, Emma. That means a lot.”
+“I fail to see the problem,” Lucas said, taking another bite of his burger.
 
-After a brief moment, Emma suggested, “Why don’t we go out to the woods and start practicing now? If you’re feeling up for it.”
+“How about bacon?” I suggested.
 
-Stella wiped her tears and took a deep breath. “Yeah, I think that’s a good idea. Let’s do it.”
+“Ooh! Bacon!” Emma exclaimed, immediately adding it to the list.
 
-Emma nodded, giving her a reassuring smile. “Alright, let’s get ready and head out.”
+“And suddenly my suggestion isn't ridiculous,” Lucas muttered.
 
-Stella and Emma headed to their shared room to change, knowing they needed comfortable clothes for their training session. Stella walked in first, glancing at herself in the mirror. Her eyes lingered on the oversized T-shirt that slipped off one shoulder, revealing the curve of her collarbone, and her lacy underwear. She sighed and began to undress, feeling the cool air on her skin. The soft, lacy material of her underwear contrasted with the firmness of her toned legs.
+“We also need laundry detergent and toilet paper,” I added, trying to remember what else we were running low on.
 
-She rummaged through her drawer, pulling out a pair of black leggings that hugged her curves perfectly. The material was snug and stretchy, ideal for movement. She then chose a dark green tank top that accentuated her figure and contrasted nicely with her hair. Finally, she threw on a lightweight hoodie for some added warmth, zipping it up halfway to reveal a hint of her tank top. She tied her hair back into a high ponytail, making sure it was secure.
+“Oh! Good catch!” Emma replied, tapping away at her phone.
 
-Emma followed suit, peeling off her worn-out T-shirt. As she turned around, Stella’s eyes were drawn to the earthy tribal tattoo that covered a significant portion of Emma’s back. The tattoo was intricate, with a large, majestic tree as the centerpiece. The roots of the tree extended downward, entwining with what looked like a language Stella had never seen before, forming elegant, flowing characters.
+“Those are terrible pizza toppings,” Lucas remarked.
 
-“Emma, I’ve been meaning to ask you about that tattoo,” Stella said, her curiosity finally getting the better of her. “It looks really intricate and special. What does it mean? Is it in Japanese or something?”
+I nearly choked on my sandwich.
 
-Emma stiffened slightly before shrugging casually. “Oh, this? It’s just something I thought looked cool. Nothing special,” she said, slipping on a simple blue T-shirt that fit snugly over her chest.
+“You're an idiot,” I said, covering my mouth as I laughed.
 
-Stella sensed there was more to it but decided not to press further. Instead, she focused on getting ready. Emma pulled on a pair of grey yoga pants that clung to her hips and slipped on her favorite pair of running shoes. She grabbed a sweatshirt, just in case it got colder later. Her hair was already tied up in a neat bun, ready for action.
+“And yet you keep inviting me places,” Lucas replied with a grin.
 
-Once they were both dressed, they grabbed a few essentials. Stella picked up a couple of water bottles and a small towel. Emma gathered some snacks, a first aid kit, and a blanket to sit on.
+“Starting to question that decision,” I said, shaking my head.
 
-“Ready?” Emma asked, looking at Stella with determination.
+Emma laughed and returned to her shopping list.
 
-Stella nodded, feeling more prepared. “Ready.”
+Emma continued adding things to the shopping list while we ate, occasionally asking whether we still had something at the apartment.
 
-They headed out to a secluded area in the woods, right on the edge of the campus. The woods were quiet, with only the sounds of birds and rustling leaves to accompany them. The trees stood tall and thick, their canopies forming a natural shield that made the area feel isolated and secure. The sunlight filtered through the leaves, casting dappled shadows on the forest floor.
+Unfortunately, neither of us could remember whether we had any milk left.
 
-As they walked deeper into the woods, Stella noticed how at ease Emma seemed. She moved gracefully, her steps light and confident, as if the forest was her natural habitat. Stella couldn’t help but feel a bit envious of her friend’s ease and comfort in nature.
+Knowing our luck, we'd probably buy another gallon only to discover an unopened one sitting in the refrigerator.
 
-“Alright, let’s start with the exercises your mom suggested,” Emma said, setting down the blanket for them to sit on. She spread it out carefully, ensuring there was enough space for both of them to sit comfortably.
+“By the way, Mom's stopping by tonight,” I mentioned, taking a drink of water.
 
-Stella nodded, taking a deep breath as she tried to recall her mother’s instructions. “Okay. She said to start by focusing on my breathing, to find a sense of calm.”
+“Oh? What did she say about your necklace?” Emma asked, looking up from her phone.
 
-Emma watched as Stella closed her eyes and began to breathe deeply, her hands resting on her knees. The air around them was crisp and fresh, filled with the scent of pine and earth. The warmth of the pendant seemed to pulse in time with her breaths, gradually becoming more manageable.
+“She wants to look at it herself. Apparently, I'm not supposed to take it off until then,” I replied.
 
-After a few minutes, Stella opened her eyes and gave Emma a small, unsure smile. “I think it’s working. I feel a little more in control,” she said, noticing the pendant dimming slightly, a sign that she was gaining more mastery over her powers.
+“Well, that's probably a good idea. You wouldn't want to lose it if it's damaged,” Emma said before returning her attention to the shopping list.
 
-Emma smiled back, relieved. “That’s great! Let’s keep going.”
+I supposed that made sense.
 
-They continued with the exercises, Stella focusing on controlling her emotions and channeling her powers in a safe manner. The training was difficult and exhausting, but Stella felt a growing sense of confidence with each passing moment. They practiced different techniques her mother had taught her, each one designed to help her manage her powers more effectively.
+“Guess we're making four pizzas instead of three,” Lucas remarked.
 
-“Okay, now try to summon a small flame in the palm of your hand and keep it steady like what your mom did,” Emma instructed.
+“Good luck convincing Mom to eat an entire pizza,” I replied, smiling.
 
-Stella held out her hand, her palm open and facing upward. She closed her eyes, concentrating on the warmth she felt within. Slowly, a small flame appeared in the center of her palm, flickering softly. She focused on keeping it steady, her breath matching the rhythm of the flame.
+“More leftovers for me, then,” Lucas said cheerfully.
 
-The flame felt almost unbearably hot, searing her skin when she struggled to control it. Her mind raced with thoughts of failure and fear. What if she never learned to control this? What if she hurt someone? The flame in her palm sputtered and flared, reflecting her inner turmoil.
+We spent the remainder of our lunch break talking about our classes and debating what toppings belonged on a pizza.
 
-“Remember, stay calm,” Emma encouraged, her voice steady and soothing.
+According to Lucas, pineapple was a crime against humanity.
 
-Stella took a deep breath, trying to focus. Gradually, the flame steadied, its color shifting to a calm blue. She felt a moment of triumph, the warmth now comfortable and almost soothing.
+According to Emma, he needed to broaden his culinary horizons.
 
-Just then, Stella suddenly felt a chill run down her spine. The flame in her palm pulsed red and then extinguished as she glanced around, her senses on high alert. “Emma, do you feel that? Like we’re being watched?”
+Personally, I was just looking forward to eating something that hadn't come out of a microwave.
 
-Emma looked around as well, her expression turning serious. “Yeah, I do. But I don’t see anyone.”
+Eventually, we gathered our things and headed off to our respective classes.
 
-Just then, Stella noticed a figure in the distance, partially obscured by the trees. She squinted, trying to make out who it was. Her heart skipped a beat. “Oh no,” Stella whispered, her voice filled with confusion and fear. “Is that... Madison? Is she recording us?”
+My afternoon passed without much excitement. By the time two o'clock rolled around, I'd accumulated another assignment, several pages of notes and an increasingly strong desire to take a nap.
 
-Emma’s eyes widened in alarm. “This is bad. We need to get out of here.”
+With half an hour to kill before Emma and Lucas finished, I decided to stop by the library and get a head start on some of my homework.
 
-They quickly gathered their things and hurried out of the woods, the weight of the new threat hanging over them. Stella knew that keeping her powers a secret had just become much more complicated.
+That was the plan, anyway.
 
-As they made their way back to the apartment, Stella couldn’t shake the feeling that Madison’s recording would lead to even greater challenges ahead. They discussed the implications of Madison's actions and the need to be even more careful in the future.
+I'd barely answered three questions before I found myself scrolling through my phone.
 
-Once back at the apartment, the two sat down at the kitchen table, the weight of the day pressing on them. Emma glanced at Stella, noticing her anxious expression.
+Apparently, productivity wasn't going to be one of my accomplishments today.
 
-“Stella, we need to come up with a plan to handle Madison,” Emma said, her voice calm but firm.
+At around two-twenty-five, I packed up my things and headed toward our agreed meeting spot. Emma was already there, standing near the wall with her phone in hand.
 
-Stella nodded, her mind racing with possibilities. “You’re right. We can’t let her show that video to anyone. If people find out about my powers, it could be disastrous.”
+“Stella!” Emma called excitedly, waving at me as though we hadn't seen each other in weeks.
 
-Emma leaned forward, her expression serious. “We need to figure out how to get that recording from her. Maybe we can reason with her?”
+“It's been two hours, Emma,” I replied, laughing as I approached her.
 
-Stella shook her head, her frustration evident. “Madison isn’t exactly the reasonable type. She loves drama and attention. She might see this as her big break.”
+“Two very long hours,” Emma said, slipping her phone into her pocket.
 
-Emma sighed, rubbing her temples. “We’ll need a plan. Something that can convince her to give us the recording without causing more trouble.”
+A few minutes later, Lucas emerged from the hallway leading toward the computer labs. His hair looked considerably messier than it had that morning.
 
-Just then, Lucas walked in, fresh from his classes. He looked between Stella and Emma, sensing the tension. “What’s going on now?”
+“Well, I officially hate computers,” Lucas announced as he approached us.
 
-Stella and Emma exchanged a quick glance. Stella forced a smile. “Nothing, Lucas. Just... girl stuff.”
+Emma gasped dramatically.
 
-Lucas raised an eyebrow but didn’t push further. “Alright, if you say so. Just let me know if you need anything.”
+“Should we call someone? Are you feeling all right?” she asked, pressing the back of her hand against his forehead.
 
-“No, wait,” Stella said with a sigh. “Lucas, we actually do need your help. But you have to promise to keep this between us.”
+“Very funny, Emma,” Lucas replied, gently pushing her hand away.
 
-Lucas looked intrigued and slightly concerned. “Alright, I promise. What’s going on?”
+“What happened?” I asked.
 
-Stella took a deep breath, steeling herself for what she was about to say. "Madison... she has something on us. And if she shares it, it could ruin everything."
+“Spent forty-five minutes trying to figure out why my program wasn't working. Turns out I was running the wrong file,” Lucas admitted.
 
-Lucas’s eyes widened in surprise and concern. “What do you mean?”
+I pressed my lips together.
 
-Emma leaned in, her voice low and urgent. “We need your tech skills, Lucas. This has to stay between us. Can you help us out?”
+“Don't,” Lucas warned, pointing at me.
 
-The weight of their request hung in the air, the tension palpable as they waited for Lucas’s response. He looked at both of them, his mind clearly racing. “Okay,” he said finally. “Tell me everything.”
+“I wasn't going to say anything,” I replied, struggling to contain my laughter.
+
+“You were thinking it,” Lucas said.
+
+“Did you try turning it off and back on again?” Emma asked innocently.
+
+Lucas stared at her.
+
+“I hate both of you,” he declared.
+
+Emma burst out laughing and hooked her arm through mine.
+
+“Come on! We've got shopping to do!” Emma exclaimed.
+
+We made our way toward the main entrance, joining the steady flow of students heading out for the afternoon. Through the large windows overlooking the parking lot, I could see that the sun had finally made an appearance.
+
+Hopefully, it had warmed up a little outside.
+
+I pulled my Jeep keys from my coat pocket and was about to ask Emma which grocery store she wanted to visit when someone rounded the corner directly in front of me.
+
+I walked straight into him.
+
+The impact sent me stumbling backward, and my keys slipped from my hand, clattering against the tiled floor.
+
+“Watch yourself now, little girly,” the stranger said.
+
+Little girly?
+
+I looked up.
+
+Standing before me was a man dressed in a long brown leather coat, dark jeans and a pair of worn cowboy boots. A weathered cowboy hat rested atop his head, and a neatly trimmed beard framed his face.
+
+He looked like he'd taken a wrong turn somewhere between an old Western movie and a modern-day college campus.
+
+“Little girly? Seriously?” I asked, staring at him in disbelief.
+
+“Didn't figure you'd appreciate being called clumsy,” the man replied, bending down to retrieve my keys.
+
+I felt my cheeks grow warm.
+
+“Maybe you should watch where you're going too,” I retorted, accepting the keys from him.
+
+“Fair enough,” the stranger replied with an amused smile.
+
+His attention briefly shifted toward the entrance behind me. Whatever he was looking at seemed considerably more important to him than our little collision.
+
+“Well, you folks have yourselves a pleasant afternoon,” he said, tipping the brim of his hat before continuing down the hallway.
+
+I stared after him.
+
+“Who the hell does that discount cowboy think he is?” I muttered.
+
+The man stopped.
+
+Oh, no.
+
+He turned his head just enough to look back at me.
+
+“Discount cowboy, huh? Haven't heard that one before,” he called back, chuckling before disappearing around the corner.
+
+Emma practically collapsed against my shoulder laughing.
+
+“Oh my God, Stella! He heard you!” she exclaimed, clutching my arm.
+
+“Yes, Emma. I'm painfully aware of that,” I replied, covering my face with my hands.
+
+“Little girly,” Lucas repeated, doing a terrible impression of the man's voice.
+
+“Don't you dare start,” I warned, pointing my keys at him.
+
+“Wouldn't dream of it, little girly,” Lucas replied, grinning.
+
+I closed my eyes.
+
+I was never going to hear the end of this.
+
+“Both of you can walk home,” I declared, turning toward the entrance.
+
+“Wait! No! We love you!” Emma exclaimed, hurrying after me.
+
+“Speak for yourself. I just need a ride,” Lucas called from behind us.
+
+I couldn't help but laugh.
+
+At least my day was finally starting to improve.
+
+The moment we stepped outside, I regretted every optimistic thought I'd had about the weather.
+
+The sun might've been out, but apparently, nobody had informed the temperature.
+
+“Oh my God, it's cold!” Emma exclaimed, pulling her scarf over her nose.
+
+“What happened to it warming up?” Lucas complained, shoving his hands into his coat pockets.
+
+“False advertising,” I muttered, glaring up at the perfectly blue sky.
+
+We hurried across the parking lot toward my Jeep. Thankfully, most of the snow I'd cleared off that morning hadn't been replaced, although a thin layer of ice had formed along the bottom of the windshield.
+
+I unlocked the doors, and we wasted little time climbing inside.
+
+“I'm seriously considering hibernation as a lifestyle choice,” Emma announced, curling up in the passenger seat.
+
+“Wake me up sometime in April,” I replied, starting the engine.
+
+“Can we make it May? April's still questionable around here,” Lucas suggested from the back seat.
+
+“Deal,” I said, turning on the heater.
+
+By the time we reached the grocery store, none of us were particularly enthusiastic about getting out again.
+
+“Okay! If we each take a section, we can be in and out in fifteen minutes!” Emma declared, unfastening her seat belt.
+
+“Twenty bucks says we're in there for forty-five,” Lucas said.
+
+“Have a little faith in me!” Emma exclaimed, twisting around in her seat.
+
+“Last time you spent fifteen minutes smelling candles,” I reminded her.
+
+“They were on sale!” Emma protested.
+
+I laughed and shut off the engine.
+
+Forty minutes later, we were standing in the checkout line with a shopping cart considerably fuller than we'd originally intended.
+
+Somehow, our plans to make homemade pizza had resulted in the purchase of two bags of chips, a container of cookie dough, three different kinds of ice cream and enough pepperoni to supply a small Italian restaurant.
+
+Not to mention the scented candle Emma had managed to sneak into the cart.
+
+“You know, we probably shouldn't go grocery shopping together,” I remarked, placing our groceries onto the conveyor belt.
+
+“But it's so much more fun this way!” Emma replied, setting the ice cream beside the pizza ingredients.
+
+“Financially irresponsible, but fun,” Lucas added, grabbing another handful of groceries from the cart.
+
+I couldn't exactly argue with that.
+
+After paying for everything, we bundled ourselves back into our coats and ventured outside.
+
+A particularly unpleasant gust of wind caught us halfway across the parking lot.
+
+“WHY DO WE LIVE HERE?” Emma shouted, struggling to keep her hair out of her face.
+
+“Because apparently we're idiots!” I shouted back, laughing as I hurried toward the Jeep.
+
+By the time we finished loading the groceries, I could barely feel my fingers.
+
+I was beginning to think heated seats and remote start weren't luxuries. They were essential survival equipment.
+
+The drive home was relatively uneventful, aside from Emma insisting we listen to her playlist and Lucas complaining about her choice of music.
+
+Personally, I didn't care what we listened to as long as the heater kept working.
+
+When we finally pulled into our apartment complex, I checked the time.
+
+3:47.
+
+Not bad, considering we'd spent almost three-quarters of an hour buying things we hadn't planned on buying.
+
+“Everybody grab as much as you can! We're doing this in one trip!” I announced, climbing out of the Jeep.
+
+“Ah, yes. The traditional test of human strength and endurance,” Lucas remarked, opening the rear door.
+
+“Exactly! Multiple trips are for quitters,” Emma declared, looping several grocery bags around each wrist.
+
+I grabbed the laundry detergent and began arranging the remaining bags along my forearms.
+
+It was an impressive balancing act, if I did say so myself.
+
+Unfortunately, by the time we reached our apartment, the plastic handles were digging painfully into my fingers, and I was beginning to reconsider my stance on multiple trips.
+
+“Emma, keys!” I pleaded, holding up my thoroughly occupied hands.
+
+“Little busy here, Stella!” Emma replied, displaying her equally impressive collection of grocery bags.
+
+Lucas sighed and set two of his bags on the ground.
+
+“You know, there was a perfectly reasonable solution to this problem,” Lucas said, reaching into Emma's coat pocket after she turned toward him.
+
+“And admit defeat? Absolutely not,” I replied.
+
+Lucas unlocked the door and pushed it open with his shoulder.
+
+The familiar warmth of our apartment greeted us, along with something I hadn't expected.
+
+The smell of freshly brewed tea.
+
+“Hello, sweetheart!”
+
+I nearly dropped the laundry detergent.
+
+Mom was sitting comfortably on our couch, holding one of our mugs between her hands.
+
+“Mom?” I exclaimed, staring at her.
+
+“Hi!” Mom replied, smiling as though her unexpected presence required absolutely no explanation.
+
+Emma and Lucas nearly walked into me when I stopped in the doorway.
+
+“Oh! Hi!” Emma exclaimed, peering around my shoulder.
+
+“Hi, Mrs. Solauris,” Lucas greeted her, awkwardly lifting his grocery bags.
+
+I stepped inside and kicked the door shut behind us.
+
+“What are you doing here? I thought you weren't coming over until this evening,” I asked, struggling to slide my boots off without dropping anything.
+
+“I finished what I needed to do a little earlier than expected, so I thought I'd come by,” Mom explained, setting her mug on the coffee table.
+
+She stood and approached us.
+
+“Goodness, did you three buy the entire grocery store?” Mom asked, taking several bags from my arms.
+
+“Pretty much,” Lucas replied, carrying his share into the kitchen.
+
+“Wait until you hear what we're making tonight!” Emma exclaimed, following him.
+
+Mom smiled, but as she turned back toward me, her attention briefly settled on the pendant hanging against my sweater.
+
+“Let me take a look at your necklace once we've put everything away, sweetheart,” Mom said, giving my shoulder a gentle squeeze before carrying the groceries into the kitchen.
+
+“Okay,” I replied.
+
+I glanced toward the couch. Her coat was draped over the armrest beside her purse, and her tea looked practically untouched.
+
+Maybe she'd only just arrived.
+
+Still, she'd specifically told me she was coming over this evening. Had she really finished everything early, or had Emma's picture worried her enough to come straight over?
+
+Since when was a scratched necklace such a big deal?
+
+Between the four of us, it didn't take long to put the groceries away.
+
+Emma was particularly excited about the scented candle she'd bought and insisted that everyone smell it before she found somewhere to put it.
+
+“Doesn't it smell amazing?” Emma asked, holding the candle beneath Mom's nose.
+
+“Oh, that's lovely! Is that vanilla and cinnamon?” Mom asked.
+
+“Yes! Isn't it great?” Emma exclaimed, practically hugging the candle.
+
+“It smells like a cookie,” Lucas remarked from beside the refrigerator.
+
+“That's the point, Lucas,” Emma replied.
+
+“Then why didn't we just buy cookies?” Lucas asked.
+
+“We bought cookie dough,” I reminded him, closing the cupboard.
+
+“Oh, right. Never mind,” Lucas replied.
+
+Mom laughed as she folded the last of the empty grocery bags.
+
+“Stella, sweetheart, can I borrow you for a minute?” Mom asked.
+
+“Sure. What's up?” I replied.
+
+“Let's go somewhere a little quieter,” Mom suggested, motioning toward my bedroom.
+
+Apparently, examining a necklace required privacy now.
+
+“Don't start making the pizzas without me!” I called to Emma as I followed Mom down the hallway.
+
+“No promises!” Emma called back.
+
+Mom closed the bedroom door behind us and sat on the edge of my bed.
+
+“Come here, sweetheart,” Mom said, patting the space beside her.
+
+I sat down and pulled the pendant away from my sweater.
+
+“It's right there on the wing. See?” I asked, holding it out for her.
+
+Mom took the little Phoenix between her fingers and examined it closely. For several seconds, she didn't say anything.
+
+I watched her run her thumbnail across the thin line in the metal.
+
+“Is it bad?” I asked.
+
+“When did you first notice this?” Mom asked, keeping her attention on the pendant.
+
+“This morning, after my philosophy class,” I replied.
+
+“And you hadn't noticed anything unusual before then?” Mom asked.
+
+“Not that I can remember,” I replied, trying to think back.
+
+She turned the pendant over, examining the other side before returning her attention to the damaged wing.
+
+“You mentioned getting into an argument with Madison this morning. What happened?” Mom asked.
+
+“Nothing worth worrying about. She was being her usual charming self, and I got a little carried away,” I explained.
+
+“How carried away?” Mom asked.
+
+I hesitated.
+
+I wasn't particularly proud of how I'd behaved that morning, and explaining it to Mom wasn't exactly something I'd been looking forward to.
+
+“I don't know. She made some comments about my sweater and tried touching my necklace. Then she started making fun of it, and I just got really angry,” I admitted.
+
+“Did she actually manage to touch it?” Mom asked.
+
+“No. I grabbed her wrist before she could,” I replied.
+
+Mom finally released the pendant.
+
+“Were you holding onto it when you got angry?” Mom asked.
+
+“I think so. Why?” I asked.
+
+“If you were gripping it particularly hard, you might've damaged it without realizing it,” Mom explained.
+
+I supposed that was possible.
+
+Although I'd have thought breaking a piece of solid silver with my bare hands would require considerably more strength than I possessed.
+
+“And how angry would you say you were?” Mom asked.
+
+I gave her a puzzled look.
+
+“Pretty angry, I guess. Why does that matter?” I asked.
+
+“I'm just trying to understand what happened, sweetheart,” Mom replied.
+
+I sighed and looked down at my hands.
+
+“Angrier than I should've been. I knew she was just trying to get a reaction out of me, but for some reason, I couldn't let it go,” I admitted.
+
+Mom remained quiet, giving me a moment to continue.
+
+“I wanted to hurt her,” I confessed.
+
+Saying it aloud made me considerably more uncomfortable than I'd anticipated.
+
+“Did you?” Mom asked.
+
+“No! God, no. Emma stopped me before things got any worse,” I replied.
+
+Mom rested her hand on mine.
+
+“I'm glad she was there,” Mom said softly.
+
+“Me too,” I admitted.
+
+She gave my hand a reassuring squeeze.
+
+“Did you experience anything else? Anything unusual physically?” Mom asked.
+
+I frowned.
+
+“Like what?” I asked.
+
+“Dizziness, discomfort, feeling unusually hot. Anything you wouldn't normally experience when you're upset,” Mom explained.
+
+“Mom, what does any of this have to do with my necklace?” I asked.
+
+“Getting that upset can put a considerable amount of stress on your body. I want to make sure you're feeling all right,” Mom replied.
+
+“I'm fine. I had a bit of a headache afterward, but it went away during biology,” I explained.
+
+“Anything else?” Mom asked.
+
+I thought back to the confrontation.
+
+“Actually, I felt really warm. Like there was this heat spreading through my chest. My necklace was pretty warm afterward, too,” I replied.
+
+“That's not particularly unusual. Your heart rate increases when you're angry, and your necklace rests directly against your body,” Mom explained.
+
+“Except it wasn't against my skin. It was over my sweater,” I pointed out.
+
+“You were holding it, weren't you?” Mom asked.
+
+“Well, yeah,” I admitted.
+
+“There you go,” Mom replied with a reassuring smile.
+
+I looked down at the pendant.
+
+It sounded reasonable enough, but something about this entire conversation felt strange.
+
+She'd gone from examining a damaged necklace to questioning me about my emotional state and whether I'd experienced any unusual physical symptoms.
+
+And now she was telling me that everything I'd experienced was perfectly normal.
+
+“So, can we get it fixed?” I asked, returning to the original reason we were sitting in my bedroom.
+
+“I'm afraid it isn't quite that simple,” Mom replied.
+
+“Why not? Couldn't a jeweler fix it?” I asked.
+
+“It's a very old piece of jewelry, sweetheart. I'd rather not risk having someone damage it further by attempting to repair it,” Mom explained.
+
+“How old are we talking?” I asked.
+
+“It's been in the family for quite some time,” Mom replied.
+
+“Whose was it before mine?” I asked.
+
+“That's a story for another time,” Mom said, rising from the bed.
+
+I stared at her.
+
+Seriously?
+
+“You know, for someone who came over here to look at my necklace, you've answered surprisingly few questions about it,” I remarked.
+
+Mom laughed softly.
+
+“I suppose I have,” Mom admitted.
+
+“So, what am I supposed to do about it?” I asked.
+
+“For now, just leave it as it is. And I'd appreciate it if you kept it on, even when you're showering or getting ready for bed,” Mom replied.
+
+“Wouldn't wearing it all the time make it more likely to get damaged?” I asked.
+
+“I'm more concerned about you misplacing it. It's not something that can easily be replaced,” Mom explained.
+
+“Mom, I've been taking it off to shower for years,” I reminded her.
+
+“And now it's damaged. Humor me for a little while, sweetheart,” Mom said, gently brushing my hair away from my face.
+
+I sighed.
+
+“Fine. But you're being really weird about this,” I replied.
+
+“I know. Mothers are allowed to be a little weird sometimes,” Mom said, leaning down to kiss my forehead.
+
+She opened my bedroom door.
+
+“Now, I believe someone promised me homemade pizza,” Mom added, smiling at me.
+
+I reluctantly followed her into the hallway.
+
+Somehow, I'd walked away from that conversation with more questions than I'd started with.
+
+And not a single explanation for why Mom had been in such a hurry to get here.
