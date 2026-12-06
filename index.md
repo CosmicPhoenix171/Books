@@ -27,6 +27,24 @@ Explore original fiction, from hidden mythology and supernatural mysteries to mi
     <a href="{{ '/accidental-reaper/' | relative_url }}">About the story →</a>
   </section>
   <section class="card">
+    <p class="eyebrow">Urban fantasy · Science fiction · Adventure · In development</p>
+    <h2>G++</h2>
+    <p>A hobby programmer searching for a multiplayer networking fix discovers a programming language capable of interacting with reality itself.</p>
+    <a href="{{ '/g-plus-plus/' | relative_url }}">About the story →</a>
+  </section>
+  <section class="card">
+    <p class="eyebrow">Dark fantasy · Mythology · Romance · In development</p>
+    <h2>The Mortal Game</h2>
+    <p>When the gods discover Luna's forbidden love for a mortal, they force him into a deadly competition with godhood as its prize.</p>
+    <a href="{{ '/the-mortal-game/' | relative_url }}">About the story →</a>
+  </section>
+  <section class="card">
+    <p class="eyebrow">Dark superhero fiction · Psychological drama · In development</p>
+    <h2>How to Become a Supervillain</h2>
+    <p>A man who once had everything loses his family, career and faith in justice, beginning a descent into the very kind of villain society fears.</p>
+    <a href="{{ '/how-to-become-a-supervillain/' | relative_url }}">About the story →</a>
+  </section>
+  <section class="card">
     <p class="eyebrow">Anomalous fiction · Dossier</p>
     <h2>SCP-5437</h2>
     <p>An anomalous entity whose romantic attachments can alter the behavior of those around her.</p>
