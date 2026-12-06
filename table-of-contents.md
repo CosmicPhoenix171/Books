@@ -39,16 +39,7 @@ No chapters published yet.
 
 ## [G++]({{ '/g-plus-plus/' | relative_url }})
 
-{% assign project_chapters = site.pages | where: "book", "g-plus-plus" | sort: "chapter_number" %}
-{% if project_chapters.size > 0 %}
-<div class="card-grid">
-{% for chapter in project_chapters %}
-  <a href="{{ chapter.url | relative_url }}" class="card"><h3>{{ chapter.title | escape }}</h3><p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p></a>
-{% endfor %}
-</div>
-{% else %}
-No chapters published yet.
-{% endif %}
+{% include gpp-chapters.html %}
 
 ## [The Mortal Game]({{ '/the-mortal-game/' | relative_url }})
 

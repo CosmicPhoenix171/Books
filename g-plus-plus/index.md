@@ -21,17 +21,10 @@ A witty adventure through time, strange technology, unlikely friendships and the
 
 A planned series of at least three books, with room for further installments.
 
-## Chapters
+## Book One · Chapter lineup
 
-{% assign chapters = site.pages | where: "book", "g-plus-plus" | sort: "chapter_number" %}
-{% if chapters.size > 0 %}
-<div class="card-grid">
-{% for chapter in chapters %}
-  <a class="card" href="{{ chapter.url | relative_url }}"><h3>{{ chapter.title | escape }}</h3><p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p></a>
-{% endfor %}
-</div>
-{% else %}
-_No chapters published yet. Approved chapters will appear here as the story develops._
-{% endif %}
+The first five chapters have working titles. Chapters become readable here when their manuscripts are published.
+
+{% include gpp-chapters.html %}
 
 [Back to the story collection]({{ '/' | relative_url }})

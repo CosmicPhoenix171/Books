@@ -40,7 +40,7 @@ title: "Journey Through Worlds"
   <a class="book-cover" href="{{ '/g-plus-plus/' | relative_url }}" aria-label="Explore G++" style="--cover-bg:#142e37;--cover-ink:#9cf5e5">
     <span class="cover-index">SV / 04</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 28 14 50l22 22m28-44 22 22-22 22M57 20 43 80"/><path d="M10 13h80v74H10z" opacity=".45"/></svg><span class="cover-label">Fantasy</span>
   </a>
-  <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/g-plus-plus/' | relative_url }}">G++</a></h3><p>A hobby programmer discovers a language capable of interacting with reality itself.</p><a class="card-link" href="{{ '/g-plus-plus/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
+  <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>5 chapters planned</div><h3><a href="{{ '/g-plus-plus/' | relative_url }}">G++</a></h3><p>A hobby programmer discovers a language capable of interacting with reality itself.</p><a class="card-link" href="{{ '/g-plus-plus/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="development" data-search="The Mortal Game Dark fantasy · Romance A goddess’s forbidden love condemns a mortal to a deadly competition for godhood.">
   <a class="book-cover" href="{{ '/the-mortal-game/' | relative_url }}" aria-label="Explore The Mortal Game" style="--cover-bg:#39233f;--cover-ink:#edc3f6">

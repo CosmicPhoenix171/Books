@@ -1,0 +1,30 @@
+{% assign gpp_published = site.pages | where: "book", "g-plus-plus" | sort: "chapter_number" %}
+{% assign gpp_plan = site.data.gpp_chapters %}
+<div class="card-grid">
+{% for entry in gpp_plan %}
+  {% assign published = gpp_published | where: "chapter_number", entry.number | first %}
+  {% if published %}
+    <a class="card" href="{{ published.url | relative_url }}">
+      <p class="eyebrow">Chapter {{ entry.number }} · Available</p>
+      <h3>{{ published.title | escape }}</h3>
+      <p>{{ published.content | markdownify | strip_html | truncatewords: 25 | escape }}</p>
+    </a>
+  {% else %}
+    <div class="card">
+      <p class="eyebrow">Chapter {{ entry.number }} · {{ entry.status | escape }}</p>
+      <h3>{{ entry.title | escape }}</h3>
+      <p>{% if entry.number == 1 %}Opening excerpt under revision; manuscript not published yet.{% else %}Working title; manuscript not published yet.{% endif %}</p>
+    </div>
+  {% endif %}
+{% endfor %}
+{% for chapter in gpp_published %}
+  {% assign planned = gpp_plan | where: "number", chapter.chapter_number | first %}
+  {% unless planned %}
+    <a class="card" href="{{ chapter.url | relative_url }}">
+      <p class="eyebrow">Chapter {{ chapter.chapter_number }} · Available</p>
+      <h3>{{ chapter.title | escape }}</h3>
+      <p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p>
+    </a>
+  {% endunless %}
+{% endfor %}
+</div>
