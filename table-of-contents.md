@@ -20,7 +20,9 @@ permalink: /table-of-contents/
 
 ## [Still Operational]({{ '/still-operational/' | relative_url }})
 
-[Chapter One — Reading studio]({{ '/still-operational/' | relative_url }})
+- [Chapter One — Reading studio]({{ '/still-operational/' | relative_url }})
+- [Chapter Two — Reading studio]({{ '/still-operational/chapter-2.html' | relative_url }})
+- [Chapter Three — Reading studio]({{ '/still-operational/chapter-3.html' | relative_url }})
 
 ## [The Accidental Reaper]({{ '/accidental-reaper/' | relative_url }})
 

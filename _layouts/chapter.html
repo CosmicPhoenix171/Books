@@ -51,7 +51,7 @@ layout: default
   const maxScroll = () => Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
   if (saved > 0.01 && saved <= 1) {
     resume.hidden = false;
-    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'instant'}); resume.hidden = true; });
+    resume.addEventListener('click', () => { window.scrollTo({top: saved * maxScroll(), behavior: 'auto'}); resume.hidden = true; });
   }
   let timer;
   const save = () => {
