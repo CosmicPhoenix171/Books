@@ -47,7 +47,7 @@ layout: default
     <div><strong id="heart-dock-label">Kokoro Heart</strong><small id="heart-dock-count">Ready</small></div>
     <button type="button" id="heart-dock-back" aria-label="Previous passage">‹</button><button type="button" id="heart-dock-play">Pause</button><button type="button" id="heart-dock-next" aria-label="Next passage">›</button><button type="button" id="heart-dock-stop" aria-label="Stop narration">×</button>
   </div>
-  <script src="{{ '/assets/heart-reader.js' | relative_url }}?v=1" defer></script>
+  <script src="{{ '/assets/heart-reader.js' | relative_url }}?v=2" defer></script>
   {% endif %}
   <nav class="chapter-nav" aria-label="Chapter navigation">
     {% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← Previous</a>{% endif %}

@@ -27,7 +27,7 @@ if(!['auto','cpu','gpu'].includes(settings.compute))settings.compute='auto';
 if(!['heart','browser'].includes(settings.engine))settings.engine='heart';
 const save=()=>{try{localStorage.setItem(key,JSON.stringify(settings))}catch(e){}};
 let model=null,modelPromise=null,modelDevice='',modelPreference='',ctx=null,source=null;
-let playing=false,paused=false,generating=false,token=0,dbPromise=null,queue=Promise.resolve(),pending=new Map(),memory=new Map(),currentBlock=null;
+let playing=false,paused=false,generating=false,token=0,speakSequence=0,dbPromise=null,queue=Promise.resolve(),pending=new Map(),memory=new Map(),currentBlock=null;
 let storageFailed=false;
 const supportsBrowser='speechSynthesis'in window&&'SpeechSynthesisUtterance'in window;
 const AudioCtor=window.AudioContext||window.webkitAudioContext;
@@ -50,7 +50,7 @@ async function writeClip(k,clip){
 function remember(k,clip){memory.delete(k);memory.set(k,clip);while(memory.size>10)memory.delete(memory.keys().next().value)}
 function loadModel(){
  if(model&&modelPreference===settings.compute)return Promise.resolve(model);
- if(modelPromise)return modelPromise;
+ if(modelPromise)return modelPreference===settings.compute?modelPromise:modelPromise.then(()=>loadModel());
  const preference=settings.compute;modelPreference=preference;
  modelPromise=(async()=>{
   status('Loading Kokoro Heart. The first download may be around 90 MB (CPU) or 310 MB (GPU).');
@@ -65,7 +65,7 @@ function loadModel(){
 }
 async function clipFor(i,speed,active){
  const k=cacheKey(i,speed);if(memory.has(k))return memory.get(k);
- if(pending.has(k))return pending.get(k);
+ const pendingKey=active+'|'+k;if(pending.has(pendingKey))return pending.get(pendingKey);
  const p=queue.then(async()=>{
   const stored=await readClip(k);if(stored?.samples?.length){remember(k,stored);return stored}
   if(active!==token)throw new Error('Cancelled');
@@ -78,7 +78,7 @@ async function clipFor(i,speed,active){
   const clip={samples:samples instanceof Float32Array?samples:Float32Array.from(samples),sampling_rate:raw.sampling_rate||24000};
   remember(k,clip);if(!await writeClip(k,clip))storageFailed=true;return clip;
  });
- pending.set(k,p);queue=p.catch(()=>{});p.finally(()=>pending.delete(k)).catch(()=>{});return p;
+ pending.set(pendingKey,p);queue=p.catch(()=>{});p.finally(()=>pending.delete(pendingKey)).catch(()=>{});return p;
 }
 function update(){
  $('heart-play').textContent=playing?(paused?'Resume':'Pause'):'Play';
@@ -97,7 +97,7 @@ function stop(message='Stopped. Tap Play to continue.'){token++;playing=false;pa
 function advance(t){if(t!==token||!playing)return;if(settings.index+1>=units.length){stop('Chapter complete.');progress(units.length);return}mark(settings.index+1);speak(t)}
 async function speak(t){
  if(t!==token||!playing||paused)return;
- const i=settings.index,speed=+settings.speed;
+ const sequence=++speakSequence,i=settings.index,speed=+settings.speed;
  if(settings.engine==='browser'){
   if(!supportsBrowser){stop('Device speech is unavailable. Choose Kokoro Heart.');return}
   const utterance=new SpeechSynthesisUtterance(units[i].text);utterance.lang='en-US';utterance.rate=speed;
@@ -106,15 +106,15 @@ async function speak(t){
  }
  status('Preparing Heart audio · passage '+(i+1)+' of '+units.length);
  try{
-  const audio=await clipFor(i,speed,t);if(t!==token||!playing||paused)return;
+  const audio=await clipFor(i,speed,t);if(t!==token||sequence!==speakSequence||!playing||paused)return;
   if(ctx.state==='suspended')await ctx.resume();
-  if(t!==token||!playing||paused)return;
+  if(t!==token||sequence!==speakSequence||!playing||paused)return;
   const buf=ctx.createBuffer(1,audio.samples.length,audio.sampling_rate);buf.copyToChannel(audio.samples,0);
   const src=ctx.createBufferSource();src.buffer=buf;src.connect(ctx.destination);source=src;
   src.onended=()=>{if(source!==src)return;source=null;src.disconnect();advance(t)};src.start();
   status('Kokoro Heart · passage '+(i+1)+' of '+units.length+(storageFailed?' · storage unavailable; audio may regenerate.':''));
   if(i+1<units.length)clipFor(i+1,speed,t).catch(()=>{});
- }catch(e){if(t===token)stop('Heart could not play: '+(e?.message||'unknown error')+'. Try Compact CPU or Device voice.')}
+ }catch(e){if(t===token&&sequence===speakSequence)stop('Heart could not play: '+(e?.message||'unknown error')+'. Try Compact CPU or Device voice.')}
 }
 function startAt(i){
  if(generating)return;
