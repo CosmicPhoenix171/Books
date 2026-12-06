@@ -106,7 +106,8 @@ function scrollToIndex(i){const el=document.querySelector('[data-i="'+i+'"]');if
 function mark(i,doScroll=true){data.index=Math.max(0,Math.min(i,sentences.length-1));data.lastExcerpt=sentences[data.index]?.text||'';document.querySelectorAll('.sentence.active').forEach(el=>el.classList.remove('active'));const el=document.querySelector('[data-i="'+data.index+'"]');if(el){el.classList.add('active');if(doScroll)scrollToIndex(data.index)}const progress=((data.index+1)/Math.max(1,sentences.length)*100).toFixed(1)+'%';$('bar').style.width=progress;$('dockProgress').style.width=progress;save()}
 
 const engineEl=$('engine');
-const heartSupported=!!(window.AudioContext||window.webkitAudioContext);
+const heartMobile=matchMedia('(max-width: 900px), (pointer: coarse)').matches||/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const heartSupported=!heartMobile&&!!(window.AudioContext||window.webkitAudioContext);
 let heartModel=null,heartModelPromise=null,heartAudioContext=null,heartSource=null;
 let heartQueue=Promise.resolve(),heartCache=new Map(),heartPending=new Map();
 let heartCompute='CPU',heartForceCpu=false,heartDiskPromise=null;
@@ -333,7 +334,7 @@ function sayBrowser(token){
 
 function startAt(i){
  if(!sentences.length){setStatus('Manuscript is still loading.');return}
- if(engineName()==='heart'&&!heartSupported){setStatus('Kokoro Heart requires audio support. Choose Device voices.');return}
+ if(engineName()==='heart'&&!heartSupported){setStatus(heartMobile?'Live Kokoro Heart generation is desktop only.':'Kokoro Heart requires audio support. Choose Device voices.');return}
  if(engineName()==='browser'&&!supported){setStatus('Device speech is unavailable. Choose Kokoro Heart, or try Chrome or Edge.');return}
   stop();
  mark(i);
@@ -391,10 +392,11 @@ function updateEngineUI(){
  voiceEl.disabled=engineName()!=='browser';
  $('engineHelp').textContent=engineName()==='heart'
  ? 'Fast Heart uses the GPU when available (one-time download around 310 MB), otherwise the compact CPU model. It pre-generates four upcoming sentences and caches audio for future visits.'
- : 'The device narrator starts quickly and uses voices installed in your browser. Choose a voice below.';
+ : (heartMobile?'Live Kokoro Heart generation is desktop only. The device narrator is available as a lightweight fallback.':'The device narrator starts quickly and uses voices installed in your browser. Choose a voice below.');
 }
 if(supported){loadVoices();window.speechSynthesis.onvoiceschanged=loadVoices}
 if(!heartSupported&&data.engine==='heart')data.engine='browser';
+if(heartMobile){const opt=engineEl.querySelector('option[value="heart"]');if(opt){opt.disabled=true;opt.textContent='Kokoro Heart · desktop only'}}
 updateEngineUI();
 engineEl.onchange=e=>{
  stop();data.engine=e.target.value;data.manualEngineChoice=true;save();updateEngineUI();
