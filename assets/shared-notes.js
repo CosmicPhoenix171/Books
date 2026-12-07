@@ -19,7 +19,7 @@ async function connect() {
   const ref = db.ref(db.getDatabase(app),path);
   return {ref,db,auth:authSDK.getAuth(app),authSDK};
 }
-function open() {
+export function open() {
   connection ||= connect().catch(error => {connection = null; throw error});
   return connection;
 }

@@ -27,7 +27,7 @@
 <audio id="studioAudio" controls preload="none" hidden aria-label="Recorded audiobook"></audio><a id="studioDownload" hidden download>Download Heart MP3</a></section>
 <article id="chapter" data-book="still-operational" data-chapter="1" data-title="Still Operational" data-chapter-title="Chapter 1" data-storage-key="still-operational-review-v3" data-source="chapter-1.json" data-audio-manifest="audio/manifest.json" aria-label="Chapter One"><p>Loading manuscript…</p></article>
 </main>
-<aside class="side" id="notesPanel"><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
+<aside class="side" id="notesPanel"><div class="toolbar"><button id="googleLogin" class="btn">Sign in with Google</button><button id="cloudResume" class="btn" hidden>Resume saved place</button><span id="syncStatus" role="status"></span></div><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
 <p class="hint">Tap a sentence or highlight a passage, then choose Note highlighted text. Private notes stay in this browser. Published notes are visible to everyone.</p>
 <div class="eyebrow" style="margin-bottom:8px">Selected passage</div><div id="chosen" class="hint">No passage selected. A general chapter note will be created.</div>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
@@ -49,4 +49,4 @@
   <button class="btn dock-skip" id="dockNext" type="button" aria-label="Next sentence" title="Next sentence">↷</button>
  </div>
 </nav>
-<script src="../assets/reader-studio.js?v=2" defer></script><script type="module" src="../assets/shared-notes.js"></script></body></html>
+<script src="../assets/reader-studio.js?v=3" defer></script><script type="module" src="../assets/shared-notes.js"></script><script type="module" src="../assets/progress.js"></script></body></html>

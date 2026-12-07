@@ -470,6 +470,30 @@ function prepareManuscript(){
  try{localStorage.setItem('sv:book:'+bookId,chapterId)}catch(e){}
  initRecording();
 }
+window.readerPosition = {
+ snapshot() {
+   if (!sentences.length) return null;
+   const bounds=root.getBoundingClientRect();
+   const visible=document.caretRangeFromPoint?.(bounds.left+Math.min(80,bounds.width/2),innerHeight*.4)?.startContainer;
+   const passage=(visible?.parentElement)?.closest('.sentence');
+   const index=!playing && passage ? Number(passage.dataset.i) : data.index;
+   return {index,excerpt:sentences[index]?.text.slice(0,1500)||'',seconds:data.recordedTime||0};
+ },
+ restore(p) {
+   if (!sentences.length) return false;
+   let index=Math.min(p.index,sentences.length-1);
+   if(sentences[index]?.text.slice(0,1500)!==p.excerpt){
+     const match=sentences.findIndex(s=>s.text.slice(0,1500)===p.excerpt);
+     if(match>=0)index=match;
+   }
+   data.recordedTime=p.seconds;
+   if(recordedAudio.readyState && Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.min(p.seconds,recordedAudio.duration);
+   mark(index,false);
+   root.querySelector('[data-i="'+index+'"]')?.scrollIntoView({block:'center'});
+   return true;
+ },
+ narrating(){return playing}
+};
 if(root.dataset.source){
  fetch(root.dataset.source).then(r=>{if(!r.ok)throw Error('File not found');return r.json()}).then(book=>{
   if(!Array.isArray(book.paragraphs))throw Error('Invalid manuscript');

@@ -1,0 +1,70 @@
+import {open} from './shared-notes.js';
+const el = id => document.getElementById(id);
+const login = el('googleLogin'), resume = el('cloudResume'), status = el('syncStatus');
+const {book,chapter} = el('chapter').dataset;
+let account, db, ref, saved, last, dirty = false, ready = false;
+let lastChapter;
+function save(){
+  const p = window.readerPosition?.snapshot();
+  if (!ready || !dirty || !p) return;
+  dirty=false;
+  const key=JSON.stringify(p);
+  if (key===last) return;
+  const owner=account;
+  last=key;
+  db.update(ref, {['chapters/'+chapter]:{...p,url:location.pathname},latest:chapter}).then(()=>{
+    if(owner===account)status.textContent='Progress saved.';
+  }).catch(()=>{
+    if(owner===account){last=null;dirty=true;status.textContent='Sync failed. Check your connection or Firebase permissions.'}
+  });
+}
+window.addEventListener('scroll',()=>{const bounds=el('chapter').getBoundingClientRect();if(ready && bounds.top < innerHeight*.4 && bounds.bottom > innerHeight*.4)dirty=true},{passive:true});
+const audio=el('studioAudio');
+audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused)dirty=true});
+audio.addEventListener('pause',save);
+setInterval(()=>{if(ready && window.readerPosition?.narrating())dirty=true;save()},5000);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
+resume.onclick=()=>{
+  if(!saved)return;
+  if(lastChapter!==chapter){
+    const to=sessionStorage.getItem('readerResumeUrl:'+book+':'+lastChapter);
+    if(to && new URL(to,location.origin).origin===location.origin){location.href=to;return}
+  }
+  if(window.readerPosition?.restore(saved)){dirty=false;last=JSON.stringify(saved);status.textContent='Saved place restored.'}
+};
+login.disabled=true;
+open().then(({auth,db:database,authSDK})=>{
+  db=database;
+  login.disabled=false;
+  login.onclick=async()=>{
+    try{
+      if(account){save();await authSDK.signOut(auth)}
+      else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
+    }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
+  };
+  authSDK.onAuthStateChanged(auth,async user=>{
+    account=user?.providerData.some(p=>p.providerId==='google.com')?user:null;
+    ready=false;dirty=false;last=null;saved=null;resume.hidden=true;
+    login.textContent=account?'Sign out':'Sign in with Google';
+    if(!account){status.textContent='';return}
+    const owner=account;
+    ref=db.ref(db.getDatabase(auth.app),'readerProgress/'+user.uid+'/'+book);
+    try{
+      const snapshot=await db.get(ref);
+      if(owner!==account)return;
+      const state=snapshot.val();
+      lastChapter=String(state?.latest||chapter);
+      saved=state?.chapters?.[chapter];
+      resume.textContent='Resume saved place';
+      if(lastChapter!==chapter && state?.chapters?.[lastChapter]?.url){
+        const url=new URL(state.chapters[lastChapter].url,location.origin);
+        if(url.origin===location.origin && url.pathname.startsWith('/Books/')){
+          sessionStorage.setItem('readerResumeUrl:'+book+':'+lastChapter,url.pathname);
+          saved=state.chapters[lastChapter];resume.textContent='Resume chapter '+lastChapter;
+        }
+      }else resume.textContent='Resume saved place';
+      resume.hidden=!saved;ready=true;
+      status.textContent=saved?'Signed in. Your saved place is available.':'Signed in. Progress sync is on.';
+    }catch{if(owner===account)status.textContent='Signed in. Firebase denied or could not load saved progress.'}
+  });
+}).catch(()=>{login.disabled=true;status.textContent='Google sign-in is unavailable.'});
