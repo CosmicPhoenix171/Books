@@ -67,6 +67,15 @@ Planned trilogy: The Mortal Game, The Blood of Gods, and Godhood. No chapters pu
 No chapters published yet.
 {% endif %}
 
+## [Lilith Blackwell: First Blood]({{ '/blackwell/' | relative_url }})
+
+{% assign blackwell_chapters = site.pages | where: "book", "blackwell" | sort: "chapter_number" %}
+<div class="card-grid">
+{% for chapter in blackwell_chapters %}
+  <a href="{{ chapter.url | relative_url }}" class="card"><h3>{{ chapter.title | escape }}</h3><p>{{ chapter.content | markdownify | strip_html | truncatewords: 25 | escape }}</p></a>
+{% endfor %}
+</div>
+
 ## [SCP-5437]({{ '/scp-5437/' | relative_url }})
 
 [Read the complete dossier]({{ '/scp-5437/' | relative_url }})

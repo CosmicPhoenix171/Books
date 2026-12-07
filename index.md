@@ -12,7 +12,7 @@ title: "Journey Through Worlds"
 </section>
 
 <section id="library" aria-labelledby="library-title">
-<div class="library-head"><div><p class="eyebrow">The collection</p><h2 id="library-title">Explore stories</h2><p id="result-count" aria-live="polite">7 projects</p></div><a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a></div>
+<div class="library-head"><div><p class="eyebrow">The collection</p><h2 id="library-title">Explore stories</h2><p id="result-count" aria-live="polite">8 projects</p></div><a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a></div>
 <div class="library-controls">
 <label class="search-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="book-search" type="search" placeholder="Search stories or genres" aria-label="Search stories or genres"></label>
 <div class="filter-group" aria-label="Filter stories"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="available" aria-pressed="false">Read now</button><button type="button" data-filter="development" aria-pressed="false">In development</button></div>
@@ -45,6 +45,12 @@ title: "Journey Through Worlds"
 <article class="book-card" data-status="development" data-search="How to Become a Supervillain Dark superhero fiction A man who loses everything begins to question whether justice ever existed.">
   <a class="book-cover book-cover-art" href="{{ '/how-to-become-a-supervillain/' | relative_url }}" aria-label="Explore How to Become a Supervillain"><img src="{{ '/assets/covers/supervillain.webp' | relative_url }}" alt="How to Become a Supervillain cover showing a grieving man in damaged armor beside a torn family photograph in the rain" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/how-to-become-a-supervillain/' | relative_url }}">How to Become a Supervillain</a></h3><p>A man who loses everything begins to question whether justice ever existed.</p><a class="card-link" href="{{ '/how-to-become-a-supervillain/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="book-card" data-status="available" data-search="Lilith Blackwell First Blood BLACKWELL Dark military fantasy magic-tech war divine psychological horror Aether AETHCOM">
+  <a class="book-cover" href="{{ '/blackwell/' | relative_url }}" aria-label="Explore Lilith Blackwell: First Blood" style="--cover-bg:#35201d;--cover-ink:#ffc36b">
+    <span class="cover-index">SV / 08</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="36"/><path d="M50 16v57m-15-15h30M44 73l6 12 6-12M20 42l15 8m45-8-15 8"/></svg><span class="cover-label">Military dark fantasy</span>
+  </a>
+  <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>Prologue + 1 chapter</div><h3><a href="{{ '/blackwell/' | relative_url }}">Lilith Blackwell: First Blood</a></h3><p>When angels order humanity to disarm, a woman with no faith exploits Aether and declares war on Heaven.</p><a class="card-link" href="{{ '/blackwell/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="SCP-5437 Anomalous fiction An anomalous entity whose romantic attachments can alter the behavior of those around her.">
   <a class="book-cover book-cover-art" href="{{ '/scp-5437/' | relative_url }}" aria-label="Explore SCP-5437"><img src="{{ '/assets/covers/scp-5437.webp' | relative_url }}" alt="SCP-5437 classified Foundation case file cover, marked Euclid, with a portrait of the subject and redacted containment records" width="1024" height="1536" decoding="async" loading="lazy"></a>
