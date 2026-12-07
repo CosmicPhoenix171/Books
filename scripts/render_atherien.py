@@ -58,7 +58,7 @@ def main():
     torch.set_num_threads(min(4, os.cpu_count() or 1))
     pipeline = None
     manifest = {}
-    for n in range(1, 6):
+    for n in range(1, 9):
         src = ROOT / f"phoenix-rising/chapter-{n}.md"
         raw = src.read_bytes()
         source_hash = hashlib.sha256(raw).hexdigest()
