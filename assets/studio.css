@@ -54,3 +54,5 @@ body:has(.simple-player) { padding-bottom:calc(105px + env(safe-area-inset-botto
 .simple-player #recordedControls { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:6px; }
 .simple-player #recordedControls .btn { min-height:44px; padding-inline:10px; white-space:nowrap; }
 .simple-player #studioAudio { min-width:0; }
+#chapterPlayer[hidden], #followSetting[hidden], #playSelection[hidden] { display:none; }
+body:has(#chapterPlayer[hidden]) { padding-bottom:0; }
