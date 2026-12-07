@@ -307,6 +307,7 @@ function loadVoices(){
 function updateEngineUI(){
  engineEl.value=engineName();
  recordedAudio.hidden=engineName()!=='recorded'||!recordedReady;
+ $('recordedControls').hidden=recordedAudio.hidden;
  $('speechControls').hidden=!recordedAudio.hidden;
  $('back').textContent=engineName()==='recorded'?'↶ 15 seconds':'↶ Previous';$('next').textContent=engineName()==='recorded'?'15 seconds ↷':'Next ↷';
  if(engineName()!=='heart'||heartModel)$('heartLoading').hidden=true;
@@ -395,6 +396,13 @@ $('restore').onclick=()=>{mark(data.bookmark||0);scrollToIndex(data.index);if(en
 $('notesJump').onclick=()=>$('notesPanel').scrollIntoView({behavior:'smooth'});
 renderNotes();
 function seekRecording(delta){if(recordedReady&&Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.max(0,Math.min(recordedAudio.duration,recordedAudio.currentTime+delta))}
+$('rewind15').onclick=()=>seekRecording(-15);
+$('forward15').onclick=()=>seekRecording(15);
+recordedAudio.addEventListener('seeked',()=>{
+ if(engineName()!=='recorded')return;
+ syncRecording();
+ if(recordedAudio.paused && recordedCues.length && $('autoScroll').checked)scrollToIndex(data.index);
+});
 function playRecording(i){
  if(!recordedReady)return;
  const p=sentences[i]?.paragraph,cue=recordedCues.find(x=>x.paragraph===p);
