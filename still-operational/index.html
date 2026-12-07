@@ -28,14 +28,14 @@
 <article id="chapter" data-book="still-operational" data-chapter="1" data-title="Still Operational" data-chapter-title="Chapter 1" data-storage-key="still-operational-review-v3" data-source="chapter-1.json" data-audio-manifest="audio/manifest.json" aria-label="Chapter One"><p>Loading manuscript…</p></article>
 </main>
 <aside class="side" id="notesPanel"><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
-<p class="hint">Tap a sentence or highlight a passage, then choose Note highlighted text. Your notes stay in this browser until exported.</p>
+<p class="hint">Tap a sentence or highlight a passage, then choose Note highlighted text. Private notes stay in this browser. Published notes are visible to everyone.</p>
 <div class="eyebrow" style="margin-bottom:8px">Selected passage</div><div id="chosen" class="hint">No passage selected. A general chapter note will be created.</div>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
-<div class="toolbar"><button class="btn primary" id="addNote">Save note</button><button class="btn" id="playSelection">▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
+<div class="toolbar"><button class="btn primary" id="addNote">Save privately</button><button class="btn" id="publishNote">Publish public note</button><button class="btn" id="playSelection">▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
 <hr><div class="sectionhead"><h2>Saved notes</h2></div><div id="notes"><p class="empty">No notes yet.</p></div>
 <hr><div class="toolbar"><button class="btn" id="exportNotes">↓ Export notes</button><button class="btn" id="exportAll">↓ Export review</button><button class="btn small" id="exportPrior" style="display:none">↓ Draft 2 notes</button></div>
 <p class="hint" style="margin-top:12px">Export a review file and share it in ChatGPT when you want the chapter rewritten with your comments.</p>
-<hr><h2>Reading preferences</h2>
+<hr><h2>Public chapter notes</h2><button class="btn" id="showNotes">Load public notes</button><p id="publicStatus" role="status"></p><div id="publicNotes"></div><hr><h2>Reading preferences</h2>
 <div class="setting"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"></div>
 <div class="setting"><label for="autoScroll"><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div>
 <p class="hint" style="margin-top:22px">Heart uses the original Kokoro neural voice. It requires a substantial first-time download and runs locally in the browser; performance varies by device. Device voices remain available if Heart does not load. Keep this page open while listening.</p>
@@ -49,4 +49,4 @@
   <button class="btn dock-skip" id="dockNext" type="button" aria-label="Next sentence" title="Next sentence">↷</button>
  </div>
 </nav>
-<script src="../assets/reader-studio.js?v=2" defer></script></body></html>
+<script src="../assets/reader-studio.js?v=2" defer></script><script type="module" src="../assets/shared-notes.js"></script></body></html>

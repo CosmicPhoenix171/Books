@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "bookReaderNotes": {
+      "$book": {
+        "$chapter": {
+          ".read": "query.orderByKey && query.limitToLast != null && query.limitToLast <= 100",
+          "$note": {
+            ".write": "auth != null && !data.exists() && newData.exists()",
+            ".validate": "newData.hasChildren(['uid','text','excerpt','created'])",
+            "uid": { ".validate": "newData.val() === auth.uid" },
+            "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000" },
+            "excerpt": { ".validate": "newData.isString() && newData.val().length <= 4000" },
+            "created": { ".validate": "newData.val() === now" },
+            "$other": { ".validate": false }
+          }
+        }
+      }
+    }
+  }
+}

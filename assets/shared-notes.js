@@ -1,0 +1,66 @@
+const sdk = 'https://www.gstatic.com/firebasejs/11.10.0/';
+const config = {
+  apiKey: 'AIzaSyCHzlVoWG1WqTb1llACxqcBEmMfHtUehY0',
+  authDomain: 'blackwell-45fb8.firebaseapp.com',
+  databaseURL: 'https://blackwell-45fb8-default-rtdb.firebaseio.com',
+  projectId: 'blackwell-45fb8',
+  appId: '1:863206331351:web:c7efc55bc179a1b97a7192'
+};
+const chapter = document.getElementById('chapter');
+const button = document.getElementById('publishNote');
+const draft = document.getElementById('noteText');
+const status = document.getElementById('publicStatus');
+const list = document.getElementById('publicNotes');
+const path = 'bookReaderNotes/' + chapter.dataset.book + '/' + chapter.dataset.chapter;
+let connection;
+async function connect() {
+  const [appSDK,db,authSDK] = await Promise.all(['firebase-app.js','firebase-database.js','firebase-auth.js'].map(name => import(sdk + name)));
+  const app = appSDK.initializeApp(config,'book-notes');
+  const ref = db.ref(db.getDatabase(app),path);
+  return {ref,db,auth:authSDK.getAuth(app),authSDK};
+}
+function open() {
+  connection ||= connect().catch(error => {connection = null; throw error});
+  return connection;
+}
+document.getElementById('showNotes').onclick = async () => {
+  try {
+    const {ref,db} = await open();
+    const snap = await db.get(db.query(ref,db.orderByKey(),db.limitToLast(100)));
+    const rows = [];
+    snap.forEach(child => {
+      const note = child.val();
+      if (typeof note?.text !== 'string') return;
+      const row = document.createElement('div');
+      row.className = 'note';
+      const quote = document.createElement('blockquote');
+      quote.textContent = note.excerpt;
+      const comment = document.createElement('p');
+      comment.textContent = note.text;
+      row.append(quote,comment);
+      rows.unshift(row);
+    });
+    list.replaceChildren(...rows);
+    status.textContent = rows.length ? 'Showing the latest public notes.' : 'No public notes yet.';
+  } catch {status.textContent = 'Public notes could not be loaded.'}
+};
+button.onclick = async () => {
+  const text = draft.value.trim();
+  const selected = chapter.querySelector('.active-note');
+  const excerpt = selected ? document.getElementById('chosen').textContent.trim() : '';
+  if (!text || text.length > 2000 || excerpt.length > 4000) {
+    status.textContent = 'Enter a note of up to 2,000 characters and select up to 4,000 characters of text.';
+    return;
+  }
+  button.disabled = true;
+  try {
+    const {ref,db,auth,authSDK} = await open();
+    await auth.authStateReady();
+    const user = auth.currentUser || (await authSDK.signInAnonymously(auth)).user;
+    await db.push(ref,{uid:user.uid,text,excerpt,created:db.serverTimestamp()});
+    if (draft.value.trim() === text) draft.value = '';
+    status.textContent = 'Published.';
+    document.getElementById('showNotes').click();
+  } catch {status.textContent = 'Publication failed. Your draft is still here.'}
+  finally {button.disabled = false}
+};
