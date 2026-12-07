@@ -47,9 +47,7 @@ title: "Journey Through Worlds"
   <div class="book-card-body"><div class="book-meta"><span class="status-dot development"></span>In development</div><h3><a href="{{ '/how-to-become-a-supervillain/' | relative_url }}">How to Become a Supervillain</a></h3><p>A man who loses everything begins to question whether justice ever existed.</p><a class="card-link" href="{{ '/how-to-become-a-supervillain/' | relative_url }}">About the story <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Lilith Blackwell First Blood BLACKWELL Dark military fantasy magic-tech war divine psychological horror Aether AETHCOM">
-  <a class="book-cover" href="{{ '/blackwell/' | relative_url }}" aria-label="Explore Lilith Blackwell: First Blood" style="--cover-bg:#35201d;--cover-ink:#ffc36b">
-    <span class="cover-index">SV / 08</span><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="36"/><path d="M50 16v57m-15-15h30M44 73l6 12 6-12M20 42l15 8m45-8-15 8"/></svg><span class="cover-label">Military dark fantasy</span>
-  </a>
+  <a class="book-cover book-cover-art" href="{{ '/blackwell/' | relative_url }}" aria-label="Explore Lilith Blackwell: First Blood"><img src="{{ '/assets/covers/blackwell.webp' | relative_url }}" alt="Lilith Blackwell: First Blood cover showing Lilith in battle-worn military clothing holding an Aether-charged blade amid ruins" width="1024" height="1536" decoding="async" loading="lazy"></a>
   <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>Prologue + 1 chapter</div><h3><a href="{{ '/blackwell/' | relative_url }}">Lilith Blackwell: First Blood</a></h3><p>When angels order humanity to disarm, a woman with no faith exploits Aether and declares war on Heaven.</p><a class="card-link" href="{{ '/blackwell/' | relative_url }}">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="SCP-5437 Anomalous fiction An anomalous entity whose romantic attachments can alter the behavior of those around her.">

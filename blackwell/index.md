@@ -2,10 +2,12 @@
 layout: default
 title: "Lilith Blackwell: First Blood"
 permalink: /blackwell/
+image: /assets/covers/blackwell.webp
 description: "When angels order humanity to disarm, a woman with no faith exploits Aether and declares war on Heaven."
 ---
 
 <section class="book-detail">
+<div class="book-detail-art"><img src="{{ '/assets/covers/blackwell.webp' | relative_url }}" alt="Lilith Blackwell: First Blood cover showing Lilith in battle-worn military clothing holding an Aether-charged blade amid ruins" width="1024" height="1536" decoding="async"></div>
 <div class="book-detail-copy">
 <p class="eyebrow">Stellar Vail original fiction</p>
 <h1>Lilith Blackwell: First Blood</h1>
