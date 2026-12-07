@@ -20,7 +20,7 @@ const supported='speechSynthesis' in window && 'SpeechSynthesisUtterance' in win
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const split=t=>{const matches=t.match(/[^.!?…]*[.!?…]+[”"’']?|[^.!?…]+$/g)||[t];const out=[];let leading='';for(const part of matches){if(part.trim()){out.push(leading+part);leading=''}else if(out.length)out[out.length-1]+=part;else leading+=part}if(leading&&out.length)out[out.length-1]+=leading;return out.length?out:[t]};
 function scrollToIndex(i){const el=document.querySelector('[data-i="'+i+'"]');if(el&&$('autoScroll').checked)el.scrollIntoView({behavior:'smooth',block:'center'})}
-function mark(i,doScroll=true){data.index=Math.max(0,Math.min(i,sentences.length-1));data.lastExcerpt=sentences[data.index]?.text||'';document.querySelectorAll('.sentence.active').forEach(el=>el.classList.remove('active'));const el=document.querySelector('[data-i="'+data.index+'"]');if(el){el.classList.add('active');if(doScroll)scrollToIndex(data.index)}const progress=((data.index+1)/Math.max(1,sentences.length)*100).toFixed(1)+'%';$('bar').style.width=progress;$('dockProgress').style.width=progress;save()}
+function mark(i,doScroll=true){data.index=Math.max(0,Math.min(i,sentences.length-1));data.lastExcerpt=sentences[data.index]?.text||'';document.querySelectorAll('.sentence.active').forEach(el=>el.classList.remove('active'));const el=document.querySelector('[data-i="'+data.index+'"]');if(el){el.classList.add('active');if(doScroll)scrollToIndex(data.index)}save()}
 
 const engineEl=$('engine');
 const heartMobile=matchMedia('(max-width: 900px), (pointer: coarse)').matches||/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -66,12 +66,10 @@ function saveHeartCache(key,clip){
 }
 
 const engineName=()=>data.engine;
-function setStatus(message){$('status').textContent=message;$('dockStatus').textContent=message}
+function setStatus(message){$('status').textContent=message}
 function updateButtons(){
  const label=playing?(paused?'▶ Resume':'Ⅱ Pause'):'▶ Play';
  $('play').textContent=label;
- $('dockPlay').textContent=label;
- $('dockPlay').setAttribute('aria-label',playing?(paused?'Resume narration':'Pause narration'):'Play narration');
 }
 function prepareHeartAudio(){if(!heartAudioContext){const AudioCtor=window.AudioContext||window.webkitAudioContext;heartAudioContext=new AudioCtor()}if(heartAudioContext.state==='suspended')heartAudioContext.resume().catch(()=>{})}
 function stopHeartAudio(){if(heartSource){heartSource.onended=null;try{heartSource.stop()}catch(e){}try{heartSource.disconnect()}catch(e){}heartSource=null}if(heartAudioContext&&heartAudioContext.state==='suspended')heartAudioContext.resume().catch(()=>{})}
@@ -284,12 +282,8 @@ $('play').onclick=()=>{
  }
  startAt(data.index);
 };
-$('stop').onclick=stop;
 $('back').onclick=()=>engineName()==='recorded'?seekRecording(-15):startAt(data.index-1);
 $('next').onclick=()=>engineName()==='recorded'?seekRecording(15):startAt(data.index+1);
-$('dockPlay').onclick=()=>$('play').click();
-$('dockBack').onclick=()=>$('back').click();
-$('dockNext').onclick=()=>$('next').click();
 updateButtons();
 $('speed').value=data.speed;
 $('speedLabel').textContent=(+data.speed).toFixed(1)+'×';
@@ -313,6 +307,7 @@ function loadVoices(){
 function updateEngineUI(){
  engineEl.value=engineName();
  recordedAudio.hidden=engineName()!=='recorded'||!recordedReady;
+ $('speechControls').hidden=!recordedAudio.hidden;
  $('back').textContent=engineName()==='recorded'?'↶ 15 seconds':'↶ Previous';$('next').textContent=engineName()==='recorded'?'15 seconds ↷':'Next ↷';
  if(engineName()!=='heart'||heartModel)$('heartLoading').hidden=true;
  voiceEl.disabled=engineName()!=='browser';
@@ -414,7 +409,6 @@ function syncRecording(){
   const cue=recordedCues[lo];
   if(cue.paragraph!==recordedBlock){recordedBlock=cue.paragraph;const i=sentences.findIndex(s=>s.paragraph===cue.paragraph);if(i>=0){mark(i,!recordedAudio.paused);root.querySelectorAll('.recorded-active').forEach(el=>el.classList.remove('recorded-active'));blocks[cue.paragraph]?.classList.add('recorded-active')}}
  }
- if(Number.isFinite(duration)&&duration>0){const p=(100*t/duration)+'%';$('bar').style.width=p;$('dockProgress').style.width=p}
  save();
 }
 recordedAudio.addEventListener('play',()=>{if(engineName()!=='recorded'){recordedAudio.pause();return}playing=true;paused=false;updateButtons();setStatus('Recorded Kokoro Heart · playing'+(recordedCues.length?'':' · text-follow timing unavailable'));syncRecording()});

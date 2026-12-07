@@ -8,23 +8,27 @@
 <meta property="og:image:alt" content="Still Operational cover showing the eight young mech pilots together in front of their combat mech">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cosmicphoenix171.github.io/Books/assets/covers/still-operational.webp">
-<link rel="stylesheet" href="../assets/reader-studio.css?v=2"><link rel="icon" href="../assets/brand.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/studio.css?v=cover1"></head>
+<link rel="stylesheet" href="../assets/reader-studio.css?v=2"><link rel="icon" href="../assets/brand.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/studio.css?v=compact"></head>
 <body>
 <header class="top"><div class="brand"><a class="studio-home" href="../"><img src="../assets/brand.svg" alt="">STELLAR VAIL</a> Still Operational <span style="color:#72808d">/ Writing Studio</span></div><nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap"><a href="./" aria-current="page">Chapter 1</a><a href="chapter-2.html">Chapter 2</a><a href="chapter-3.html">Chapter 3</a><a href="../">All books</a></nav></header>
 <div class="layout"><main class="main">
 <div class="intro studio-book-intro"><img class="studio-book-cover" src="../assets/covers/still-operational.webp" alt="Still Operational cover showing the eight young mech pilots together in front of their combat mech" width="1024" height="1536" decoding="async"><div class="studio-book-copy"><div class="eyebrow">Manuscript • <span id="chapterRevision">Draft 3.3</span></div><h1>Still Operational</h1><div class="subtitle">Chapter One · Reading and annotation studio</div>
 <div class="toolbar"><button class="btn small" id="bookmark">★ Save reading position</button><button class="btn small" id="restore">↩ Resume where I left off</button><button class="btn small" id="notesJump">✎ Notes</button><button class="btn small" id="highlightNote" type="button">Note highlighted text</button></div></div></div>
-<section class="controls" aria-label="Narration controls"><div class="eyebrow" style="margin-bottom:11px">Text-to-speech narration</div>
-<div class="controlrow"><button class="btn primary" id="play">▶ Play</button><button class="btn" id="stop">■ Stop</button><button class="btn" id="back">↶ Previous</button><button class="btn" id="next">Next ↷</button><span class="grow"></span><label for="speed">Speed <strong id="speedLabel">1.0×</strong></label><input id="speed" type="range" min="0.6" max="1.8" value="1" step="0.1"></div>
+<section class="controls simple-player" aria-label="Chapter player">
+<audio id="studioAudio" controls preload="none" hidden aria-label="Chapter recording"></audio>
+<div class="controlrow" id="speechControls"><button class="btn primary" id="play">▶ Play</button><button class="btn" id="back">Previous</button><button class="btn" id="next">Next</button></div>
+<details><summary>Playback settings</summary>
+<div class="controlrow"><label for="speed">Speed <strong id="speedLabel">1.0×</strong></label><input id="speed" type="range" min="0.6" max="1.8" value="1" step="0.1"></div>
 <div class="setting"><label for="engine">Narration engine</label><select id="engine"><option value="heart">Kokoro Heart · natural AI voice</option><option value="browser">Device voices · quick fallback</option></select><p class="hint" id="engineHelp" style="margin:8px 0 0">Fast Heart uses GPU acceleration if supported (first download around 310 MB), otherwise the smaller CPU model. It prepares upcoming sentences and saves generated audio for faster replay.</p></div>
+<div class="setting"><label for="voice">Device narrator voice</label><select id="voice"><option value="">Default device voice</option></select></div>
+<a id="studioDownload" hidden download>Download MP3</a>
+<p class="status" id="status" role="status"></p></details>
 <div id="heartLoading" class="heart-loading" hidden>
   <div class="heart-loading-head"><strong id="heartStage">Loading Kokoro Heart</strong><span id="heartPercent" class="heart-loading-number">Preparing…</span></div>
   <div id="heartTrack" class="heart-progress-track is-indeterminate" role="progressbar" aria-label="Kokoro Heart model download" aria-valuemin="0" aria-valuemax="100"><div id="heartFill" class="heart-progress-fill"></div></div>
   <p id="heartDetails" class="heart-loading-details">Preparing the voice engine…</p>
 </div>
-<div class="setting"><label for="voice">Device narrator voice</label><select id="voice"><option value="">Default device voice</option></select></div>
-<div class="progress"><div id="bar"></div></div><p class="status" id="status">Press Play to begin. Tap a sentence to attach notes, then select Read selection to listen from it.</p>
-<audio id="studioAudio" controls preload="none" hidden aria-label="Recorded audiobook"></audio><a id="studioDownload" hidden download>Download Heart MP3</a></section>
+</section>
 <article id="chapter" data-book="still-operational" data-chapter="1" data-title="Still Operational" data-chapter-title="Chapter 1" data-storage-key="still-operational-review-v3" data-source="chapter-1.json" data-audio-manifest="audio/manifest.json" aria-label="Chapter One"><p>Loading manuscript…</p></article>
 </main>
 <aside class="side" id="notesPanel"><div class="toolbar"><button id="googleLogin" class="btn">Sign in with Google</button><button id="cloudResume" class="btn" hidden>Resume saved place</button><span id="syncStatus" role="status"></span></div><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
@@ -38,15 +42,7 @@
 <hr><h2>Public chapter notes</h2><button class="btn" id="showNotes">Load public notes</button><p id="publicStatus" role="status"></p><div id="publicNotes"></div><hr><h2>Reading preferences</h2>
 <div class="setting"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"></div>
 <div class="setting"><label for="autoScroll"><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div>
-<p class="hint" style="margin-top:22px">Heart uses the original Kokoro neural voice. It requires a substantial first-time download and runs locally in the browser; performance varies by device. Device voices remain available if Heart does not load. Keep this page open while listening.</p>
+
 </aside></div>
-<nav class="playback-dock" aria-label="Persistent narration controls">
- <div class="dock-progress" aria-hidden="true"><div id="dockProgress"></div></div>
- <div class="dock-caption"><strong>Still Operational · Chapter One</strong><span id="dockStatus">Ready to listen</span></div>
- <div class="dock-actions">
-  <button class="btn dock-skip" id="dockBack" type="button" aria-label="Previous sentence" title="Previous sentence">↶</button>
-  <button class="btn primary dock-play" id="dockPlay" type="button" aria-label="Play narration">▶ Play</button>
-  <button class="btn dock-skip" id="dockNext" type="button" aria-label="Next sentence" title="Next sentence">↷</button>
- </div>
-</nav>
-<script src="../assets/reader-studio.js?v=3" defer></script><script type="module" src="../assets/shared-notes.js"></script><script type="module" src="../assets/progress.js"></script></body></html>
+
+<script src="../assets/reader-studio.js?v=4" defer></script><script type="module" src="../assets/shared-notes.js"></script><script type="module" src="../assets/progress.js"></script></body></html>
