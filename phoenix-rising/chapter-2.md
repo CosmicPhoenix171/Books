@@ -7,25 +7,17 @@ prev_url: /phoenix-rising/chapter-1/
 next_url: /phoenix-rising/chapter-3/
 ---
 
-By the time I reached Professor Hendricks's classroom, most of the anger I'd been feeling had settled into a nasty headache.
+By the time I reached Professor Hendricks's classroom, most of the anger I'd been feeling had settled into a nasty headache. Wonderful. It wasn't even ten in the morning, and I was already looking forward to going home.
 
-Wonderful. It wasn't even ten in the morning, and I was already looking forward to going home.
+I found an empty seat near the middle of the classroom and took off my coat, draping it over the back of my chair. Biology wasn't my favorite subject, but I enjoyed it more than some of my other classes. At least there were usually definitive answers to the questions we were asked.
 
-I found an empty seat near the middle of the classroom and took off my coat, draping it over the back of my chair. Biology wasn't my favorite subject, but I enjoyed it more than some of my other classes.
-
-At least there were usually definitive answers to the questions we were asked.
-
-I pulled out my notebook and textbook, then checked my phone. Mom hadn't sent me anything about the picture Emma had taken.
-
-Perhaps she was busy.
+I pulled out my notebook and textbook, then checked my phone. Mom hadn't sent me anything about the picture Emma had taken. Perhaps she was busy.
 
 I opened my messages and considered sending her something myself, but before I could decide what to write, Professor Hendricks entered the classroom.
 
 “Good morning, everyone. I hope you all had a decent weekend,” Professor Hendricks said, setting her belongings on the desk.
 
-She was a woman in her early thirties with shoulder-length brown hair and thin-framed glasses. Unlike Professor Martin, she had a habit of speaking much faster than I could write.
-
-I'd learned that the hard way last semester.
+She was a woman in her early thirties with shoulder-length brown hair and thin-framed glasses. Unlike Professor Martin, she had a habit of speaking much faster than I could write. I'd learned that the hard way last semester.
 
 “We'll be picking up where we left off on Friday, so go ahead and open your textbooks to chapter six,” Professor Hendricks instructed, turning on her computer.
 
@@ -43,31 +35,25 @@ Mom.
 
 I waited until Professor Hendricks turned toward the whiteboard before discreetly checking the message.
 
-*Emma sent me a picture of your necklace. Are you still wearing it?*
+Emma sent me a picture of your necklace. Are you still wearing it?
 
-I frowned.
+I frowned. Of all the questions she could've asked, that wasn't the one I'd been expecting.
 
-Of all the questions she could've asked, that wasn't the one I'd been expecting.
-
-*Yeah. I think I might've scratched it somehow,* I typed back.
+Yeah. I think I might've scratched it somehow, I typed back.
 
 Her response came almost immediately.
 
-*Did something happen this morning, sweetheart? Emma didn't tell me much.*
+Did something happen this morning, sweetheart? Emma didn't tell me much.
 
-Well, that was a loaded question.
+Well, that was a loaded question. I considered telling her about Madison, but knowing Mom, she'd probably insist on having an unpleasant conversation with someone at the college. The last thing I needed was my mother fighting my battles for me.
 
-I considered telling her about Madison, but knowing Mom, she'd probably insist on having an unpleasant conversation with someone at the college.
-
-The last thing I needed was my mother fighting my battles for me.
-
-*Got into an argument with Madison. Nothing serious,* I replied.
+Got into an argument with Madison. Nothing serious, I replied.
 
 Three little dots appeared beneath my message, disappeared, then appeared again.
 
-*I'm sorry, sweetheart. Are you okay? She didn't hurt you, did she?*
+I'm sorry, sweetheart. Are you okay? She didn't hurt you, did she?
 
-*I'm fine, Mom. Just a little tired.*
+I'm fine, Mom. Just a little tired.
 
 I slipped my phone beneath my notebook as Professor Hendricks turned back toward the class.
 
@@ -77,43 +63,27 @@ I suddenly became extremely interested in finishing my diagram.
 
 Fortunately, someone near the front volunteered an answer.
 
-My phone vibrated again.
+My phone vibrated again. I resisted the temptation to check it for approximately thirty seconds.
 
-I resisted the temptation to check it for approximately thirty seconds.
+I'd like to take a look at your necklace myself. What time are you getting home today?
 
-*I'd like to take a look at your necklace myself. What time are you getting home today?*
+Probably around four. We're going grocery shopping after class. Lucas and Emma want to make homemade pizza tonight, I replied.
 
-*Probably around four. We're going grocery shopping after class. Lucas and Emma want to make homemade pizza tonight,* I replied.
-
-*That sounds nice. I'll stop by this evening.*
+That sounds nice. I'll stop by this evening.
 
 Another message appeared before I could respond.
 
-*And sweetheart, please keep your necklace on until I've had a chance to look at it.*
+And sweetheart, please keep your necklace on until I've had a chance to look at it.
 
-I stared at the message.
+I stared at the message. Mom had always been particular about me wearing the necklace, but I'd never really questioned it. I figured it was simply one of those sentimental things parents got attached to. Still, between Emma's reaction earlier and Mom's messages, I was beginning to wonder if there was something about the necklace I didn't know. Maybe it was a family heirloom. That would certainly explain why she was so concerned about a little scratch.
 
-Mom had always been particular about me wearing the necklace, but I'd never really questioned it. I figured it was simply one of those sentimental things parents got attached to.
+I will. Love you, I typed.
 
-Still, between Emma's reaction earlier and Mom's messages, I was beginning to wonder if there was something about the necklace I didn't know.
+Love you too, sweetheart.
 
-Maybe it was a family heirloom.
+I put my phone on silent and slipped it into my coat pocket. When I returned my attention to the whiteboard, Professor Hendricks had already moved on to another diagram. Great.
 
-That would certainly explain why she was so concerned about a little scratch.
-
-*I will. Love you,* I typed.
-
-*Love you too, sweetheart.*
-
-I put my phone on silent and slipped it into my coat pocket.
-
-When I returned my attention to the whiteboard, Professor Hendricks had already moved on to another diagram.
-
-Great.
-
-I looked down at my notebook, then back at the board.
-
-Somewhere between Mom asking about my necklace and making plans for this evening, I'd missed an entire explanation.
+I looked down at my notebook, then back at the board. Somewhere between Mom asking about my necklace and making plans for this evening, I'd missed an entire explanation.
 
 “Hey, what did she say about this part?” I whispered, pointing toward an unfinished section of my notes.
 
@@ -123,9 +93,7 @@ The girl sitting beside me glanced at my notebook before sliding hers closer.
 
 “Thank you. You're a lifesaver,” I replied, quickly filling in the missing information.
 
-For the remainder of the lecture, I made a conscious effort to pay attention. Between the diagrams, explanations and occasional questions from Professor Hendricks, I eventually managed to put the events of the morning out of my mind.
-
-By the time class ended, my headache had mostly disappeared.
+For the remainder of the lecture, I made a conscious effort to pay attention. Between the diagrams, explanations and occasional questions from Professor Hendricks, I eventually managed to put the events of the morning out of my mind. By the time class ended, my headache had mostly disappeared.
 
 “Make sure you review cellular respiration before Wednesday. Those of you who looked a little lost today know who you are,” Professor Hendricks said, smiling as everyone began packing up.
 
@@ -133,19 +101,11 @@ By the time class ended, my headache had mostly disappeared.
 
 A collective groan filled the classroom.
 
-I laughed quietly and gathered my things.
-
-A quiz.
-
-Of course.
+I laughed quietly and gathered my things. A quiz. Of course.
 
 Because my day hadn't been exciting enough already.
 
-The rest of my morning was quiet, which suited me just fine.
-
-By lunchtime, I'd almost forgotten about my encounter with Madison, although every now and then, I caught myself wondering why I'd reacted the way I had.
-
-At least I hadn't run into her again.
+The rest of my morning was quiet, which suited me just fine. By lunchtime, I'd almost forgotten about my encounter with Madison, although every now and then, I caught myself wondering why I'd reacted the way I had. At least I hadn't run into her again.
 
 After purchasing a chicken sandwich and a bottle of water, I spotted Emma and Lucas sitting at a table near the cafeteria windows. Emma waved enthusiastically when she noticed me approaching.
 
@@ -205,11 +165,7 @@ I nearly choked on my sandwich.
 
 “Starting to question that decision,” I said, shaking my head.
 
-Emma laughed and went back to adding things to her shopping list, occasionally asking whether we still had something at the apartment.
-
-Unfortunately, neither of us could remember whether we had any milk left.
-
-Knowing our luck, we'd probably buy another gallon only to discover an unopened one sitting in the refrigerator.
+Emma laughed and went back to adding things to her shopping list, occasionally asking whether we still had something at the apartment. Unfortunately, neither of us could remember whether we had any milk left. Knowing our luck, we'd probably buy another gallon only to discover an unopened one sitting in the refrigerator.
 
 “By the way, Mom's stopping by tonight,” I mentioned, taking a drink of water.
 
@@ -229,25 +185,13 @@ Knowing our luck, we'd probably buy another gallon only to discover an unopened 
 
 “More leftovers for me, then,” Lucas said cheerfully.
 
-We spent the remainder of our lunch break talking about our classes and debating what toppings belonged on a pizza.
-
-According to Lucas, pineapple was a crime against humanity.
-
-According to Emma, he needed to broaden his culinary horizons.
-
-Personally, I was just looking forward to eating something that hadn't come out of a microwave.
+We spent the remainder of our lunch break talking about our classes and debating what toppings belonged on a pizza. According to Lucas, pineapple was a crime against humanity. According to Emma, he needed to broaden his culinary horizons. Personally, I was just looking forward to eating something that hadn't come out of a microwave.
 
 Eventually, we gathered our things and headed off to our respective classes.
 
-My afternoon passed without much excitement. By the time two o'clock rolled around, I'd accumulated another assignment, several pages of notes and an increasingly strong desire to take a nap.
+My afternoon passed without much excitement. By the time two o'clock rolled around, I'd accumulated another assignment, several pages of notes and an increasingly strong desire to take a nap. With half an hour to kill before Emma and Lucas finished, I decided to stop by the library and get a head start on some of my homework.
 
-With half an hour to kill before Emma and Lucas finished, I decided to stop by the library and get a head start on some of my homework.
-
-That was the plan, anyway.
-
-I'd barely answered three questions before I found myself scrolling through my phone.
-
-Apparently, productivity wasn't going to be one of my accomplishments today.
+That was the plan, anyway. I'd barely answered three questions before I found myself scrolling through my phone. Apparently, productivity wasn't going to be one of my accomplishments today.
 
 At around two-twenty-five, I packed up my things and headed toward our agreed meeting spot. Emma was already there, standing near the wall with her phone in hand.
 
@@ -291,25 +235,15 @@ Emma burst out laughing and hooked her arm through mine.
 
 “Come on! We've got shopping to do!” Emma exclaimed.
 
-We made our way toward the main entrance, joining the steady flow of students heading out for the afternoon. Through the large windows overlooking the parking lot, I could see that the sun had finally made an appearance.
+We made our way toward the main entrance, joining the steady flow of students heading out for the afternoon. Through the large windows overlooking the parking lot, I could see that the sun had finally made an appearance. Hopefully, it had warmed up a little outside.
 
-Hopefully, it had warmed up a little outside.
-
-I pulled my Jeep keys from my coat pocket and was about to ask Emma which grocery store she wanted to visit when someone rounded the corner directly in front of me.
-
-I walked straight into him.
-
-The impact sent me stumbling backward, and my keys slipped from my hand, clattering against the tiled floor.
+I pulled my Jeep keys from my coat pocket and was about to ask Emma which grocery store she wanted to visit when someone rounded the corner directly in front of me. I walked straight into him. The impact sent me stumbling backward, and my keys slipped from my hand, clattering against the tiled floor.
 
 “Easy there, little girly,” the stranger said, his deep, gravelly voice carrying a distinct Southern drawl.
 
 Little girly?
 
-I looked up.
-
-Standing before me was a man dressed in a long brown leather coat, dark jeans and a pair of worn cowboy boots. A weathered cowboy hat rested atop his head, and a neatly trimmed beard framed his face.
-
-He looked like he'd taken a wrong turn somewhere between an old Western movie and a modern-day college campus.
+I looked up. Standing before me was a man dressed in a long brown leather coat, dark jeans and a pair of worn cowboy boots. A weathered cowboy hat rested atop his head, and a neatly trimmed beard framed his face. He looked like he'd taken a wrong turn somewhere between an old Western movie and a modern-day college campus.
 
 “Little girly? Seriously?” I asked, staring at him in disbelief.
 
@@ -349,9 +283,7 @@ Emma practically collapsed against my shoulder laughing.
 
 “Wouldn't dream of it, little girly,” Lucas replied, grinning.
 
-I closed my eyes.
-
-I was never going to hear the end of this.
+I closed my eyes. I was never going to hear the end of this.
 
 “Both of you can walk home,” I declared, turning toward the entrance.
 
@@ -359,13 +291,9 @@ I was never going to hear the end of this.
 
 “Speak for yourself. I just need a ride,” Lucas called from behind us.
 
-I was laughing by the time we reached the entrance.
+I was laughing by the time we reached the entrance. At least my day was finally starting to improve.
 
-At least my day was finally starting to improve.
-
-The moment we stepped outside, I regretted every optimistic thought I'd had about the weather.
-
-The sun might've been out, but apparently, nobody had informed the temperature.
+The moment we stepped outside, I regretted every optimistic thought I'd had about the weather. The sun might've been out, but apparently, nobody had informed the temperature.
 
 “Oh my God, it's cold!” Emma exclaimed, pulling her scarf over her nose.
 
@@ -399,11 +327,7 @@ By the time we reached the grocery store, none of us were particularly enthusias
 
 I laughed and shut off the engine.
 
-Forty minutes later, we were standing in the checkout line with a shopping cart full of things we'd never intended to buy.
-
-Somehow, our plans to make homemade pizza had resulted in the purchase of two bags of chips, a container of cookie dough, three different kinds of ice cream and enough pepperoni to supply a small Italian restaurant.
-
-Not to mention the scented candle Emma had managed to sneak into the cart.
+Forty minutes later, we were standing in the checkout line with a shopping cart full of things we'd never intended to buy. Somehow, our plans to make homemade pizza had resulted in the purchase of two bags of chips, a container of cookie dough, three different kinds of ice cream and enough pepperoni to supply a small Italian restaurant. Not to mention the scented candle Emma had managed to sneak into the cart.
 
 “You know, we probably shouldn't go grocery shopping together,” I remarked, placing our groceries onto the conveyor belt.
 
@@ -413,21 +337,15 @@ Not to mention the scented candle Emma had managed to sneak into the cart.
 
 I couldn't exactly argue with that.
 
-After paying for everything, we bundled ourselves back into our coats and ventured outside.
-
-A particularly unpleasant gust of wind caught us halfway across the parking lot.
+After paying for everything, we bundled ourselves back into our coats and ventured outside. A particularly unpleasant gust of wind caught us halfway across the parking lot.
 
 “WHY DO WE LIVE HERE?” Emma shouted, struggling to keep her hair out of her face.
 
 “Because apparently we're idiots!” I shouted back, laughing as I hurried toward the Jeep.
 
-By the time we finished loading the groceries, I could barely feel my fingers.
+By the time we finished loading the groceries, I could barely feel my fingers. I was beginning to think heated seats and remote start weren't luxuries. They were essential survival equipment.
 
-I was beginning to think heated seats and remote start weren't luxuries. They were essential survival equipment.
-
-The drive home was relatively uneventful, aside from Emma insisting we listen to her playlist and Lucas complaining about her choice of music.
-
-Personally, I didn't care what we listened to as long as the heater kept working.
+The drive home was relatively uneventful, aside from Emma insisting we listen to her playlist and Lucas complaining about her choice of music. Personally, I didn't care what we listened to as long as the heater kept working.
 
 When we finally pulled into our apartment complex, I checked the time.
 
@@ -441,11 +359,7 @@ Not bad, considering we'd spent almost three-quarters of an hour buying things w
 
 “Exactly! Multiple trips are for quitters,” Emma declared, looping several grocery bags around each wrist.
 
-I grabbed the laundry detergent and began arranging the remaining bags along my forearms.
-
-It was an impressive balancing act, if I did say so myself.
-
-Unfortunately, by the time we reached our apartment, the plastic handles were digging painfully into my fingers, and I was beginning to reconsider my stance on multiple trips.
+I grabbed the laundry detergent and began arranging the remaining bags along my forearms. It was an impressive balancing act, if I did say so myself. Unfortunately, by the time we reached our apartment, the plastic handles were digging painfully into my fingers, and I was beginning to reconsider my stance on multiple trips.
 
 “Emma, keys!” I pleaded, holding up my thoroughly occupied hands.
 
@@ -457,9 +371,7 @@ Lucas sighed and set two of his bags on the ground.
 
 “And admit defeat? Absolutely not,” I replied.
 
-Lucas unlocked the door and pushed it open with his shoulder.
-
-The familiar warmth of our apartment greeted us, along with something I hadn't expected.
+Lucas unlocked the door and pushed it open with his shoulder. The familiar warmth of our apartment greeted us, along with something I hadn't expected.
 
 The smell of freshly brewed tea.
 
@@ -497,17 +409,11 @@ Mom smiled, but as she turned back toward me, her attention briefly settled on t
 
 “Okay,” I replied.
 
-I glanced toward the couch. Her coat was draped over the armrest beside her purse, and her tea looked practically untouched.
-
-Maybe she'd only just arrived.
-
-Still, she'd specifically told me she was coming over this evening. Had she really finished everything early, or had Emma's picture worried her enough to come straight over?
+I glanced toward the couch. Her coat was draped over the armrest beside her purse, and her tea looked practically untouched. Maybe she'd only just arrived. Still, she'd specifically told me she was coming over this evening. Had she really finished everything early, or had Emma's picture worried her enough to come straight over?
 
 Since when was a scratched necklace such a big deal?
 
-Between the four of us, it didn't take long to put the groceries away.
-
-Emma was particularly excited about the scented candle she'd bought and insisted that everyone smell it before she found somewhere to put it.
+Between the four of us, it didn't take long to put the groceries away. Emma was particularly excited about the scented candle she'd bought and insisted that everyone smell it before she found somewhere to put it.
 
 “Doesn't it smell amazing?” Emma asked, holding the candle beneath Mom's nose.
 
@@ -547,9 +453,7 @@ I sat down and pulled the pendant away from my sweater.
 
 “It's right there on the wing. See?” I asked, holding it out for her.
 
-Mom took the little Phoenix between her fingers and examined it closely. For several seconds, she didn't say anything.
-
-I watched her run her thumbnail across the thin line in the metal.
+Mom took the little Phoenix between her fingers and examined it closely. For several seconds, she didn't say anything. I watched her run her thumbnail across the thin line in the metal.
 
 “Is it bad?” I asked.
 
@@ -569,9 +473,7 @@ She turned the pendant over, examining the other side before returning her atten
 
 “Sweetheart, you don't usually get into arguments at college.” Mom looked up from the pendant. “What did she do?”
 
-I hesitated.
-
-I wasn't particularly proud of how I'd behaved that morning, and explaining it to Mom wasn't exactly something I'd been looking forward to.
+I hesitated. I wasn't particularly proud of how I'd behaved that morning, and explaining it to Mom wasn't exactly something I'd been looking forward to.
 
 “I don't know. She made some comments about my sweater and tried touching my necklace. Then she started making fun of it, and I just got really angry,” I admitted.
 
@@ -585,9 +487,7 @@ Mom turned the pendant between her fingers. “Were you holding onto it when you
 
 “If you were gripping it particularly hard, you might've damaged it without realizing it,” Mom explained.
 
-I supposed that was possible.
-
-Although I'd have thought breaking a piece of solid silver with my bare hands would take more strength than I had.
+I supposed that was possible. Although I'd have thought breaking a piece of solid silver with my bare hands would take more strength than I had.
 
 “How angry did you get?” Mom watched my face.
 
@@ -639,13 +539,7 @@ I frowned. “Actually, yeah. There was this weird heat in my chest. Even my nec
 
 “That could explain it, sweetheart,” Mom said, giving me a reassuring smile.
 
-I looked down at the pendant.
-
-It sounded reasonable enough, but something about this entire conversation felt strange.
-
-She'd gone from examining a damaged necklace to questioning me about my emotional state and whether I'd experienced any unusual physical symptoms.
-
-And now she was trying to convince me that everything I'd experienced was normal.
+I looked down at the pendant. It sounded reasonable enough, but something about this entire conversation felt strange. She'd gone from examining a damaged necklace to questioning me about my emotional state and whether I'd experienced any unusual physical symptoms. And now she was trying to convince me that everything I'd experienced was normal.
 
 “So, can we get it fixed?” I asked, returning to the original reason we were sitting in my bedroom.
 

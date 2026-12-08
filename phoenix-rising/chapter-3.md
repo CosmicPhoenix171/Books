@@ -7,13 +7,9 @@ prev_url: /phoenix-rising/chapter-2/
 next_url: /phoenix-rising/chapter-4/
 ---
 
-By Friday afternoon, I'd had more than enough of this week.
+By Friday afternoon, I'd had more than enough of this week. Between college assignments, Madison's irritating existence and Mom's increasingly frequent messages asking how I was feeling, I was desperate for a little time to myself.
 
-Between college assignments, Madison's irritating existence and Mom's increasingly frequent messages asking how I was feeling, I was desperate for a little time to myself.
-
-Even showering had become an inconvenience. Keeping my necklace on meant constantly untangling my hair from the chain.
-
-I'd already caught it twice that morning.
+Even showering had become an inconvenience. Keeping my necklace on meant constantly untangling my hair from the chain. I'd already caught it twice that morning.
 
 Whatever. I needed a night out.
 
@@ -107,9 +103,7 @@ Clothes covered my bed, shoes littered the floor, and Emma had somehow managed t
 
 “I'd prefer to look cute with all ten toes still attached,” I replied.
 
-Eventually, I settled on a fitted black top, dark jeans and a pair of heeled ankle boots. Emma chose a dark green dress with black tights and boots.
-
-She spent a lot more time doing her makeup than I did.
+Eventually, I settled on a fitted black top, dark jeans and a pair of heeled ankle boots. Emma chose a dark green dress with black tights and boots. She spent a lot more time doing her makeup than I did.
 
 I was standing in front of my mirror applying lipstick when Emma appeared behind me.
 
@@ -125,15 +119,9 @@ I was standing in front of my mirror applying lipstick when Emma appeared behind
 
 “I suppose,” I admitted.
 
-I glanced down at the little Phoenix.
+I glanced down at the little Phoenix. The fracture hadn't noticeably changed since Monday, which was reassuring. Unfortunately, that hadn't stopped Mom from checking on me practically every day. I loved her dearly, but sometimes I wished she'd remember that I wasn't a little girl anymore.
 
-The fracture hadn't noticeably changed since Monday, which was reassuring. Unfortunately, that hadn't stopped Mom from checking on me practically every day.
-
-I loved her dearly, but sometimes I wished she'd remember that I wasn't a little girl anymore.
-
-Tonight, I wasn't going to worry about any of it.
-
-I was going to have fun.
+Tonight, I wasn't going to worry about any of it. I was going to have fun.
 
 “Ready?” I called, grabbing my Jeep keys from the kitchen counter.
 
@@ -143,9 +131,7 @@ I pulled on my coat and checked my phone.
 
 8:12.
 
-We'd somehow managed to spend most of the afternoon getting ready.
-
-Although, in my defense, at least forty minutes of that had been spent waiting for Emma.
+We'd somehow managed to spend most of the afternoon getting ready. Although, in my defense, at least forty minutes of that had been spent waiting for Emma.
 
 She finally emerged from her bedroom, carrying a small black purse.
 
@@ -155,9 +141,7 @@ She finally emerged from her bedroom, carrying a small black purse.
 
 “Stella!” Emma laughed, pushing me toward the door.
 
-We stopped outside Lucas's apartment on our way out. I knocked twice and waited.
-
-The door opened, revealing Lucas in a pair of sweatpants and an old T-shirt.
+We stopped outside Lucas's apartment on our way out. I knocked twice and waited. The door opened, revealing Lucas in a pair of sweatpants and an old T-shirt.
 
 “Last chance!” I announced.
 
@@ -189,21 +173,13 @@ I started the Jeep while Emma connected her phone to the radio.
 
 “Okay, we need something to get us in the mood!” Emma declared, scrolling through her playlist.
 
-A few seconds later, music filled the Jeep.
-
-Emma turned the volume up and immediately started singing along.
-
-I couldn't remember the last time I'd heard her get an entire verse right, but that certainly didn't stop her from trying.
+A few seconds later, music filled the Jeep. Emma turned the volume up and immediately started singing along. I couldn't remember the last time I'd heard her get an entire verse right, but that certainly didn't stop her from trying.
 
 “You know those aren't the words, right?” I asked, pulling out of the parking lot.
 
 “They are now!” Emma replied, continuing to sing.
 
-I laughed and joined in.
-
-We were probably butchering the song beyond recognition.
-
-Thankfully, nobody else had to listen to us.
+I laughed and joined in. We were probably butchering the song beyond recognition. Thankfully, nobody else had to listen to us.
 
 As we made our way through town, we passed restaurants filled with people enjoying their Friday evening. Traffic was heavier than usual, and it seemed like everyone had decided to go out at the same time.
 
@@ -225,9 +201,7 @@ I smiled. “I think I needed this,” I admitted.
 
 I laughed as the traffic light turned green.
 
-By the time we reached the club, I was genuinely excited.
-
-Finding somewhere to park was another matter.
+By the time we reached the club, I was genuinely excited. Finding somewhere to park was another matter.
 
 “Oh! There's one!” Emma exclaimed, pointing toward an empty space.
 
@@ -237,23 +211,15 @@ A car coming from the opposite direction pulled into it before I could.
 
 Emma burst out laughing.
 
-We eventually found a space near the far end of the parking lot. I shut off the Jeep, tucked my keys into my coat pocket and grabbed my purse.
-
-Even from inside the vehicle, I could hear the faint thumping of music coming from the building.
+We eventually found a space near the far end of the parking lot. I shut off the Jeep, tucked my keys into my coat pocket and grabbed my purse. Even from inside the vehicle, I could hear the faint thumping of music coming from the building.
 
 “Oh my God! I haven't been dancing in forever!” Emma exclaimed, unfastening her seat belt.
 
 “Then we'd better make up for lost time,” I replied.
 
-We hurried toward the entrance and joined the line of people waiting to get inside.
+We hurried toward the entrance and joined the line of people waiting to get inside. Fortunately, the line moved fairly quickly. After showing our IDs, paying the cover charge and checking our coats, we finally stepped inside.
 
-Fortunately, the line moved fairly quickly.
-
-After showing our IDs, paying the cover charge and checking our coats, we finally stepped inside.
-
-The music hit me almost immediately.
-
-I could feel the bass vibrating beneath my feet and resonating through my chest. Brilliant violet and blue lights swept across the dance floor, illuminating the crowd in time with the music.
+The music hit me almost immediately. I could feel the bass vibrating beneath my feet and resonating through my chest. Brilliant violet and blue lights swept across the dance floor, illuminating the crowd in time with the music.
 
 People were everywhere. Some were dancing, others were gathered around tables, and a few were attempting to carry on conversations over music that was louder than necessary.
 
@@ -265,11 +231,7 @@ I loved it.
 
 Apparently, there would be no easing into the evening.
 
-Within minutes, Emma and I were dancing together, laughing whenever one of us attempted something particularly ridiculous.
-
-Neither of us was especially talented.
-
-Emma, however, possessed enough confidence for the both of us.
+Within minutes, Emma and I were dancing together, laughing whenever one of us attempted something particularly ridiculous. Neither of us was especially talented. Emma, however, possessed enough confidence for the both of us.
 
 At one point, she attempted to spin me around and nearly sent me crashing into another girl.
 
@@ -289,19 +251,11 @@ I turned toward Emma.
 
 Less than a minute later, she tried spinning me again.
 
-For the first time all week, I wasn't thinking about college, Madison or my mother's strange behavior.
-
-I wasn't worried about assignments or what I might've forgotten to do.
-
-I was simply having fun.
+For the first time all week, I wasn't thinking about college, Madison or my mother's strange behavior. I wasn't worried about assignments or what I might've forgotten to do. I was simply having fun.
 
 And God, had I missed this.
 
-After nearly an hour of dancing, we finally decided to give our legs a break.
-
-We made our way toward the counter and ordered something to drink before finding an unoccupied table.
-
-Emma collapsed into her chair.
+After nearly an hour of dancing, we finally decided to give our legs a break. We made our way toward the counter and ordered something to drink before finding an unoccupied table. Emma collapsed into her chair.
 
 “My feet are going to hate me tomorrow,” Emma complained, taking a long drink.
 
@@ -313,9 +267,7 @@ Emma looked down at her boots.
 
 I laughed.
 
-We spent several minutes watching the people on the dance floor.
-
-There was one guy in particular who appeared to be attempting some combination of breakdancing and fighting an invisible opponent.
+We spent several minutes watching the people on the dance floor. There was one guy in particular who appeared to be attempting some combination of breakdancing and fighting an invisible opponent.
 
 “Lucas should've come,” I remarked, pointing him out to Emma.
 
@@ -333,19 +285,11 @@ A little while later, a song came on that Emma recognized within the first two s
 
 “STELLA! COME ON!” Emma exclaimed, practically launching herself out of her chair.
 
-I barely had time to finish my drink before she pulled me back toward the dance floor.
+I barely had time to finish my drink before she pulled me back toward the dance floor. So much for resting.
 
-So much for resting.
+The next hour seemed to disappear entirely. We danced, took a few pictures together and even joined a group of girls who were celebrating someone's birthday.
 
-The next hour seemed to disappear entirely.
-
-We danced, took a few pictures together and even joined a group of girls who were celebrating someone's birthday.
-
-By the time I checked my phone again, it was getting close to eleven.
-
-My feet hurt, my hair was a mess, and I was fairly certain I'd sweated off most of my makeup.
-
-It had been worth every second.
+By the time I checked my phone again, it was getting close to eleven. My feet hurt, my hair was a mess, and I was fairly certain I'd sweated off most of my makeup. It had been worth every second.
 
 “Think we should call it a night?” I asked, leaning closer to Emma so she could hear me.
 
@@ -367,27 +311,17 @@ We retrieved our coats and started toward the exit.
 
 “Where else would I go?” I replied with a grin.
 
-She stuck her tongue out at me before disappearing into the crowd.
+She stuck her tongue out at me before disappearing into the crowd. Still smiling, I made my way outside.
 
-Still smiling, I made my way outside.
+The cold air was surprisingly refreshing after spending the last couple of hours surrounded by people. Give it thirty seconds and I'd probably be begging to go back inside.
 
-The cold air was surprisingly refreshing after spending the last couple of hours surrounded by people.
-
-Give it thirty seconds and I'd probably be begging to go back inside.
-
-I fastened the lower buttons of my coat and stood near the entrance, watching small groups of people come and go.
-
-My ears were still ringing slightly from the music.
+I fastened the lower buttons of my coat and stood near the entrance, watching small groups of people come and go. My ears were still ringing slightly from the music.
 
 I pulled out my phone to check the time.
 
 10:54.
 
-Before I could put it away, Mom's name appeared on the screen.
-
-Seriously?
-
-Even at eleven at night?
+Before I could put it away, Mom's name appeared on the screen. Seriously? Even at eleven at night?
 
 “Hey, Mom,” I answered.
 
@@ -425,21 +359,13 @@ Of course.
 
 “Love you too,” Mom answered.
 
-I ended the call and slipped my phone back into my purse.
-
-I really needed to have a conversation with her about this whole necklace situation.
-
-Tomorrow, though.
-
-I wasn't about to ruin an otherwise wonderful evening by dwelling on it.
+I ended the call and slipped my phone back into my purse. I really needed to have a conversation with her about this whole necklace situation. Tomorrow, though. I wasn't about to ruin an otherwise wonderful evening by dwelling on it.
 
 I started making my way back toward the entrance when a man's voice caught my attention.
 
 “Hey. You got a second?” a stranger called.
 
-I turned toward him.
-
-He was standing near the mouth of the alley beside the building, dressed in a dark hooded sweatshirt beneath a heavy winter jacket.
+I turned toward him. He was standing near the mouth of the alley beside the building, dressed in a dark hooded sweatshirt beneath a heavy winter jacket.
 
 “Yeah?” I replied.
 
@@ -467,11 +393,7 @@ He snatched the purse from me and slipped its strap over his forearm.
 
 “It's in the purse. Everything's in there,” I replied, holding up my empty hands.
 
-My heart was pounding so hard that I could feel it throughout my entire body.
-
-I wanted to scream.
-
-I wanted to run.
+My heart was pounding so hard that I could feel it throughout my entire body. I wanted to scream. I wanted to run.
 
 Emma was somewhere inside the building, completely unaware of what was happening.
 
@@ -491,27 +413,13 @@ He shoved me against the brick wall.
 
 “Don't move!” he shouted.
 
-I felt the cold metal of the gun press against my chest.
+I felt the cold metal of the gun press against my chest. He grabbed the pendant and yanked. I felt the chain dig painfully into the back of my neck before it snapped.
 
-He grabbed the pendant and yanked.
+A blinding pulse of golden-white light rippled outward from my chest, briefly illuminating the entire alley. The man recoiled, blinking rapidly as he stumbled back a step. For a moment, all I could see were white spots dancing across my vision.
 
-I felt the chain dig painfully into the back of my neck before it snapped.
+When my vision cleared, the little Phoenix was clutched in his fist. For several seconds, I stared at his hand.
 
-A blinding pulse of golden-white light rippled outward from my chest, briefly illuminating the entire alley.
-
-The man recoiled, blinking rapidly as he stumbled back a step.
-
-For a moment, all I could see were white spots dancing across my vision.
-
-When my vision cleared, the little Phoenix was clutched in his fist.
-
-For several seconds, I stared at his hand.
-
-Something stirred deep within me.
-
-It was the same feeling I'd experienced with Madison on Monday.
-
-Only this time, it was so overwhelming that I could barely think.
+Something stirred deep within me. It was the same feeling I'd experienced with Madison on Monday. Only this time, it was so overwhelming that I could barely think.
 
 “Give it back,” I demanded.
 
@@ -523,25 +431,13 @@ The man stared at me.
 
 “Give. It. Back,” I repeated.
 
-I knew I should've been terrified.
+I knew I should've been terrified. He still had a gun. Every reasonable thought in my head should've been telling me to get away from him. But somehow, I wasn't afraid of him anymore.
 
-He still had a gun. Every reasonable thought in my head should've been telling me to get away from him.
-
-But somehow, I wasn't afraid of him anymore.
-
-Heat began building deep within my chest, spreading through my shoulders and down my arms.
-
-My breathing grew heavier, and my fingers curled into fists.
+Heat began building deep within my chest, spreading through my shoulders and down my arms. My breathing grew heavier, and my fingers curled into fists.
 
 “Are you stupid? I've got a gun!” the man shouted, stepping forward and pressing the barrel against my chest again.
 
-I barely acknowledged him.
-
-He'd taken something that belonged to me.
-
-Something Mom had given me.
-
-Something I'd treasured for as long as I could remember.
+I barely acknowledged him. He'd taken something that belonged to me. Something Mom had given me. Something I'd treasured for as long as I could remember.
 
 And I wanted it back.
 
@@ -549,123 +445,69 @@ Without thinking, I grabbed the hand holding the gun.
 
 “Get your hands off me!” the man yelled.
 
-He tried pulling away, but I refused to let go.
-
-The heat inside me intensified.
-
-My fingers felt almost unbearably hot, yet there was no pain.
+He tried pulling away, but I refused to let go. The heat inside me intensified. My fingers felt almost unbearably hot, yet there was no pain.
 
 Suddenly, his expression changed.
 
 “What the hell?!” the man exclaimed, desperately trying to free his hand.
 
-He screamed.
+He screamed. The gun slipped from his fingers and struck the pavement.
 
-The gun slipped from his fingers and struck the pavement.
+BANG!
 
-**BANG!**
-
-The deafening sound echoed throughout the alley, leaving my ears ringing.
-
-My entire body jolted, but I refused to let go.
+The deafening sound echoed throughout the alley, leaving my ears ringing. My entire body jolted, but I refused to let go.
 
 “LET GO! LET FUCKING GO!” the man screamed.
 
 I could smell something burning.
 
-The little Phoenix fell from his other hand, landing beside the gun.
+The little Phoenix fell from his other hand, landing beside the gun. I released him. He stumbled backward, clutching his injured hand against his chest. The skin across his fingers and the back of his hand was red and blistered.
 
-I released him.
-
-He stumbled backward, clutching his injured hand against his chest.
-
-The skin across his fingers and the back of his hand was red and blistered.
-
-I stared at it.
-
-Then I looked down at my own hand.
-
-There wasn't a single burn.
+I stared at it. Then I looked down at my own hand. There wasn't a single burn.
 
 But something wasn't right.
 
-My fingernails had elongated, tapering into sharp, slightly curved points.
-
-I slowly flexed my fingers.
+My fingernails had elongated, tapering into sharp, slightly curved points. I slowly flexed my fingers.
 
 They almost looked like claws.
 
 “What the fuck...?” the man stammered.
 
-His eyes moved from my hand to my face.
-
-He took another step backward.
+His eyes moved from my hand to my face. He took another step backward.
 
 “Stay away from me!” he shouted.
 
-He scrambled backward, nearly falling over before turning and running down the alley, my purse still hanging from his arm.
-
-I didn't follow him.
+He scrambled backward, nearly falling over before turning and running down the alley, my purse still hanging from his arm. I didn't follow him.
 
 Although some part of me desperately wanted to.
 
-I stood there breathing heavily, watching him disappear around the corner, my hands trembling as the heat continued coursing through my body.
+I stood there breathing heavily, watching him disappear around the corner, my hands trembling as the heat continued coursing through my body. I couldn't make sense of any of it.
 
-I couldn't make sense of any of it.
-
-My attention drifted toward the pavement.
-
-There, beside the discarded gun, lay my little silver Phoenix and its broken chain.
+My attention drifted toward the pavement. There, beside the discarded gun, lay my little silver Phoenix and its broken chain.
 
 Mom's words suddenly came back to me.
 
-*Would you please keep it on? For me?*
+Would you please keep it on? For me?
 
 Oh, God.
 
 What had I done?
 
-I slowly crouched down and picked up the pendant.
-
-The broken chain dangled between my fingers as I turned the little Phoenix over in my palm.
-
-Something was missing.
+I slowly crouched down and picked up the pendant. The broken chain dangled between my fingers as I turned the little Phoenix over in my palm. Something was missing.
 
 Its wing.
 
-I frantically searched the pavement until I spotted a small piece of silver near the base of the brick wall. Picking it up, I tried fitting it against the pendant where the fracture had been.
-
-It fit perfectly.
+I frantically searched the pavement until I spotted a small piece of silver near the base of the brick wall. Picking it up, I tried fitting it against the pendant where the fracture had been. It fit perfectly.
 
 “Shit. No, no, no,” I whispered, fighting back tears.
 
-I pressed the two pieces together, knowing perfectly well that it wouldn't accomplish anything.
+I pressed the two pieces together, knowing perfectly well that it wouldn't accomplish anything. Mom was going to be furious. No. Furious probably wasn't the right word. She'd spent the entire week reminding me not to take it off, and now I'd somehow managed to break the one thing she'd entrusted to me.
 
-Mom was going to be furious.
-
-No. Furious probably wasn't the right word.
-
-She'd spent the entire week reminding me not to take it off, and now I'd somehow managed to break the one thing she'd entrusted to me.
-
-I couldn't even put it back on.
-
-My hands were shaking so badly that I nearly dropped the broken wing.
-
-Why was I still shaking?
-
-The man was gone. I was safe.
-
-At least, I thought I was.
+I couldn't even put it back on. My hands were shaking so badly that I nearly dropped the broken wing. Why was I still shaking? The man was gone. I was safe. At least, I thought I was.
 
 I looked down the alley, half expecting him to come back.
 
-Part of me hoped he would.
-
-The realization made me feel sick.
-
-He'd pointed a gun at me, stolen my belongings and threatened to kill me. I should've been relieved that he'd run away.
-
-Instead, I was still angry.
+Part of me hoped he would. The realization made me feel sick. He'd pointed a gun at me, stolen my belongings and threatened to kill me. I should've been relieved that he'd run away. Instead, I was still angry.
 
 Angrier than I'd ever been in my entire life.
 
@@ -677,15 +519,11 @@ I recognized it immediately.
 
 “Stella! What are you doing over here?” Emma called as her footsteps approached.
 
-I turned toward her.
-
-Her smile disappeared almost instantly.
+I turned toward her. Her smile disappeared almost instantly.
 
 Tears were streaming down my cheeks, carrying streaks of black mascara with them. My jaw was clenched, my breathing was uneven, and my fingers were wrapped tightly around the broken pendant.
 
-Emma stopped dead in her tracks.
-
-Her eyes widened, and her lips parted slightly. For a moment, she looked terrified.
+Emma stopped dead in her tracks. Her eyes widened, and her lips parted slightly. For a moment, she looked terrified.
 
 Then something in her expression changed.
 
@@ -693,11 +531,7 @@ Then something in her expression changed.
 
 “Emma?” I managed to say.
 
-She quickly glanced toward the nightclub entrance before pulling me into her arms and gently pressing my face against her shoulder.
-
-I couldn't remember when I'd started crying.
-
-I was terrified, confused, and still so unbelievably angry. Part of me wanted to scream, while another part desperately wanted someone to hold me.
+She quickly glanced toward the nightclub entrance before pulling me into her arms and gently pressing my face against her shoulder. I couldn't remember when I'd started crying. I was terrified, confused, and still so unbelievably angry. Part of me wanted to scream, while another part desperately wanted someone to hold me.
 
 “What happened?” Emma asked, keeping one hand against the back of my head.
 
@@ -715,23 +549,11 @@ Her entire body stiffened.
 
 “Okay. I'm here now.” Emma pulled me closer. “You're not alone, sweetie.”
 
-I tried pulling away, but Emma gently guided my head back against her shoulder and rubbed my back.
+I tried pulling away, but Emma gently guided my head back against her shoulder and rubbed my back. I didn't resist. I was too overwhelmed to question why she was holding me so tightly.
 
-I didn't resist.
+Gradually, the overwhelming heat that had been coursing through my body began to diminish. Emma loosened her embrace and brushed the hair away from my face, carefully studying me. She let out a quiet sigh of relief.
 
-I was too overwhelmed to question why she was holding me so tightly.
-
-Gradually, the overwhelming heat that had been coursing through my body began to diminish.
-
-Emma loosened her embrace and brushed the hair away from my face, carefully studying me.
-
-She let out a quiet sigh of relief.
-
-I glanced down at the broken pendant in my hand.
-
-My fingernails were back to normal.
-
-Had I imagined that earlier?
+I glanced down at the broken pendant in my hand. My fingernails were back to normal. Had I imagined that earlier?
 
 Then Emma's attention shifted downward.
 
@@ -763,11 +585,7 @@ She carefully lowered me to the ground, supporting my back against the brick wal
 
 “I've got you, sweetie. You're going to be okay,” Emma said, pressing her hand firmly against the wound. “I need you to stay still for me, okay?” She pulled out her phone with her free hand and put the call on speaker.
 
-I clutched the broken pendant against my chest as tears streamed down my face.
-
-How had I not noticed?
-
-How the hell had I been walking around with a bullet wound without feeling anything?
+I clutched the broken pendant against my chest as tears streamed down my face. How had I not noticed? How the hell had I been walking around with a bullet wound without feeling anything?
 
 “I need an ambulance. My friend's been shot,” Emma said into her phone.
 
@@ -775,9 +593,7 @@ Her voice sounded remarkably steady.
 
 “We're outside the nightclub. She's conscious, but she's bleeding,” she told the dispatcher.
 
-My stomach began turning, and I suddenly felt lightheaded.
-
-The surrounding buildings seemed to tilt slightly.
+My stomach began turning, and I suddenly felt lightheaded. The surrounding buildings seemed to tilt slightly.
 
 “Emma?” I whimpered.
 

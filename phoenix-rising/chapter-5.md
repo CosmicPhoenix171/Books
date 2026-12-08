@@ -4,99 +4,56 @@ title: "Chapter Five"
 chapter_number: 5
 book: atherien
 prev_url: /phoenix-rising/chapter-4/
+next_url: /phoenix-rising/chapter-6/
 ---
 
-For the first time in what was probably my entire college career, I woke up before my alarm.
-
-Naturally, I assumed something was wrong.
+For the first time in what was probably my entire college career, I woke up before my alarm. Naturally, I assumed something was wrong.
 
 I rolled onto my side and reached for my phone.
 
 5:31 a.m.
 
-My first alarm hadn't even gone off yet, and I didn't feel the slightest urge to go back to sleep.
+My first alarm hadn't even gone off yet, and I didn't feel the slightest urge to go back to sleep. How peculiar.
 
-How peculiar.
-
-I stretched my arms above my head before climbing out of bed. Even more peculiar was the fact that I didn't immediately regret that decision.
-
-Perhaps I was finally becoming a morning person.
+I stretched my arms above my head before climbing out of bed. Even more peculiar was the fact that I didn't immediately regret that decision. Perhaps I was finally becoming a morning person.
 
 God, I hoped not.
 
-Grabbing a towel and some clothes, I made my way into the bathroom. I flicked on the light and glanced at my reflection.
+Grabbing a towel and some clothes, I made my way into the bathroom. I flicked on the light and glanced at my reflection. My hair was still a disaster, although some things were apparently beyond miracles.
 
-My hair was still a disaster, although some things were apparently beyond miracles.
+As I undressed, my attention drifted toward my left thigh. The little scar had become even less noticeable over the past week. If I hadn't known exactly where to look, I probably would've missed it entirely.
 
-As I undressed, my attention drifted toward my left thigh.
+Nine days ago, I'd been shot. Nine days ago, I'd been lying in a hospital bed with absolutely no idea how I'd gotten there. And less than twenty-four hours after being shot, I'd sat on the edge of my bed staring at a completely healed wound and a handful of stitches that had somehow come out on their own.
 
-The little scar had become even less noticeable over the past week. If I hadn't known exactly where to look, I probably would've missed it entirely.
-
-Nine days ago, I'd been shot.
-
-Nine days ago, I'd been lying in a hospital bed with absolutely no idea how I'd gotten there.
-
-And less than twenty-four hours after being shot, I'd sat on the edge of my bed staring at a completely healed wound and a handful of stitches that had somehow come out on their own.
-
-I'd spent an embarrassing amount of time searching the internet for an explanation.
-
-Unfortunately, most of my searches either suggested that I should seek immediate medical attention or led me to some questionable website trying to sell me supplements.
-
-I'd eventually given up.
+I'd spent an embarrassing amount of time searching the internet for an explanation. Unfortunately, most of my searches either suggested that I should seek immediate medical attention or led me to some questionable website trying to sell me supplements. I'd eventually given up.
 
 I ran my fingers across the faint scar one last time before turning on the shower.
 
-At least replacing my belongings had been considerably easier than figuring out what was wrong with me. Mom had helped me get a new phone, and Emma and I had retrieved my Jeep from the nightclub. I was still waiting for my replacement ID, though.
+At least replacing my belongings had been considerably easier than figuring out what was wrong with me. Mom had helped me get a new phone, and Emma and I had retrieved my Jeep from the nightclub. I was still waiting for my replacement ID, though. Losing my favorite purse had been particularly irritating. Not quite as irritating as being shot, admittedly, but irritating nonetheless.
 
-Losing my favorite purse had been particularly irritating.
-
-Not quite as irritating as being shot, admittedly, but irritating nonetheless.
-
-I stepped into the shower and immediately frowned.
-
-The water was barely warm.
-
-I turned the handle a little farther toward hot and waited.
+I stepped into the shower and immediately frowned. The water was barely warm. I turned the handle a little farther toward hot and waited.
 
 Nothing.
 
 “Seriously?” I muttered.
 
-I turned it as far as it would go.
+I turned it as far as it would go. Still barely lukewarm.
 
-Still barely lukewarm.
+Wonderful. Apparently, our water heater had decided to give up on life.
 
-Wonderful.
+I reluctantly began washing my hair, occasionally testing the water with my hand in the hope that it might eventually warm up. No such luck. I'd have to call the landlord before leaving for college.
 
-Apparently, our water heater had decided to give up on life.
+After finishing my shower, I turned off the water and pulled back the curtain. A thick cloud of steam greeted me.
 
-I reluctantly began washing my hair, occasionally testing the water with my hand in the hope that it might eventually warm up.
-
-No such luck.
-
-I'd have to call the landlord before leaving for college.
-
-After finishing my shower, I turned off the water and pulled back the curtain.
-
-A thick cloud of steam greeted me.
-
-I blinked several times.
-
-The bathroom mirror was completely fogged over. Tiny droplets of condensation covered the walls, and I could barely make out my reflection.
+I blinked several times. The bathroom mirror was completely fogged over. Tiny droplets of condensation covered the walls, and I could barely make out my reflection.
 
 I stood there for a moment, staring at the bathroom.
 
 What?
 
-I reached back into the shower and turned the water on again, holding my hand beneath it.
+I reached back into the shower and turned the water on again, holding my hand beneath it. It still felt barely lukewarm. Yet steam continued rising around my arm.
 
-It still felt barely lukewarm.
-
-Yet steam continued rising around my arm.
-
-I slowly withdrew my hand.
-
-That made absolutely no sense.
+I slowly withdrew my hand. That made absolutely no sense.
 
 “Stella?” Emma called from the other side of the door.
 
@@ -162,49 +119,23 @@ I'd barely started drying my hair when I heard Emma shout from the bathroom.
 
 “Sorry!” I called back, struggling not to laugh.
 
-Although, now that I thought about it, the amount of steam in the bathroom suddenly made a little more sense.
-
-Maybe the water had been hot after all.
-
-But why hadn't it felt that way?
+Although, now that I thought about it, the amount of steam in the bathroom suddenly made a little more sense. Maybe the water had been hot after all. But why hadn't it felt that way?
 
 I shook my head and continued getting dressed. Just one more thing to add to the growing list of things I couldn't explain.
 
-As I pulled a sweater over my head, I instinctively reached toward my chest.
+As I pulled a sweater over my head, I instinctively reached toward my chest. My fingers met nothing but fabric. I still hadn't gotten used to that.
 
-My fingers met nothing but fabric.
+Mom had been trying to find someone who could repair my necklace, although every time I asked how it was going, she told me she was still working on it. I'd even offered to buy a replacement. For whatever reason, she hadn't been particularly enthusiastic about that idea.
 
-I still hadn't gotten used to that.
-
-Mom had been trying to find someone who could repair my necklace, although every time I asked how it was going, she told me she was still working on it.
-
-I'd even offered to buy a replacement.
-
-For whatever reason, she hadn't been particularly enthusiastic about that idea.
-
-Between her daily phone calls and Emma suddenly insisting on accompanying me practically everywhere, I was beginning to feel like I'd acquired two mothers.
-
-I understood why they were worried.
-
-I really did.
+Between her daily phone calls and Emma suddenly insisting on accompanying me practically everywhere, I was beginning to feel like I'd acquired two mothers. I understood why they were worried. I really did.
 
 But I was starting to wonder whether their concern had anything to do with the robbery at all.
 
-I glanced toward the mirror.
-
-Everything about my reflection looked perfectly normal.
-
-Same hair.
-
-Same eyes.
-
-Same face I'd been looking at for years.
+I glanced toward the mirror. Everything about my reflection looked perfectly normal. Same hair. Same eyes. Same face I'd been looking at for years.
 
 So why did it feel like something about me was changing?
 
-The smell of bacon greeted me as I entered the kitchen.
-
-Lucas was standing beside the stove, wearing an apron I'd bought Emma as a joke for Christmas. Printed across the front were the words *Kiss the Cook* in large pink letters.
+The smell of bacon greeted me as I entered the kitchen. Lucas was standing beside the stove, wearing an apron I'd bought Emma as a joke for Christmas. Printed across the front were the words Kiss the Cook in large pink letters.
 
 “Morning, sleeping beauty,” he greeted me.
 
@@ -234,9 +165,7 @@ I opened the cupboard and grabbed a mug before pouring myself some coffee.
 
 I laughed and retrieved some plates from the cupboard.
 
-A few minutes later, Emma emerged from the hallway, her damp blue hair hanging loosely around her shoulders.
-
-She pointed an accusing finger at me.
+A few minutes later, Emma emerged from the hallway, her damp blue hair hanging loosely around her shoulders. She pointed an accusing finger at me.
 
 “You owe me a hot shower.”
 
@@ -252,17 +181,7 @@ Lucas glanced between us.
 
 He shrugged and returned his attention to the stove.
 
-By the time we sat down, Lucas had made scrambled eggs, bacon and enough toast for all three of us.
-
-I wasted little time digging in.
-
-For whatever reason, I'd been absolutely starving lately. It didn't seem to matter how much I ate or how recently I'd eaten.
-
-I'd wake up hungry, go to bed hungry and occasionally find myself wandering into the kitchen in the middle of the night.
-
-It was becoming somewhat inconvenient.
-
-Especially for my grocery budget.
+By the time we sat down, Lucas had made scrambled eggs, bacon and enough toast for all three of us. I wasted little time digging in. For whatever reason, I'd been absolutely starving lately. It didn't seem to matter how much I ate or how recently I'd eaten. I'd wake up hungry, go to bed hungry and occasionally find myself wandering into the kitchen in the middle of the night. It was becoming somewhat inconvenient. Especially for my grocery budget.
 
 “Are you going to finish that?” I asked, pointing toward the remaining bacon on Lucas's plate.
 
@@ -306,19 +225,11 @@ Lucas immediately buried his hands in his coat pockets.
 
 “Correct.”
 
-I followed them toward my Jeep, enjoying the crisp morning air.
-
-Strangely enough, the cold didn't seem nearly as unbearable as it had the previous week. It was still cold, but I wasn't particularly uncomfortable.
-
-Perhaps Illinois was finally growing on me.
+I followed them toward my Jeep, enjoying the crisp morning air. Strangely enough, the cold didn't seem nearly as unbearable as it had the previous week. It was still cold, but I wasn't particularly uncomfortable. Perhaps Illinois was finally growing on me.
 
 Unlikely.
 
-As I approached my Jeep, something across the parking lot caught my attention.
-
-A gold Pontiac Trans Am was parked along the street.
-
-It was an older model, with a long hood, black trim and a rather impressive Firebird decal stretching across the hood.
+As I approached my Jeep, something across the parking lot caught my attention. A gold Pontiac Trans Am was parked along the street. It was an older model, with a long hood, black trim and a rather impressive Firebird decal stretching across the hood.
 
 “Now that's a pretty car,” I remarked.
 
@@ -340,15 +251,11 @@ By the time we'd reached the main road, I'd already forgotten about the Pontiac.
 
 ...
 
-Fortunately, we arrived at college with considerably more time to spare than usual.
-
-Unfortunately, that meant we had more time to encounter people I'd rather avoid.
+Fortunately, we arrived at college with considerably more time to spare than usual. Unfortunately, that meant we had more time to encounter people I'd rather avoid.
 
 “Well, look who it is.”
 
-I recognized the voice immediately.
-
-Madison stood beside one of her friends, a rather unpleasant smile forming across her face.
+I recognized the voice immediately. Madison stood beside one of her friends, a rather unpleasant smile forming across her face.
 
 “I was beginning to think you'd dropped out.”
 
@@ -394,15 +301,7 @@ Madison's smile widened.
 
 “I was wondering how long that would take.”
 
-And suddenly, I understood.
-
-She wanted me to get angry.
-
-Every little comment, every insult, every condescending smile was intended to accomplish exactly that.
-
-I'd practically handed her what she wanted last week.
-
-I wasn't going to make that mistake again.
+And suddenly, I understood. She wanted me to get angry. Every little comment, every insult, every condescending smile was intended to accomplish exactly that. I'd practically handed her what she wanted last week. I wasn't going to make that mistake again.
 
 “Do you seriously have nothing better to do with your time?” I asked.
 
@@ -430,31 +329,15 @@ Lucas grinned.
 
 “I think you broke her.”
 
-I laughed, although I could still feel the warmth lingering beneath my ribs.
+I laughed, although I could still feel the warmth lingering beneath my ribs. The truth was, I'd wanted to do considerably more than embarrass her. What bothered me was how satisfying the thought of hurting her had become.
 
-The truth was, I'd wanted to do considerably more than embarrass her.
+I glanced down at my hands and slowly flexed my fingers. Everything looked normal. Thankfully.
 
-What bothered me was how satisfying the thought of hurting her had become.
+Whatever had happened outside the nightclub, I had absolutely no desire to experience it again. Especially in the middle of a crowded college hallway.
 
-I glanced down at my hands and slowly flexed my fingers.
+I'd been staring at the same paragraph for the past five minutes. Something about the relationship between individual freedom and social responsibility. At least, that's what I assumed it was about.
 
-Everything looked normal.
-
-Thankfully.
-
-Whatever had happened outside the nightclub, I had absolutely no desire to experience it again.
-
-Especially in the middle of a crowded college hallway.
-
-I'd been staring at the same paragraph for the past five minutes.
-
-Something about the relationship between individual freedom and social responsibility.
-
-At least, that's what I assumed it was about.
-
-Every time I managed to get halfway through it, I found myself glancing toward the classroom door.
-
-I couldn't quite explain why.
+Every time I managed to get halfway through it, I found myself glancing toward the classroom door. I couldn't quite explain why.
 
 “Hey, you okay?” Emma whispered, gently nudging my elbow.
 
@@ -466,21 +349,9 @@ I couldn't quite explain why.
 
 Emma studied me for a moment before returning to her notes.
 
-I tried reading the paragraph again.
+I tried reading the paragraph again. It wasn't that I was particularly distracted by what had happened with Madison. If anything, I was pleased with how I'd handled her. It was more of an uncomfortable feeling I couldn't seem to shake. Like when someone was standing behind you, just outside your field of vision. Except nobody was there.
 
-It wasn't that I was particularly distracted by what had happened with Madison. If anything, I was pleased with how I'd handled her.
-
-It was more of an uncomfortable feeling I couldn't seem to shake.
-
-Like when someone was standing behind you, just outside your field of vision.
-
-Except nobody was there.
-
-I shifted in my seat and tried to put the feeling out of my mind.
-
-Perhaps the events of last weekend were finally catching up with me.
-
-Getting held at gunpoint probably wasn't something a person simply got over in nine days, regardless of how well their leg had healed.
+I shifted in my seat and tried to put the feeling out of my mind. Perhaps the events of last weekend were finally catching up with me. Getting held at gunpoint probably wasn't something a person simply got over in nine days, regardless of how well their leg had healed.
 
 ...
 
@@ -524,29 +395,17 @@ Emma pulled out her phone and began looking through nearby restaurants while I t
 
 As the two debated where we should eat, my attention wandered across the cafeteria.
 
-Near the far entrance stood a man I didn't recognize.
-
-He appeared to be somewhere in his late twenties or early thirties, with neatly combed dark hair and a long charcoal-colored coat.
-
-There was nothing particularly unusual about him.
+Near the far entrance stood a man I didn't recognize. He appeared to be somewhere in his late twenties or early thirties, with neatly combed dark hair and a long charcoal-colored coat. There was nothing particularly unusual about him.
 
 Except that he was looking directly at me.
 
-I briefly made eye contact before looking back at my food.
-
-Maybe he thought I was someone he knew.
+I briefly made eye contact before looking back at my food. Maybe he thought I was someone he knew.
 
 I took another bite.
 
-A few seconds later, curiosity got the better of me, and I looked his way again.
+A few seconds later, curiosity got the better of me, and I looked his way again. He was still looking at me.
 
-He was still looking at me.
-
-This time, he smiled.
-
-Not particularly sinister or threatening. Just a polite little smile, the sort someone might give a stranger in passing.
-
-Even so, something about it made me uncomfortable.
+This time, he smiled. Not particularly sinister or threatening. Just a polite little smile, the sort someone might give a stranger in passing. Even so, something about it made me uncomfortable.
 
 “Stella?” Emma called.
 
@@ -558,11 +417,7 @@ I nearly dropped my sandwich. “Huh?”
 
 “Excellent choice!” Emma beamed.
 
-I looked back toward the entrance.
-
-The man was gone.
-
-I scanned the surrounding tables, but I couldn't find him anywhere.
+I looked back toward the entrance. The man was gone. I scanned the surrounding tables, but I couldn't find him anywhere.
 
 “Who are you looking for?” Emma asked.
 
@@ -596,45 +451,23 @@ Emma turned to look. “Do you recognize him?”
 
 “I know you can, silly.” She reached over and squeezed my hand. “I'd just feel better knowing you're okay.”
 
-I gave her hand a reassuring squeeze before returning to my sandwich.
-
-Ever since the robbery, she'd been checking on me almost as often as Mom.
-
-I appreciated the concern, but I really missed being able to go somewhere without having to tell somebody first.
+I gave her hand a reassuring squeeze before returning to my sandwich. Ever since the robbery, she'd been checking on me almost as often as Mom. I appreciated the concern, but I really missed being able to go somewhere without having to tell somebody first.
 
 ...
 
-The rest of my afternoon passed without incident.
-
-I didn't see the man again, and by the time my last class ended, I'd almost convinced myself that I'd been overreacting.
+The rest of my afternoon passed without incident. I didn't see the man again, and by the time my last class ended, I'd almost convinced myself that I'd been overreacting.
 
 Almost.
 
-I made my way toward the library, intending to get some homework done while I waited for Emma and Lucas.
-
-As I passed the large windows overlooking the parking lot, something caught my attention.
+I made my way toward the library, intending to get some homework done while I waited for Emma and Lucas. As I passed the large windows overlooking the parking lot, something caught my attention.
 
 A familiar gold car.
 
-I slowed down.
+I slowed down. Wasn't that the Pontiac we'd seen outside our apartment this morning?
 
-Wasn't that the Pontiac we'd seen outside our apartment this morning?
+It was parked near the far end of the lot, facing the college entrance. I stopped beside the window, taking a closer look. The distinctive Firebird on the hood certainly looked familiar.
 
-It was parked near the far end of the lot, facing the college entrance.
-
-I stopped beside the window, taking a closer look.
-
-The distinctive Firebird on the hood certainly looked familiar.
-
-What were the odds?
-
-Then again, considering where we'd seen it that morning, its owner could easily be another student living near our apartment.
-
-Perhaps it belonged to one of our neighbors.
-
-I couldn't imagine Lucas willingly driving something that old, but I certainly wouldn't complain about owning one.
-
-Although Mom would probably have something to say about me acquiring another vehicle older than I was.
+What were the odds? Then again, considering where we'd seen it that morning, its owner could easily be another student living near our apartment. Perhaps it belonged to one of our neighbors. I couldn't imagine Lucas willingly driving something that old, but I certainly wouldn't complain about owning one. Although Mom would probably have something to say about me acquiring another vehicle older than I was.
 
 I smiled at the thought and continued toward the library.
 
@@ -642,37 +475,25 @@ My phone vibrated in my pocket.
 
 Emma.
 
-*Where are you?*
+Where are you?
 
-*Heading to the library. Why?*
+Heading to the library. Why?
 
 Her response arrived almost immediately.
 
-*Stay there! I'll come find you when I'm done.*
+Stay there! I'll come find you when I'm done.
 
 I sighed.
 
-*Yes, Mother.*
+Yes, Mother.
 
 A laughing emoji appeared beneath my message, followed by a heart.
 
-I slipped my phone back into my pocket.
-
-Between the unfamiliar man, the strange feeling I'd had throughout the morning and Emma's newfound determination to keep track of my whereabouts, I was beginning to feel a little ridiculous.
-
-Not everyone who looked at me was dangerous.
-
-Not every unfamiliar car was suspicious.
-
-And I certainly wasn't important enough for anyone to be following me around.
-
-I had an overdue philosophy assignment, a nearly empty refrigerator and approximately forty dollars to last me until the end of the week.
+I slipped my phone back into my pocket. Between the unfamiliar man, the strange feeling I'd had throughout the morning and Emma's newfound determination to keep track of my whereabouts, I was beginning to feel a little ridiculous. Not everyone who looked at me was dangerous. Not every unfamiliar car was suspicious. And I certainly wasn't important enough for anyone to be following me around. I had an overdue philosophy assignment, a nearly empty refrigerator and approximately forty dollars to last me until the end of the week.
 
 Who in their right mind would find any of that interesting?
 
-I'd actually managed to finish my philosophy assignment by the time Emma found me in the library.
-
-Granted, that had more to do with my phone being nearly dead than any newfound sense of academic responsibility.
+I'd actually managed to finish my philosophy assignment by the time Emma found me in the library. Granted, that had more to do with my phone being nearly dead than any newfound sense of academic responsibility.
 
 “There you are!” Emma whispered, dropping into the chair beside me. “Are you almost done?”
 
@@ -868,17 +689,7 @@ Now there was an excellent idea.
 
 As Emma waved down our waitress, I turned toward the window beside our table.
 
-It had gotten dark while we'd been eating, and the lights from the restaurant reflected against the glass, making it difficult to see the parking lot.
-
-I leaned a little closer.
-
-A familiar shape caught my attention.
-
-Long hood.
-
-Gold paint.
-
-Black trim.
+It had gotten dark while we'd been eating, and the lights from the restaurant reflected against the glass, making it difficult to see the parking lot. I leaned a little closer. A familiar shape caught my attention. Long hood. Gold paint. Black trim.
 
 You've got to be kidding me.
 
@@ -914,9 +725,7 @@ Lucas studied the car for a moment.
 
 “It's possible,” he replied, although he didn't sound particularly convinced.
 
-Emma remained quiet.
-
-Her attention was fixed on the Pontiac.
+Emma remained quiet. Her attention was fixed on the Pontiac.
 
 “Can you see anyone inside?” she asked.
 
@@ -928,23 +737,13 @@ Emma reached for her phone, briefly checking the screen before slipping it into 
 
 “Let's make sure we all walk out together when we're done, okay?” she said.
 
-I looked at her.
-
-For once, I didn't feel particularly inclined to argue.
-
-Maybe it was a coincidence.
-
-Maybe the owner simply had exceptionally good taste in cars and restaurants.
-
-But that uncomfortable feeling I'd experienced throughout the morning was beginning to return.
+I looked at her. For once, I didn't feel particularly inclined to argue. Maybe it was a coincidence. Maybe the owner simply had exceptionally good taste in cars and restaurants. But that uncomfortable feeling I'd experienced throughout the morning was beginning to return.
 
 And suddenly, I wasn't nearly as interested in dessert.
 
 We ended up ordering the fried ice cream anyway.
 
-Under normal circumstances, I'd have considered leaving half of it for Emma an impressive display of self-restraint. This time, however, I spent more time looking out the window than I did eating.
-
-The Pontiac hadn't moved.
+Under normal circumstances, I'd have considered leaving half of it for Emma an impressive display of self-restraint. This time, however, I spent more time looking out the window than I did eating. The Pontiac hadn't moved.
 
 “Hey,” Lucas said, setting his spoon down. “Do you want me to drive us home?”
 
@@ -976,11 +775,7 @@ I laughed.
 
 Finally, someone who understood my approach to academic responsibility.
 
-After paying for our meals, we gathered our belongings and made our way toward the exit. Emma held the door open while Lucas and I stepped outside.
-
-I instinctively looked across the street.
-
-The Pontiac was still there.
+After paying for our meals, we gathered our belongings and made our way toward the exit. Emma held the door open while Lucas and I stepped outside. I instinctively looked across the street. The Pontiac was still there.
 
 “Should we write down the license plate?” Lucas asked, following my gaze.
 
@@ -992,9 +787,7 @@ He adjusted his glasses.
 
 “Come on, guys. Let's get home,” Emma said, slipping her arm through mine.
 
-We started toward the parking lot beside the restaurant.
-
-The temperature had dropped since we'd arrived, although the cold didn't bother me nearly as much as it seemed to bother Emma. She pressed herself against my side, burying her chin in her scarf.
+We started toward the parking lot beside the restaurant. The temperature had dropped since we'd arrived, although the cold didn't bother me nearly as much as it seemed to bother Emma. She pressed herself against my side, burying her chin in her scarf.
 
 “How are you so warm?” she asked.
 
@@ -1002,17 +795,11 @@ The temperature had dropped since we'd arrived, although the cold didn't bother 
 
 “Share some!” Emma protested, tightening her grip on my arm.
 
-I was about to suggest she invest in a better winter coat when I noticed someone standing near my Jeep.
-
-I stopped walking.
-
-Emma nearly stumbled beside me.
+I was about to suggest she invest in a better winter coat when I noticed someone standing near my Jeep. I stopped walking. Emma nearly stumbled beside me.
 
 “What's wrong?” she asked.
 
-The man was leaning casually against the front fender, his hands tucked into the pockets of a long charcoal-colored coat.
-
-I recognized him immediately.
+The man was leaning casually against the front fender, his hands tucked into the pockets of a long charcoal-colored coat. I recognized him immediately.
 
 “That's him,” I whispered.
 
@@ -1020,19 +807,13 @@ I recognized him immediately.
 
 “The guy from the cafeteria.”
 
-Emma released my arm.
-
-For a few seconds, she simply watched him.
+Emma released my arm. For a few seconds, she simply watched him.
 
 “Are you sure?” she asked quietly.
 
 “Positive,” I replied.
 
-The man straightened up when he noticed us.
-
-And then he smiled.
-
-The same polite little smile he'd given me earlier that afternoon.
+The man straightened up when he noticed us. And then he smiled. The same polite little smile he'd given me earlier that afternoon.
 
 “Good evening,” he called, removing his hands from his pockets.
 
@@ -1058,13 +839,7 @@ Lucas stepped closer to me.
 
 “No,” I replied, keeping my eyes on the man.
 
-My heart was beginning to beat a little faster.
-
-I couldn't help remembering the stranger outside the nightclub.
-
-The gun.
-
-The feeling of cold metal pressed against my chest.
+My heart was beginning to beat a little faster. I couldn't help remembering the stranger outside the nightclub. The gun. The feeling of cold metal pressed against my chest.
 
 I took a small step backward.
 
@@ -1090,17 +865,13 @@ Emma reached behind herself and caught my wrist.
 
 “Stella, we're going back inside,” she said.
 
-For once, I had absolutely no objections.
-
-We began backing away.
+For once, I had absolutely no objections. We began backing away.
 
 “Now, there's no need for that,” the man said, taking a step toward us.
 
 “Stay where you are,” Emma warned.
 
-He stopped.
-
-For the first time, he seemed to take a genuine interest in her.
+He stopped. For the first time, he seemed to take a genuine interest in her.
 
 “Oh?” he murmured.
 
@@ -1116,9 +887,7 @@ Emma tightened her grip on my wrist.
 
 “Just do it,” Emma said.
 
-I stared at her.
-
-What the hell was she doing?
+I stared at her. What the hell was she doing?
 
 “Emma, we're all going inside,” I insisted, reaching for her arm.
 
@@ -1126,11 +895,7 @@ The man let out a quiet laugh.
 
 “How touching,” he remarked. “Though I can't imagine what you intend to accomplish with so little mana.”
 
-Emma went completely still.
-
-Mana?
-
-Had I heard him correctly?
+Emma went completely still. Mana? Had I heard him correctly?
 
 Lucas looked at me, apparently just as confused as I was.
 
@@ -1138,17 +903,11 @@ Lucas looked at me, apparently just as confused as I was.
 
 “I don't know,” I replied.
 
-The man took another step forward.
-
-Emma let go of my wrist and positioned herself directly between us.
+The man took another step forward. Emma let go of my wrist and positioned herself directly between us.
 
 “I'm not going to ask you again,” she said. “Leave.”
 
-I'd never heard her speak to anyone like that.
-
-There was no hesitation in her voice. No nervous laughter or attempt to lighten the situation.
-
-She wasn't asking.
+I'd never heard her speak to anyone like that. There was no hesitation in her voice. No nervous laughter or attempt to lighten the situation. She wasn't asking.
 
 The man looked over her shoulder at me.
 
@@ -1158,9 +917,7 @@ A strange warmth began spreading through my chest.
 
 “What are you talking about?” I asked.
 
-He studied my face for several seconds.
-
-Then he laughed.
+He studied my face for several seconds. Then he laughed.
 
 “Goodness. All that mana, and she doesn't even know what she is.”
 

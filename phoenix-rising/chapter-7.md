@@ -7,15 +7,11 @@ prev_url: /phoenix-rising/chapter-6/
 next_url: /phoenix-rising/chapter-8/
 ---
 
-A deafening crack tore through the woods.
-
-The creature jerked violently, its fingers loosening around my throat. I dropped into the snow, landing hard on my knees before collapsing onto my side.
-
-I sucked in a breath. Pain tore through my throat, sending me into a coughing fit that left me gasping against the frozen ground.
+A deafening crack tore through the woods. The creature jerked violently, its fingers loosening around my throat. I dropped into the snow, landing hard on my knees before collapsing onto my side. I sucked in a breath. Pain tore through my throat, sending me into a coughing fit that left me gasping against the frozen ground.
 
 But at least I could breathe.
 
-“Now, that ain't no way to treat a lady.”
+“Now, that ain't no way to treat a lady,” a familiar voice remarked.
 
 That voice.
 
@@ -23,71 +19,39 @@ Heavy footsteps approached, accompanied by the crunch of snow and dead leaves.
 
 The creature staggered backward, clutching its shoulder. Blood seeped between its fingers, staining the sleeve of its charcoal coat.
 
-“Stella!”
-
-Lucas.
+“Stella!” Lucas shouted.
 
 I tried lifting my head, but my cheek barely left the snow.
 
-“Easy there, son. Stay with your friend. I'll take care of this.”
+“Easy there, son,” the newcomer said. “Stay with your friend. I'll take care of this.”
 
-I managed to roll onto my back. The branches overhead swam in and out of focus until a familiar brown cowboy hat came into view.
+I managed to roll onto my back, using what little strength I had left to shift my weight. The branches overhead swam in and out of focus until a familiar brown cowboy hat came into view. You've got to be kidding me. Of all the people who could've found us, it had to be the discount cowboy.
 
-You've got to be kidding me.
-
-Of all the people who could've found us, it had to be the discount cowboy.
-
-He crouched beside me, the brim of his hat dipping as he examined my face.
-
-“Can you hear me, darlin'?”
+He crouched beside me, the brim of his hat dipping as he examined my face. “Can you hear me, darlin'?”
 
 I opened my mouth, managing little more than a hoarse croak.
 
-“Don't strain yourself. Just concentrate on breathin'.”
+“Don't strain yourself. Just concentrate on breathin',” he told me.
 
 He rose and stepped past me, the leather of his coat creaking softly. Only then did I notice the revolver in his hand.
 
-The creature pulled its hand away from its shoulder, examining its bloodstained fingers.
+The creature pulled its hand away from its shoulder, examining its bloodstained fingers. “I believe you've made a rather unfortunate mistake.”
 
-“I believe you've made a rather unfortunate mistake.”
+“Wouldn't be my first.” The cowboy adjusted his hat. “Though I reckon this one's yours.”
 
-“Wouldn't be my first.”
+The creature's lips peeled back, exposing its fangs. “Whatever business you believe you have here, I suggest you reconsider.”
 
-The cowboy adjusted his hat.
+“Well, let's see. Three injured college kids, one of whom you were just drainin' dry.” Clayton briefly surveyed the clearing. “Reckon I've got plenty of business here.”
 
-“Though I reckon this one's yours.”
+I pressed my palms into the snow and tried pushing myself upright. My elbows buckled almost immediately. Come on, Stella. I tried again, my fingers trembling against the frozen ground. Nothing.
 
-The creature's lips peeled back, exposing its fangs.
+I couldn't even feel the warmth that had been coursing through me earlier. Melted snow had worked its way beneath my coat, leaving my shirt damp against my skin, and for once, I desperately wished I'd dressed warmer.
 
-“Whatever business you believe you have here, I suggest you reconsider.”
+“Stella, can you hear me?” Emma called.
 
-“Well, let's see. Three injured college kids, one of whom you were just drainin' dry.”
+I turned toward her voice. Lucas was sitting against a tree with one arm wrapped around her waist, keeping her upright. Her cheeks were wet, strands of blue hair clinging to her face.
 
-He briefly surveyed the clearing.
-
-“Reckon I've got plenty of business here.”
-
-I pressed my palms into the snow and tried pushing myself upright. My elbows buckled almost immediately.
-
-Come on, Stella.
-
-I tried again, my fingers trembling against the frozen ground.
-
-Nothing.
-
-I couldn't even feel the warmth that had been coursing through me earlier. The snow beneath my coat was beginning to soak through my shirt, and for once, I desperately wished I'd dressed warmer.
-
-“Stella, can you hear me?”
-
-I turned toward Emma's voice.
-
-Lucas was sitting against a tree with one arm wrapped around her waist, keeping her upright. Her cheeks were wet, strands of blue hair clinging to her face.
-
-“I'm...”
-
-I swallowed, wincing at the pain in my throat.
-
-“Okay,” I finally managed.
+“I'm...” I swallowed, wincing at the pain in my throat. “Okay,” I finally managed.
 
 Emma pressed a trembling hand against her mouth, tears spilling down her cheeks.
 
@@ -97,337 +61,183 @@ Lucas shifted his weight and planted a hand against the tree, attempting to pull
 
 “I'm fine,” he managed through clenched teeth.
 
-“No, you're not!”
+“No, you're not!” she protested.
 
 He tried again.
 
-“Lucas, please!” My voice barely carried.
+“Lucas, please!” My voice barely carried. “Just stay with Emma.”
 
 He looked at me, his hand still pressed against his ribs.
 
-“Just stay with Emma.”
-
 “Listen to her, son.” The cowboy kept his revolver trained on the creature. “I'll get to her. You just keep your friend safe.”
 
-Lucas reluctantly lowered himself beside Emma.
+Lucas reluctantly lowered himself beside Emma. She took hold of his hand, her eyes never leaving me. For once, none of us argued.
 
-She took hold of his hand, her eyes never leaving me.
+The creature began circling the cowboy, its claws brushing against the bark of a nearby tree. Clayton turned with it, keeping the revolver raised.
 
-For once, none of us argued.
+“You have no idea what you're interfering with,” the creature warned.
 
-The creature began circling the cowboy, its claws brushing against the bark of a nearby tree. He turned with it, keeping the revolver raised.
+“Funny. I was about to tell you the same thing,” Clayton replied.
 
-“You have no idea what you're interfering with.”
+“Do you have any comprehension of what that girl possesses?” the creature asked.
 
-“Funny. I was about to tell you the same thing.”
+The cowboy glanced at me, and the easygoing expression I'd come to associate with him disappeared. “Whatever she's got ain't yours to take.”
 
-“Do you have any comprehension of what that girl possesses?”
+The creature laughed, its injured hand curling into a fist. “You cannot possibly expect to stop me with that pathetic little weapon.”
 
-The cowboy glanced at me. For a moment, the easygoing expression I'd come to associate with him disappeared.
+“Pathetic?” Clayton looked down at the revolver before raising an eyebrow. “Now, that's just downright disrespectful.”
 
-“Whatever she's got ain't yours to take.”
+The creature spread its wings, scattering loose snow across the ground. The muscles along its arms tightened, its claws extending slightly. Even through my blurred vision, I could tell it was bigger than before. Was that because of me? My stomach turned. It had already gotten stronger after absorbing Emma's magic. How much had it taken from me?
 
-The creature laughed, its injured hand curling into a fist.
+“Careful,” I rasped. “It... gets stronger.”
 
-“You cannot possibly expect to stop me with that pathetic little weapon.”
-
-The cowboy lowered his eyes to the revolver.
-
-“Pathetic?”
-
-He raised an eyebrow.
-
-“Now, that's just downright disrespectful.”
-
-The creature spread its wings, scattering loose snow across the ground. The muscles along its arms tightened, its claws extending slightly.
-
-Even through my blurred vision, I could tell it was bigger than before.
-
-Was that because of me?
-
-My stomach turned.
-
-It had already gotten stronger after absorbing Emma's magic. How much had it taken from me?
-
-“Careful,” I rasped.
-
-The cowboy inclined his head.
-
-“It... gets stronger.”
-
-“I know, darlin'.”
+“I know, darlin',” he replied.
 
 He said it with about as much concern as someone being reminded that it might rain.
 
 The creature lowered itself, its claws digging into the earth beneath the snow.
 
-The cowboy rolled his shoulders.
+The cowboy rolled his shoulders. “Had a feelin' you weren't gonna make this easy.”
 
-“Had a feelin' you weren't gonna make this easy.”
+With a powerful beat of its wings, the creature launched itself toward him. And the crazy bastard didn't even take a step backward.
 
-With a powerful beat of its wings, the creature launched itself toward him.
+The cowboy stepped aside at the last possible moment. The creature's claws caught the edge of his coat as it passed him, tearing through the leather. He turned and struck it across the back of its head with the grip of his revolver. It stumbled forward, catching itself against a tree.
 
-And the crazy bastard didn't even take a step backward.
-
-The cowboy stepped aside at the last possible moment.
-
-The creature's claws caught the edge of his coat as it passed him, tearing through the leather. He turned and struck the creature across the back of its head with the grip of his revolver.
-
-It stumbled forward, catching itself against a tree.
-
-“Well, well...” The cowboy brushed a torn piece of leather from his coat. “Ain't you an energetic little bastard.”
+“Well, well...” Clayton glanced at the torn leather hanging from his coat. “Ain't you an energetic little bastard.”
 
 The creature spun around.
 
-“Nowww... before we get too carried away, I've got a few questions for ya.”
-
-He raised his revolver.
-
-“Let's start with an easy one. Who sent ya?”
+“Nowww... before we get too carried away, I've got a few questions for ya.” Clayton raised his revolver. “Let's start with an easy one. Who sent ya?”
 
 Another deafening crack echoed through the woods. The creature recoiled, clutching its thigh.
 
-The creature stared at him.
+“Excuse me?” It stared at him.
 
-“Excuse me?”
+“You heard me.” The cowboy kept his revolver trained on the predator. “Fella like yourself doesn't usually come topside and start huntin' college girls.”
 
-“You heard me.”
+“I answer to no one,” the creature replied.
 
-The cowboy kept his revolver trained on him.
+“Uh-huh. Heard that one before,” Clayton remarked.
 
-“Fella like yourself doesn't usually come topside and start huntin' college girls.”
+The creature straightened itself, its injured leg trembling beneath its weight. “She's mine.”
 
-“I answer to no one.”
+“Yours?” The cowboy tilted his head, letting the word linger. “See... that's where you and I ain't gonna get along. Now, I'm gonna make you a mighty generous offer.”
 
-“Uh-huh. Heard that one before.”
+He retrieved a pair of handcuffs from beneath his coat and held them up. “You answer my questions, put these nice little bracelets on, and we all get to walk outta here.”
 
-The creature straightened itself, its injured leg trembling beneath its weight.
+“And if I refuse?” the creature asked.
 
-“She's mine.”
+“Wellll... walkin' becomes optional,” Clayton replied.
 
-“Yours?”
+For a moment, it looked as though the creature might actually surrender. Then its attention shifted toward me.
 
-The cowboy tilted his head, letting the word linger.
+“Eyes on me, partner.” Clayton tucked the handcuffs away.
 
-“See... that's where you and I ain't gonna get along.”
-
-“Now, I'm gonna make you a mighty generous offer.”
-
-He retrieved a pair of handcuffs from beneath his coat.
-
-“You answer my questions, put these nice little bracelets on, and we all get to walk outta here.”
-
-“And if I refuse?”
-
-The cowboy slowly raised his revolver.
-
-“Wellll... walkin' becomes optional.”
-
-For a moment, I wondered if the creature might actually surrender.
-
-Then its attention shifted toward me.
-
-The cowboy noticed.
-
-“Eyes on me, partner.”
-
-The creature lunged.
-
-The revolver went off again, but this time the creature barely reacted. It collided with the cowboy, sending both of them crashing through a cluster of young trees.
-
-Branches snapped beneath their weight.
+The creature lunged. The revolver went off again, but this time the creature barely reacted. It collided with the cowboy, sending both of them crashing through a cluster of young trees. Branches snapped beneath their weight.
 
 Oh, God.
 
-I pressed my palms into the snow, desperately trying to push myself upright. The cuts along my palm burned against the frozen ground.
-
-This time, my arms supported my weight.
-
-I managed to get onto my knees before a wave of dizziness forced me to stop. I stayed there for a moment, breathing slowly until the trees stopped swaying.
+I pressed my palms into the snow, desperately trying to push myself upright. The cuts along my palm burned against the frozen ground. This time, my arms supported my weight. I managed to get onto my knees before a wave of dizziness forced me to stop. I stayed there, breathing slowly until the trees stopped swaying.
 
 At least that was an improvement.
 
-Somewhere beyond the broken branches, the creature let out a furious roar.
+Somewhere beyond the broken branches, the creature let out a furious roar. Another gunshot followed. I flinched, instinctively bringing my hands to my ears.
 
-Another gunshot followed.
-
-I flinched, instinctively bringing my hands to my ears.
-
-Something caught my attention.
-
-My fingernails had returned to normal, and the small cuts across my palm were already beginning to close.
-
-I ran my thumb across them.
-
-Seriously? Now?
+Something caught my attention. My fingernails had returned to normal, and the small cuts across my palm were already beginning to close. I ran my thumb across them. Seriously? Now?
 
 I wasn't about to complain, but a little explanation would've been nice.
 
 “Holy shit,” Lucas whispered.
 
-The cowboy emerged from between the trees, brushing pieces of bark from his coat. His hat was noticeably crooked.
+The cowboy emerged from between the trees, brushing pieces of bark from his coat. His hat was noticeably crooked, and the torn leather flapped against his leg.
 
-“Well, that was unpleasant.”
+“Well, that was unpleasant.” He straightened his hat.
 
-He straightened it.
+The creature followed him, dragging its injured leg through the snow. Except it wasn't dragging it nearly as much as before.
 
-The creature followed him, dragging its injured leg through the snow.
+Clayton stopped brushing off his coat. “Huh...”
 
-Except it wasn't dragging it nearly as much as before.
+Blood still covered the creature's clothing, but the wound on its shoulder appeared much smaller than it had been moments earlier.
 
-The cowboy noticed too.
+“Now, that ain't somethin' you see every day,” Clayton remarked.
 
-He stopped brushing off his coat.
+A grin spread across the creature's face. “You have no idea what she has given me.”
 
-“Huh...”
+Clayton's expression changed. He briefly looked in my direction. “How much did you take?”
 
-The cowboy studied the creature's wounded shoulder.
-
-Blood still covered its clothing, but the wound appeared considerably smaller than it had been moments earlier.
-
-“Now, that ain't somethin' you see every day.”
-
-A grin spread across the creature's face.
-
-“You have no idea what she has given me.”
-
-The cowboy's expression changed.
-
-He briefly looked in my direction.
-
-“How much did you take?”
-
-The creature extended its arms, admiring its claws.
-
-“Not nearly enough.”
+“Not nearly enough.” The creature extended its arms, admiring its claws.
 
 My stomach tightened.
 
-The cowboy slipped the handcuffs back beneath his coat.
-
-“Right.”
+“Right,” Clayton said, his hand settling against his coat where he'd put the cuffs.
 
 Something about the way he said it made me uneasy.
 
-I shifted my weight against a nearby tree and slowly pulled myself upright. My legs were still trembling, but they no longer felt as though they were about to give out beneath me.
+I shifted my weight against a nearby tree and pulled myself upright. My legs were still trembling, but they no longer felt as though they were about to give out beneath me. A familiar warmth began spreading through my chest. God, I'd missed that feeling.
 
-A familiar warmth began spreading through my chest.
+“Stella?” Emma called.
 
-God, I'd missed that feeling.
+I turned toward her. She was staring at me, her lips slightly parted.
 
-“Stella?”
+“I'm okay, Em,” I assured her.
 
-I turned toward Emma.
+“Don't push yourself,” she said.
 
-She was staring at me, her lips slightly parted.
+“I won't.” I looked down at my hands.
 
-“I'm okay, Em.”
+The creature spread its wings again. “You could walk away, human. I have no interest in you.”
 
-“Don't push yourself.”
+“Mmm... tempting.” Clayton adjusted the brim of his hat. “Unfortunately for you, I'm a workin' man.”
 
-I looked down at my hands.
+The creature charged him again. This time, the cowboy moved much faster. I barely caught the movement of his coat before he was standing several feet from where he'd been a moment earlier. The creature struck empty ground, sending snow and dirt into the air. Wait. How the hell had he moved that fast?
 
-“I won't.”
+“All right, partner.” Clayton's expression hardened. “I'm gonna say this real slow, so there ain't no misunderstandin'.”
 
-The creature spread its wings again.
+He raised his revolver. “On. Your. Knees.”
 
-“You could walk away, human. I have no interest in you.”
+The creature dug its claws into the ground and turned toward him. Then its gaze shifted to Emma and Lucas.
 
-“Mmm... tempting.”
+“Perhaps I should finish the elf first,” it suggested.
 
-He adjusted the brim of his hat.
-
-“Unfortunately for you, I'm a workin' man.”
-
-The creature charged him again.
-
-This time, the cowboy moved considerably faster.
-
-I barely caught the movement of his coat before he was standing several feet from where he'd been a moment earlier. The creature struck empty ground, sending snow and dirt into the air.
-
-Wait.
-
-How the hell had he moved that fast?
-
-“All right, partner.”
-
-The cowboy's expression hardened.
-
-“I'm gonna say this real slow, so there ain't no misunderstandin'.”
-
-He raised his revolver.
-
-“On. Your. Knees.”
-
-The creature dug its claws into the ground.
-
-It slowly turned toward him.
-
-Then it looked at Emma and Lucas.
-
-“Perhaps I should finish the elf first.”
-
-The cowboy's jaw tightened.
-
-“Don't.”
+Clayton's jaw tightened. “Don't.”
 
 The creature smiled.
 
 It was no longer looking at him.
 
-The creature turned toward Emma and Lucas, spreading its wings.
+The creature turned toward Emma and Lucas, spreading its wings. The cowboy's revolver thundered. The creature stumbled, one of its wings folding awkwardly against its back.
 
-The cowboy's revolver thundered.
+“Now, I distinctly remember tellin' you not to do that,” Clayton said.
 
-The creature stumbled, one of its wings folding awkwardly against its back.
+It twisted around, reaching behind itself to inspect the injured wing. “You're wasting your ammunition.”
 
-“Now, I distinctly remember tellin' you not to do that.”
+“Yeah... startin' to notice that,” he replied.
 
-It twisted around, reaching behind itself to inspect the injured wing.
+I watched as the edges of the torn membrane slowly drew together. It wasn't instantaneous, but it was happening quickly enough that I could actually see it. Apparently, I wasn't the only one having a miraculous recovery this evening.
 
-“You're wasting your ammunition.”
-
-“Yeah... startin' to notice that.”
-
-I watched as the edges of the torn membrane slowly drew together. It wasn't instantaneous, but it was happening quickly enough that I could actually see it.
-
-Apparently, I wasn't the only one having a miraculous recovery this evening.
-
-The cowboy studied the creature for a moment.
-
-“Didn't reckon you'd taken quite that much.”
+“Didn't reckon you'd taken quite that much.” Clayton watched the damaged wing.
 
 “You cannot imagine what it feels like.” The creature flexed its fingers, the joints cracking as its claws extended. “Even now, I can feel her power coursing through me.”
 
-Its violet eyes settled on me.
+Its violet eyes settled on me. “And there's still so much more.”
 
-“And there's still so much more.”
+My stomach clenched. I wrapped an arm around myself, the other braced against the tree.
 
-My stomach turned. I wrapped an arm around myself, the other braced against the tree.
-
-The cowboy reloaded his revolver, his attention never straying far from the creature.
-
-“All right... Let's try a different question. How'd you find her?”
+The cowboy reloaded his revolver, his attention never straying far from the creature. “All right... Let's try a different question. How'd you find her?”
 
 The creature said nothing.
 
-“Somebody point you in her direction? Give you a name, perhaps?”
+“Somebody point you in her direction? Give you a name, perhaps?” Clayton continued.
 
-“Wouldn't you like to know?”
+“Wouldn't you like to know?” it replied.
 
-“Well, that's generally why a fella asks a question.”
+“Well, that's generally why a fella asks a question,” Clayton replied.
 
-The creature laughed, then lunged.
-
-The cowboy fired, but the creature was already upon him. It caught his arm and drove him backward into a tree, loose bark and snow tumbling down around them.
-
-The revolver fell into the snow.
+The creature laughed, then lunged. Clayton fired, but the creature was already upon him. It caught his arm and drove him backward into a tree, loose bark and snow tumbling down around them. The revolver fell into the snow.
 
 “Shit!” Lucas shouted.
 
-The creature seized the cowboy by the throat.
-
-“Let's see what you have to offer.”
+The creature seized the cowboy by the throat. “Let's see what you have to offer.”
 
 Oh, no.
 
@@ -435,65 +245,39 @@ I pushed away from the tree, nearly stumbling as my knee gave way.
 
 “Stella, don't!” Emma cried.
 
-I caught myself against the trunk.
+I caught myself against the trunk, pain flaring along my shoulder.
 
-The cowboy grabbed the creature's wrist.
+The cowboy grabbed the creature's wrist. “Nowww... I wouldn't recommend that.”
 
-“Nowww... I wouldn't recommend that.”
+The creature tightened its grip. A hungry smile spread across its face, but before it could do anything else, Clayton wrenched its hand away. There was a sharp crack. The creature cried out and stumbled backward, clutching its arm.
 
-The creature tightened its grip. A hungry smile spread across its face, but before it could do anything else, the cowboy wrenched its hand away.
-
-There was a sharp crack.
-
-The creature cried out and stumbled backward, clutching its arm.
-
-The cowboy stepped away from the tree and rubbed his throat.
-
-I stared at him.
-
-How the hell had he done that?
+Clayton stepped away from the tree and rubbed his throat. I stared at him. How the hell had he done that?
 
 The creature backed away, its injured arm hanging at its side.
 
-The cowboy retrieved his revolver from the snow.
+“Now, are we done with this little demonstration?” Clayton retrieved his revolver from the snow.
 
-“Now, are we done with this little demonstration?”
-
-The creature's breathing had become noticeably heavier. Its eyes darted between him and my friends.
+The predator's breathing had become noticeably heavier. Its eyes darted between him and my friends. It flexed its injured hand, the fingers moving stiffly at first before curling into a fist.
 
 I took another step, testing my balance. My legs were finally beginning to feel like they belonged to me again, although my throat still hurt every time I swallowed.
 
 The creature suddenly bolted toward Emma.
 
-“EMMA!”
+“EMMA!” I screamed.
 
 Lucas scrambled in front of her, one arm wrapped around his ribs.
 
-The cowboy fired.
+Clayton fired. The creature stumbled but kept moving.
 
-The creature stumbled but kept moving.
+“Goddammit!” Clayton moved so quickly that I barely registered him crossing the distance between them. He caught the creature from the side, sending it crashing into the snow before it could reach Lucas.
 
-“Goddammit!”
-
-The cowboy moved so quickly that I barely registered him crossing the distance between them. He caught the creature from the side, sending it crashing into the snow before it could reach Lucas.
-
-He planted a boot against its chest.
-
-For a second, I thought he might reach for the handcuffs again.
-
-Both of the creature's hands seized his leg. With a guttural roar, it began forcing his boot upward. The cowboy's foot slipped in the snow, and the creature's wings beat against the ground, throwing loose powder into the air.
-
-He was losing his hold on it.
+He planted a boot against its chest. For a second, I thought he might reach for the handcuffs again. Both of the creature's hands seized his leg. With a guttural roar, it began forcing his boot upward. Clayton's foot slipped in the snow, and the creature's wings beat against the ground, throwing loose powder into the air. He was losing his hold on it.
 
 Lucas pulled Emma closer against the tree.
 
-The cowboy's jaw tightened.
+“Son...” Clayton's jaw tightened as he let the word linger. “I gave you every damn opportunity.”
 
-“Son...” He let the word linger. “I gave you every damn opportunity.”
-
-He raised his revolver.
-
-“Should've taken the bracelets.”
+He raised his revolver. “Should've taken the bracelets.”
 
 Fire curled around his hand, winding its way along the revolver. Beneath the flames, the weapon began to change. Its barrel elongated, its frame expanded, and intricate golden markings emerged across the dark metal.
 
@@ -505,304 +289,236 @@ The creature strained against the cowboy's leg, both hands still gripping it.
 
 He pulled the trigger.
 
-A thunderous boom shook the woods.
-
-Crimson and golden fire erupted from the barrel, twisting around a brilliant stream of white light. For the briefest moment, every tree surrounding us was illuminated in magnificent color, each branch outlined against the night.
-
-It was beautiful.
+A thunderous boom shook the woods. Crimson and golden fire erupted from the barrel, twisting around a brilliant stream of white light. For the briefest moment, every tree surrounding us was illuminated in magnificent color, each branch outlined against the night. It was beautiful.
 
 And absolutely horrifying.
 
-The creature's head exploded. Its body convulsed beneath the cowboy's boot before falling limp, blood staining the surrounding snow.
+The creature's head exploded. Its body convulsed beneath the cowboy's boot before falling limp, blood staining the surrounding snow. I stood there, my mouth hanging open, ears ringing from the blast. The smell of burnt flesh reached me a moment later, and I quickly covered my nose. Emma recoiled against Lucas, gripping his sleeve. He stared at the creature, still clutching his ribs.
 
-I stood there, my mouth hanging open, ears ringing from the blast. The smell of burnt flesh reached me a moment later, and I quickly covered my nose.
+Clayton lifted his boot and watched the body for several seconds. A thin ribbon of fire passed over his weapon as it contracted, the golden markings disappearing until it once again resembled an ordinary revolver.
 
-Emma recoiled against Lucas, gripping his sleeve. He stared at the creature, still clutching his ribs.
+“Damn shame.” He holstered his weapon. “Would've liked to know who sent the bastard.”
 
-The cowboy lifted his boot and watched the body for several seconds. A thin ribbon of fire passed over his weapon as it contracted, the golden markings disappearing until it once again resembled an ordinary revolver.
-
-“Damn shame.”
-
-He holstered his weapon.
-
-“Would've liked to know who sent the bastard.”
-
-He turned toward Emma and Lucas.
-
-“All right, folks. Let's see what kinda mess we've got here.”
+He turned toward Emma and Lucas. “All right, folks. Let's see what kinda mess we've got here.”
 
 He took two steps before stopping, his attention settling on me.
 
 I was standing without holding onto the tree.
 
-His eyebrows rose beneath the brim of his hat. He glanced toward Emma, who looked back at him but said nothing.
-
-“Well, I'll be damned.”
+“Already back on your feet, huh?” Clayton looked me over before exchanging a brief look with Emma.
 
 “What?” My voice came out rougher than I'd expected.
 
-He studied me for another moment before shaking his head.
-
-“Darlin'... you and I are gonna have one hell of a conversation.”
+He studied me for another moment before shaking his head. “Darlin'... you and I are gonna have one hell of a conversation.”
 
 “Can somebody please explain what the hell is going on?” Lucas asked.
 
 “Reckon you're owed an explanation.” The cowboy approached him and crouched beside Emma. “But let's get everybody patched up first.”
 
-Emma tried to straighten herself as he reached for her.
+“I can walk,” Emma insisted, trying to straighten herself as he reached for her.
 
-“I can walk.”
-
-“Mmm-hmm. I'm sure you can.”
+“Mmm-hmm. I'm sure you can,” Clayton replied.
 
 She didn't even manage to get her feet beneath her before he slipped an arm behind her back and another beneath her knees, lifting her effortlessly from the ground.
 
-“Hey!”
+“Hey!” Emma protested.
 
-“Save your breath, little lady. You ain't impressin' anybody.”
+“Save your breath, little lady. You ain't impressin' anybody,” he told her.
 
 Emma opened her mouth to protest, then apparently reconsidered, resting her head against his shoulder.
 
-The cowboy turned toward Lucas.
+Clayton turned toward Lucas. “How're you feelin', son?”
 
-“How're you feelin', son?”
+“Like I got hit by a truck,” Lucas muttered.
 
-“Like I got hit by a truck.”
+“Breathin' all right?” Clayton asked.
 
-“Breathin' all right?”
+“It hurts.” Lucas pressed his hand against his chest.
 
-“It hurts.”
-
-“Any dizziness?”
+“Any dizziness?” Clayton asked.
 
 Lucas shook his head.
 
-“All right. Think you can make it to my car?”
+“All right. Think you can make it to my car?” Clayton continued.
 
-“Yeah. Probably.”
+“Yeah. Probably,” Lucas answered.
 
-The cowboy looked at me next.
+“And you?” The cowboy looked at me next.
 
-“And you?”
+“Better, actually,” I replied.
 
-“Better, actually.”
+“Anything still hurtin'?” He looked me over.
 
-He studied me for a moment.
+“My throat. My back. Pretty much everything else, just not nearly as bad as before,” I admitted.
 
-“Anything still hurtin'?”
+“Well... that's good to hear,” Clayton replied.
 
-“My throat. My back. Pretty much everything else, just considerably less than before.”
-
-“Well... ain't that somethin'.”
-
-Lucas used the tree to pull himself upright, grimacing as he straightened. I moved beside him and offered my shoulder for support.
-
-Somehow, I'd gone from needing his help to helping him.
-
-I wasn't entirely sure how I felt about that.
+Lucas used the tree to pull himself upright, grimacing as he straightened. I moved beside him and offered my shoulder for support. Somehow, I'd gone from needing his help to helping him. I wasn't entirely sure how I felt about that.
 
 “Wait,” Emma said weakly. “My daggers.”
 
-I spotted something reflecting the moonlight near the tree where she'd fought the creature. After a little searching, I recovered both blades from the snow.
+I spotted something reflecting the moonlight near the tree where she'd fought the creature. Lucas braced himself against the tree while I searched the snow and recovered both blades. They were surprisingly heavy.
 
-They were surprisingly heavy.
+“Got them.” I held them up for Emma to see.
 
-I held them up for Emma to see.
+“Thank you,” she murmured.
 
-“Got them.”
+Clayton adjusted his hold on Emma so she could reach inside her coat. I handed her the daggers one at a time, and she carefully secured them beneath it. I returned to Lucas and helped him away from the tree.
 
-“Thank you.”
+As we began making our way back through the woods, I glanced toward the creature's motionless body. “Are we seriously just leaving that thing here?”
 
-Emma took the daggers from me and carefully secured them beneath her coat.
+“For now,” Clayton replied.
 
-As we began making our way back through the woods, I glanced toward the creature's motionless body.
+“What if somebody finds it?” I asked.
 
-“Are we seriously just leaving that thing here?”
+“I'll have somebody take care of it,” he assured me.
 
-“For now.”
+He said it with the same casual certainty someone might use when discussing a garbage pickup. I decided not to ask.
 
-“What if somebody finds it?”
-
-“I'll have somebody take care of it.”
-
-He said it with the same casual certainty someone might use when discussing a garbage pickup.
-
-I decided not to ask.
-
-The walk back seemed considerably longer than our desperate sprint into the woods. Lucas leaned against me whenever the ground became uneven, and I could feel him tense every time he took a particularly deep breath.
+The walk back seemed much longer than our desperate sprint into the woods. Lucas leaned against me whenever the ground became uneven, and I could feel him tense every time he took a particularly deep breath.
 
 “Where the hell did you come from, anyway?” I asked the cowboy.
 
-“Across the street.”
+“Across the street,” he answered.
 
-“You were following us?”
+“You were following us?” I asked.
 
-“Sure was.”
+“Sure was,” Clayton replied.
 
-“At least you're admitting it.”
+“At least you're admitting it,” I muttered.
 
-“Your mama asked me to keep an eye on ya.”
+“Your mama asked me to keep an eye on ya,” he explained.
 
-I stopped walking.
+“She WHAT?” I stopped walking.
 
-“She WHAT?”
+“Keep movin', darlin',” Clayton called over his shoulder.
 
-“Keep movin', darlin'.”
-
-I stared at the back of his hat.
-
-Of course.
-
-Of course my mother had hired a cowboy to babysit me.
+I stared at the back of his hat. Of course. Of course my mother had hired a cowboy to babysit me.
 
 “By the time I got across the street, y'all had disappeared into the woods,” he continued. “Took me a little longer than I'd have liked to find ya.”
 
-His gaze dropped toward Emma.
-
-“Considerably longer.”
+His gaze dropped toward Emma. “Considerably longer.”
 
 For the first time since I'd met him, he sounded genuinely bothered.
 
-Eventually, the trees gave way to the restaurant parking lot. My Jeep was still parked where we'd left it, looking entirely ordinary despite everything that had just happened.
+Eventually, the trees gave way to the restaurant parking lot. My Jeep was still parked where we'd left it, looking entirely ordinary despite everything that had just happened. Across the street sat the familiar gold Trans Am. You've got to be kidding me.
 
-Across the street sat the familiar gold Trans Am.
+“That's yours?” I asked.
 
-You've got to be kidding me.
-
-“That's yours?”
-
-“Sure is.”
+“Sure is,” Clayton confirmed.
 
 The cowboy carried Emma across the street. I hurried ahead of him and opened the passenger-side door.
 
-“Y'all climb in the back.”
+“Y'all climb in the back,” he instructed.
 
-“What about my Jeep?”
+“What about my Jeep?” I asked.
 
-“It's a Jeep. It'll survive the night.”
+“It's a Jeep. It'll survive the night,” Clayton replied.
 
-I tilted the passenger seat forward and helped Lucas climb into the back, trying not to put any additional pressure on his ribs. Once I was inside, the cowboy returned the seat to its original position and carefully lowered Emma into it.
+I tilted the passenger seat forward and helped Lucas climb into the back, trying not to put any additional pressure on his ribs. Once I was inside, Clayton returned the seat to its original position and carefully lowered Emma into it. He helped her fasten her seat belt and shut the door while Lucas and I buckled up in the back.
 
 The interior smelled faintly of leather and old coffee. The dashboard was covered in analog gauges, and the radio looked like something my grandfather would've owned.
 
-The cowboy climbed into the driver's seat and started the engine. The entire car rumbled beneath us.
+Clayton climbed into the driver's seat, shut his door and fastened his seat belt before starting the engine. The entire car rumbled beneath us.
 
-“Merlin.”
+“Merlin,” he called.
 
 A brief crackle came from the speakers.
 
-“Good evening, Marshal. How may I be of assistance?”
+“Good evening, Marshal. How may I be of assistance?” a refined British voice responded.
 
 I nearly jumped out of my seat.
 
-“Scan the passengers. Gimme an assessment.”
+“Scan the passengers. Gimme an assessment,” Clayton instructed.
 
-“Certainly.”
+“Certainly,” the voice replied.
 
 A faint blue light swept across the interior of the car. A strange tingling sensation traveled across my skin before disappearing.
 
-“Three passengers identified. Beginning with the front passenger. Emma, royal wood elf, princess of—”
+“Three passengers identified. Beginning with the front passenger. Emma, royal wood elf, princess of—” Merlin began.
 
 “Princess?!” Lucas exclaimed.
 
-Emma closed her eyes.
-
-Oh, we were definitely having a conversation later.
+Emma closed her eyes. Oh, we were definitely having a conversation later.
 
 “Magical reserves critically depleted,” Merlin continued. “Physical exhaustion is severe. Immediate mana restoration and adequate rest are strongly advised.”
 
-“Figured as much.”
+“Figured as much,” Clayton muttered.
 
-“Rear passenger, Lucas. Human male. No detectable magical energy. Significant bruising surrounding the thoracic region, with a suspected rib fracture. Further medical examination is recommended.”
+“Rear passenger, Lucas. Human male. No detectable magical energy. Significant bruising surrounding the thoracic region, with a suspected rib fracture. Further medical examination is recommended,” Merlin reported.
 
-Lucas frowned.
+Lucas frowned. “Did your car just give me a medical diagnosis?”
 
-“Did your car just give me a medical diagnosis?”
+“A preliminary assessment, young man. I am considerably more sophisticated than an ordinary automobile,” Merlin replied.
 
-“A preliminary assessment, young man. I am considerably more sophisticated than an ordinary automobile.”
+“Go on, Merlin.” Clayton tapped his fingers against the steering wheel.
 
-The cowboy tapped his fingers against the steering wheel.
+“Final passenger. Stella Aurelia Solauris. Magical signature confirmed. Royal designation, Pri—” Merlin began.
 
-“Go on, Merlin.”
-
-“Final passenger. Stella Aurelia Solauris. Magical signature confirmed. Royal designation, Pri—”
-
-“Merlin!”
+“Merlin!” Clayton barked.
 
 The sudden change in his tone made me jump.
 
-“Just give me her damn medical assessment. I ain't got all night.”
+“Just give me her damn medical assessment. I ain't got all night,” he added.
 
 A brief silence followed.
 
-“Of course, Marshal.”
+“Of course, Marshal,” Merlin responded.
 
-Emma glanced toward him, but he remained focused on the windshield.
+Emma glanced toward Clayton, but he remained focused on the windshield.
 
-“Multiple physical injuries in various stages of accelerated recovery. Magical reserves are replenishing at an extraordinary rate. Continued observation is advised, although her condition appears to be stabilizing.”
+“Multiple physical injuries in various stages of accelerated recovery. Magical reserves are replenishing at an extraordinary rate. Continued observation is advised, although her condition appears to be stabilizing,” Merlin reported.
 
-“Good. Arrange medical assistance in my private quarters.”
+“Good. Arrange medical assistance in my private quarters,” Clayton said.
 
-“Already underway, sir.”
+“Already underway, sir,” Merlin replied.
 
-“Much obliged. Put in a cleanup order with the local precinct while you're at it.”
+“Much obliged. Put in a cleanup order with the local precinct while you're at it,” Clayton added.
 
-“Nature of the incident?”
+“Nature of the incident?” Merlin asked.
 
-“Deceased Mana Vampire. Woods behind the restaurant. Bit of a mess.”
+“Deceased Mana Vampire. Woods behind the restaurant. Bit of a mess,” Clayton answered.
 
-“Define ‘a bit,’ Marshal.”
+“Define ‘a bit,’ Marshal,” Merlin requested.
 
-“Wellll... let's just say they ain't gonna need a stretcher.”
+“Wellll... let's just say they ain't gonna need a stretcher,” Clayton replied.
 
-“Charming. I'll notify the appropriate personnel and request immediate containment.”
+“Charming. I'll notify the appropriate personnel and request immediate containment,” Merlin said dryly.
 
-“Appreciate it.”
+“Appreciate it,” Clayton replied.
 
-Lucas leaned forward between the seats.
+Lucas leaned forward between the seats. “Wait. You have people who clean up this kind of stuff?”
 
-“Wait. You have people who clean up this kind of stuff?”
+“Sure do,” Clayton answered.
 
-“Sure do.”
+“How often does this happen?” Lucas asked.
 
-“How often does this happen?”
+“More often than I'd care to admit,” Clayton replied.
 
-“More often than I'd care to admit.”
-
-Lucas slowly leaned back into his seat.
-
-“Jesus Christ.”
+Lucas eased himself back into his seat. “Jesus Christ.”
 
 “Okay, hold on.” I leaned forward. “Can we go back to the part where Emma's apparently a princess?”
 
 “No,” Emma mumbled.
 
-“Oh, we're absolutely going back to that.”
+“Oh, we're absolutely going back to that,” I told her.
 
-The cowboy chuckled.
-
-“Wellll... reckon somebody's got some explainin' to do.”
+The cowboy chuckled. “Wellll... reckon somebody's got some explainin' to do.”
 
 Emma gave him a decidedly unfriendly look.
 
-“Merlin, get me to an entrance where I can pull right up to the door. Somewhere quiet.”
+“Merlin, get me to an entrance where I can pull right up to the door. Somewhere quiet,” Clayton instructed.
 
-“Calculating the most discreet route to your residence.”
+“Calculating the most discreet route to your residence,” Merlin replied.
 
-Lucas leaned toward the dashboard, studying the radio.
-
-“How is this even possible? This thing's from the seventies.”
+Lucas leaned toward the dashboard, studying the radio. “How is this even possible? This thing's from the seventies.”
 
 “1978,” the cowboy corrected.
 
 “I would also appreciate not being referred to as a thing,” Merlin added.
 
-Lucas slowly leaned back.
+Lucas leaned back.
 
-I looked at him.
-
-He looked at me.
-
-Neither of us knew what to say.
+I looked at him. He looked at me. Neither of us knew what to say.
 
 The cowboy pulled onto the road, leaving the restaurant behind us.

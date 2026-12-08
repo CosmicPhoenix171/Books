@@ -13,9 +13,7 @@ A bright light passed over my eyes, causing me to squint.
 
 “There we go. Stay with us, okay?”
 
-I blinked several times, struggling to make sense of the unfamiliar faces above me.
-
-Someone was holding my leg.
+I blinked several times, struggling to make sense of the unfamiliar faces above me. Someone was holding my leg.
 
 It hurt.
 
@@ -25,19 +23,13 @@ God, it hurt.
 
 “I'm right here, sweetie. I've got your hand,” Emma assured me.
 
-I felt her fingers close around mine.
-
-I tried turning my head toward her voice, but I couldn't seem to keep my eyes open.
+I felt her fingers close around mine. I tried turning my head toward her voice, but I couldn't seem to keep my eyes open.
 
 “She’s losing consciousness again.”
 
 Everything went black.
 
-A sudden jolt brought me back.
-
-I was moving.
-
-The night sky disappeared as I was lifted into something brightly illuminated. Several people were talking around me, their voices overlapping.
+A sudden jolt brought me back. I was moving. The night sky disappeared as I was lifted into something brightly illuminated. Several people were talking around me, their voices overlapping.
 
 “Watch her leg.”
 
@@ -51,19 +43,9 @@ I struggled to form the words.
 
 “Good, Stella. You're in an ambulance. We're taking you to the hospital, okay?”
 
-Hospital?
+Hospital? Why was I going to the hospital? I tried remembering what had happened, but my thoughts were disjointed and difficult to follow.
 
-Why was I going to the hospital?
-
-I tried remembering what had happened, but my thoughts were disjointed and difficult to follow.
-
-The nightclub.
-
-Emma.
-
-The man.
-
-The gun.
+The nightclub. Emma. The man. The gun.
 
 Oh, God.
 
@@ -81,25 +63,17 @@ The voices gradually faded again.
 
 Darkness.
 
-When I opened my eyes again, the ambulance was moving. I could faintly hear the siren over the noise of the engine.
-
-Something was wrapped tightly around my arm, and I could feel a strange pressure against my injured leg.
+When I opened my eyes again, the ambulance was moving. I could faintly hear the siren over the noise of the engine. Something was wrapped tightly around my arm, and I could feel a strange pressure against my injured leg.
 
 “Blood pressure's coming up.”
 
 “Stella? Can you hear me?”
 
-I wanted to answer.
-
-I really did.
-
-But I was so unbelievably tired.
+I wanted to answer. I really did. But I was so unbelievably tired.
 
 I closed my eyes.
 
-The next thing I remembered was staring at a series of bright rectangular ceiling lights passing overhead.
-
-People were moving quickly beside me.
+The next thing I remembered was staring at a series of bright rectangular ceiling lights passing overhead. People were moving quickly beside me.
 
 “Female, gunshot wound to the left thigh. Intermittent loss of consciousness.”
 
@@ -109,57 +83,25 @@ Someone leaned over me.
 
 “Stella, you're at the hospital now. We're going to take care of you.”
 
-I felt several hands moving me.
-
-Someone asked me another question.
-
-I couldn't remember what it was.
-
-I couldn't even remember whether I'd answered.
+I felt several hands moving me. Someone asked me another question. I couldn't remember what it was. I couldn't even remember whether I'd answered.
 
 Everything faded away once more.
 
 ...
 
-A steady beeping sound eventually pulled me from what felt like an incredibly deep sleep.
-
-I slowly opened my eyes.
-
-The room was dimly lit, with a faint glow coming from the equipment beside me. I could smell something sterile and unfamiliar.
-
-For several seconds, I simply stared at the ceiling.
-
-Where was I?
+A steady beeping sound eventually pulled me from what felt like an incredibly deep sleep. I slowly opened my eyes. The room was dimly lit, with a faint glow coming from the equipment beside me. I could smell something sterile and unfamiliar. For several seconds, I simply stared at the ceiling. Where was I?
 
 I tried shifting into a more comfortable position, only to discover several wires attached to me and an IV secured to my arm.
 
-Oh.
+Oh. Right. The hospital.
 
-Right.
+I turned my head and noticed Emma sitting beside my bed. She was slumped forward in a chair, her head resting against the edge of my mattress. One of her hands was tucked beneath her cheek, while the other was loosely wrapped around mine. She was asleep. Her blue hair was an absolute mess, and what remained of her makeup was smudged beneath her eyes. She looked exhausted. How long had she been sitting there?
 
-The hospital.
-
-I turned my head and noticed Emma sitting beside my bed.
-
-She was slumped forward in a chair, her head resting against the edge of my mattress. One of her hands was tucked beneath her cheek, while the other was loosely wrapped around mine.
-
-She was asleep.
-
-Her blue hair was an absolute mess, and what remained of her makeup was smudged beneath her eyes.
-
-She looked exhausted.
-
-How long had she been sitting there?
-
-I gently squeezed her hand.
-
-Emma stirred slightly.
+I gently squeezed her hand. Emma stirred slightly.
 
 “Emma?” I whispered.
 
-Her eyes fluttered open.
-
-For a moment, she simply stared at me.
+Her eyes fluttered open. For a moment, she simply stared at me.
 
 “Stella?” Emma whispered.
 
@@ -169,9 +111,7 @@ I managed a small smile.
 
 “Oh, my God.” Emma's eyes immediately filled with tears. “Oh, thank God!”
 
-She practically launched herself out of the chair.
-
-Emma leaned over the bed and wrapped her arms around me, careful not to disturb the wires attached to my chest.
+She practically launched herself out of the chair. Emma leaned over the bed and wrapped her arms around me, careful not to disturb the wires attached to my chest.
 
 “I was so scared, Stella,” Emma whispered, burying her face against my shoulder.
 
@@ -195,19 +135,11 @@ Emma glanced toward the clock mounted on the wall.
 
 “It's almost eight in the morning,” Emma replied.
 
-Eight?
+Eight? The last thing I clearly remembered was standing outside the nightclub.
 
-The last thing I clearly remembered was standing outside the nightclub.
+I stared down at the blankets covering my legs. The memories gradually came back to me.
 
-I stared down at the blankets covering my legs.
-
-The memories gradually came back to me.
-
-The broken necklace.
-
-The man screaming.
-
-The blood on my jeans.
+The broken necklace. The man screaming. The blood on my jeans.
 
 I'd been shot.
 
@@ -221,11 +153,7 @@ I cautiously moved my left leg beneath the blanket.
 
 Nothing.
 
-I tried again.
-
-I'd expected pain. Excruciating pain, considering how much it had hurt the last time I remembered moving it.
-
-But there was nothing.
+I tried again. I'd expected pain. Excruciating pain, considering how much it had hurt the last time I remembered moving it. But there was nothing.
 
 Not even a slight ache.
 
@@ -245,15 +173,9 @@ Emma opened her mouth to respond, then hesitated.
 
 “Well, they probably gave you something for the pain,” Emma suggested, glancing toward my IV.
 
-I supposed that made sense.
+I supposed that made sense. Whatever they'd given me must've been pretty effective.
 
-Whatever they'd given me must've been pretty effective.
-
-I took a moment to look around the room. There was a small television mounted on the wall, a whiteboard with some names scribbled on it, and a narrow window overlooking the hospital parking lot.
-
-Emma's coat was draped over the back of her chair, and beside it sat a familiar purse.
-
-Mom's purse.
+I took a moment to look around the room. There was a small television mounted on the wall, a whiteboard with some names scribbled on it, and a narrow window overlooking the hospital parking lot. Emma's coat was draped over the back of her chair, and beside it sat a familiar purse. Mom's purse.
 
 “Is Mom here?” I asked.
 
@@ -261,9 +183,7 @@ Mom's purse.
 
 “Stella?” came Mom's voice from the doorway.
 
-I immediately turned toward her.
-
-Mom stood there holding a cardboard tray with two cups of coffee and a brown paper bag tucked beneath her arm.
+I immediately turned toward her. Mom stood there holding a cardboard tray with two cups of coffee and a brown paper bag tucked beneath her arm.
 
 “Hey, Mom,” I greeted her with a small smile.
 
@@ -271,15 +191,7 @@ She hurried into the room, setting everything down on the counter before making 
 
 “Oh, sweetheart,” Mom murmured, wrapping her arms around me.
 
-I hugged her back and closed my eyes.
-
-I'd spent most of my life insisting that I was perfectly capable of taking care of myself, but there was something comforting about having her here.
-
-My throat tightened, and I felt tears beginning to well up in my eyes.
-
-I swallowed and took a slow breath.
-
-Surprisingly, the feeling passed almost as quickly as it had come.
+I hugged her back and closed my eyes. I'd spent most of my life insisting that I was perfectly capable of taking care of myself, but there was something comforting about having her here. My throat tightened, and I felt tears beginning to well up in my eyes. I swallowed and took a slow breath. Surprisingly, the feeling passed almost as quickly as it had come.
 
 “I'm okay, Mom,” I reassured her.
 
@@ -291,9 +203,7 @@ Surprisingly, the feeling passed almost as quickly as it had come.
 
 “I'm trying to find a positive here,” I explained.
 
-Mom shook her head and kissed my forehead.
-
-Mom pulled away and carefully examined my face, brushing a few strands of hair behind my ear.
+Mom shook her head and kissed my forehead. Mom pulled away and carefully examined my face, brushing a few strands of hair behind my ear.
 
 “You have no idea how relieved I am to see you awake,” Mom said.
 
@@ -303,9 +213,7 @@ Judging by the tiredness in her eyes, she probably hadn't slept much either.
 
 “Oh, stop that. You have absolutely nothing to apologize for,” Mom insisted.
 
-My attention shifted toward my chest.
-
-The familiar weight of my necklace was gone.
+My attention shifted toward my chest. The familiar weight of my necklace was gone.
 
 “Actually, there is something,” I admitted.
 
@@ -345,9 +253,7 @@ She accepted the bag from Emma and carefully placed it inside her purse.
 
 “Which reminds me, my leg doesn't hurt,” I added, pulling the blanket aside.
 
-A white dressing was secured around my left thigh.
-
-I cautiously bent my knee.
+A white dressing was secured around my left thigh. I cautiously bent my knee.
 
 Still nothing.
 
@@ -359,13 +265,7 @@ Still nothing.
 
 “Let's leave the examination to the doctors, sweetheart,” Mom suggested, gently pulling the blanket back over my leg.
 
-I noticed her exchanging a brief glance with Emma.
-
-There it was again.
-
-That peculiar look they'd occasionally given each other throughout the past week.
-
-It was starting to get on my nerves.
+I noticed her exchanging a brief glance with Emma. There it was again. That peculiar look they'd occasionally given each other throughout the past week. It was starting to get on my nerves.
 
 “Is there something you two aren't telling me?” I asked.
 
@@ -375,13 +275,9 @@ My stomach growled almost immediately.
 
 “Oh! That answers that question!” Emma exclaimed.
 
-I rolled my eyes. She hadn't actually answered mine.
+I rolled my eyes. She hadn't actually answered mine. Whatever they'd given me for the pain hadn't done anything for my appetite.
 
-Whatever they'd given me for the pain hadn't done anything for my appetite.
-
-Before Emma could finish distributing breakfast, there was a gentle knock at the door.
-
-A man in his late forties entered the room. He had short, graying brown hair and rectangular glasses, with a stethoscope around his neck and a tablet in one hand.
+Before Emma could finish distributing breakfast, there was a gentle knock at the door. A man in his late forties entered the room. He had short, graying brown hair and rectangular glasses, with a stethoscope around his neck and a tablet in one hand.
 
 “Good morning, Miss Solauris. I'm Dr. Bennett,” he said. “I was the attending physician when you were brought in last night.”
 
@@ -417,9 +313,7 @@ Dr. Bennett nodded and entered something into his tablet.
 
 “Well, regardless, your blood work looks good, and your vitals have remained stable throughout the morning. We didn't find any significant muscle or vascular damage, and there was no bullet to remove. A few stitches were all you needed,” he explained.
 
-I stared at him.
-
-A few stitches?
+I stared at him. A few stitches?
 
 I vividly remembered the pain I'd experienced in the alley. I couldn't imagine something as minor as a graze hurting that much.
 
@@ -495,15 +389,9 @@ I'd barely managed to take two bites of my sandwich when another knock came from
 
 “Hope I'm not interruptin' breakfast.”
 
-I stopped chewing.
+I stopped chewing. I recognized that gravelly Southern drawl almost immediately.
 
-I recognized that gravelly Southern drawl almost immediately.
-
-I slowly turned toward the door.
-
-Standing there was a man wearing a long brown leather coat, worn cowboy boots and a weathered cowboy hat.
-
-He tipped his hat toward me.
+I slowly turned toward the door. Standing there was a man wearing a long brown leather coat, worn cowboy boots and a weathered cowboy hat. He tipped his hat toward me.
 
 “Well, if it ain't the little lady from the college,” he greeted me with an amused smile.
 
@@ -531,19 +419,13 @@ The man reached inside his coat and retrieved a leather identification holder, f
 
 “Deputy U.S. Marshal Clayton Blackwood,” he introduced himself. “Though I reckon your daughter's got herself another name for me.”
 
-Mom looked at me curiously.
-
-Emma was visibly struggling to contain herself.
+Mom looked at me curiously. Emma was visibly struggling to contain herself.
 
 “Don't,” I warned.
 
 “Discount cowboy,” Emma blurted out before bursting into laughter.
 
-I closed my eyes.
-
-Wonderful.
-
-Absolutely wonderful.
+I closed my eyes. Wonderful. Absolutely wonderful.
 
 “Stella Aurelia Solauris!” Mom exclaimed, looking at me in disbelief.
 
@@ -571,9 +453,7 @@ He retrieved a small notebook and a pen from his coat.
 
 “Why don't you walk me through what happened? Take your time. We ain't in any hurry,” he said.
 
-I set my breakfast sandwich aside and began recounting the events of the previous night.
-
-I explained that I'd been speaking with Mom on the phone, how I'd moved away from the entrance because of the noise, and how the man had approached me with a gun.
+I set my breakfast sandwich aside and began recounting the events of the previous night. I explained that I'd been speaking with Mom on the phone, how I'd moved away from the entrance because of the noise, and how the man had approached me with a gun.
 
 Blackwood occasionally nodded, jotting down something in his notebook.
 
@@ -613,9 +493,7 @@ Blackwood tapped his pen against his notebook.
 
 I hesitated.
 
-The light.
-
-I'd almost forgotten about that. It had looked as though the light came from my chest, but I couldn't bring myself to tell him that.
+The light. I'd almost forgotten about that. It had looked as though the light came from my chest, but I couldn't bring myself to tell him that.
 
 “There was this really bright flash,” I admitted.
 
@@ -635,9 +513,7 @@ Blackwood leaned back slightly.
 
 He jotted that down too.
 
-I glanced toward Emma.
-
-She wasn't laughing anymore.
+I glanced toward Emma. She wasn't laughing anymore.
 
 “What does that have to do with the robbery?” I asked.
 
@@ -665,21 +541,11 @@ Blackwood chuckled before continuing.
 
 “And what made him let go?” he asked.
 
-I looked down at my hands.
-
-I could still remember how hot they'd felt.
-
-The smell of burning skin.
-
-His screams.
+I looked down at my hands. I could still remember how hot they'd felt. The smell of burning skin. His screams.
 
 And those nails.
 
-I rubbed my thumb across the tips of my fingers.
-
-What was I supposed to tell him? That I'd somehow burned a man with my bare hands and spontaneously grown claws?
-
-Good grief. I sounded crazy even in my own head.
+I rubbed my thumb across the tips of my fingers. What was I supposed to tell him? That I'd somehow burned a man with my bare hands and spontaneously grown claws? Good grief. I sounded crazy even in my own head.
 
 “I don't know. I guess I caught him off guard,” I answered, looking down at the folds in my bedsheet.
 
@@ -703,23 +569,13 @@ I nodded.
 
 He wrote something else in his notebook.
 
-I was grateful for the explanation.
-
-Maybe that was all it had been.
-
-Adrenaline.
-
-Although I wasn't entirely sure adrenaline could explain the blisters on his hand.
+I was grateful for the explanation. Maybe that was all it had been. Adrenaline. Although I wasn't entirely sure adrenaline could explain the blisters on his hand.
 
 “Anythin' else unusual happen during your little altercation?” he asked.
 
 “No. Nothing I can think of,” I replied.
 
-Emma was watching me closely.
-
-Great.
-
-I wasn't nearly as convincing as I'd hoped.
+Emma was watching me closely. Great. I wasn't nearly as convincing as I'd hoped.
 
 “All right, then.” Blackwood closed his notebook and slipped it back into his coat.
 
@@ -759,11 +615,7 @@ He made his way toward the doorway before stopping.
 
 With that, he disappeared down the hallway.
 
-I looked down at the business card.
-
-Clayton Blackwood.
-
-Deputy U.S. Marshal.
+I looked down at the business card. Clayton Blackwood. Deputy U.S. Marshal.
 
 I frowned.
 
@@ -773,11 +625,7 @@ I frowned.
 
 “I suppose that's possible,” I said.
 
-I turned the business card over, half expecting to find something interesting on the back.
-
-Nothing.
-
-Just his name, title and contact information.
+I turned the business card over, half expecting to find something interesting on the back. Nothing. Just his name, title and contact information.
 
 “Well, I'm sure he has his reasons,” Mom remarked, taking a sip of her coffee.
 
@@ -799,11 +647,7 @@ Emma burst out laughing.
 
 “Oh, God! He'd have tried to explain it to him!” she exclaimed.
 
-Even Mom laughed at that one.
-
-It felt good to laugh.
-
-For a little while, I could almost forget where I was.
+Even Mom laughed at that one. It felt good to laugh. For a little while, I could almost forget where I was.
 
 “Wait. Where's my Jeep?” I suddenly asked.
 
@@ -817,27 +661,11 @@ Replacing my phone and everything in my purse was going to be expensive enough. 
 
 “Thanks, Mom,” I replied.
 
-The rest of the morning consisted of nurses coming and going, answering seemingly endless questions and waiting for someone to officially tell me I could leave.
+The rest of the morning consisted of nurses coming and going, answering seemingly endless questions and waiting for someone to officially tell me I could leave. Considering how perfectly fine I felt, the entire process seemed unnecessarily long.
 
-Considering how perfectly fine I felt, the entire process seemed unnecessarily long.
+Eventually, a nurse arrived with my discharge paperwork and a plastic bag containing my belongings. My jeans were pretty much ruined. Between the blood and the damage to the fabric, I seriously doubted I'd ever be wearing them again. Thankfully, Mom had thought to bring me a change of clothes from the apartment. I'd never been so grateful to see a pair of sweatpants.
 
-Eventually, a nurse arrived with my discharge paperwork and a plastic bag containing my belongings.
-
-My jeans were pretty much ruined.
-
-Between the blood and the damage to the fabric, I seriously doubted I'd ever be wearing them again.
-
-Thankfully, Mom had thought to bring me a change of clothes from the apartment.
-
-I'd never been so grateful to see a pair of sweatpants.
-
-After getting dressed, I slipped Clayton's business card into my coat pocket alongside my keys.
-
-A nurse insisted on taking me downstairs in a wheelchair, despite my repeated assurances that I was perfectly capable of walking.
-
-Apparently, hospital policy didn't particularly care about my opinion.
-
-Emma, on the other hand, seemed thoroughly entertained.
+After getting dressed, I slipped Clayton's business card into my coat pocket alongside my keys. A nurse insisted on taking me downstairs in a wheelchair, despite my repeated assurances that I was perfectly capable of walking. Apparently, hospital policy didn't particularly care about my opinion. Emma, on the other hand, seemed thoroughly entertained.
 
 “Your royal carriage awaits!” Emma announced as I reluctantly sat down.
 
@@ -847,11 +675,7 @@ Emma, on the other hand, seemed thoroughly entertained.
 
 ...
 
-By the time we finally arrived home, it was shortly after noon.
-
-I slipped off my shoes and let out a contented sigh.
-
-Home.
+By the time we finally arrived home, it was shortly after noon. I slipped off my shoes and let out a contented sigh. Home.
 
 I'd never appreciated our little apartment quite so much.
 
@@ -867,61 +691,27 @@ I'd never appreciated our little apartment quite so much.
 
 I smiled and made my way toward my bedroom.
 
-After closing the door, I tossed my coat onto the bed and began gathering some clean clothes.
+After closing the door, I tossed my coat onto the bed and began gathering some clean clothes. All I wanted was a shower. I still had remnants of yesterday's makeup on my face, and my hair felt absolutely disgusting.
 
-All I wanted was a shower.
-
-I still had remnants of yesterday's makeup on my face, and my hair felt absolutely disgusting.
-
-I glanced down at my thigh.
-
-Come to think of it, I hadn't experienced any discomfort since waking up that morning.
-
-Not when I'd gotten dressed.
-
-Not when I'd climbed into Mom's car.
+I glanced down at my thigh. Come to think of it, I hadn't experienced any discomfort since waking up that morning. Not when I'd gotten dressed. Not when I'd climbed into Mom's car.
 
 Not even when I'd walked up to the apartment.
 
-Curiosity eventually got the better of me.
-
-I sat on the edge of my bed, pulled up the leg of my sweatpants and carefully peeled away the dressing.
-
-Several little black threads came away with it.
-
-I frowned.
-
-Were those my stitches?
+Curiosity eventually got the better of me. I sat on the edge of my bed, pulled up the leg of my sweatpants and carefully peeled away the dressing. Several little black threads came away with it. I frowned. Were those my stitches?
 
 I looked down at my leg.
 
 The wound was gone.
 
-I ran my fingers across the area where I'd been shot. All that remained was a faint pink line, barely noticeable against my pale skin.
-
-No swelling.
-
-No tenderness.
-
-Not even a scab.
-
-I pressed my thumb against the little scar.
+I ran my fingers across the area where I'd been shot. All that remained was a faint pink line, barely noticeable against my pale skin. No swelling. No tenderness. Not even a scab. I pressed my thumb against the little scar.
 
 Nothing.
 
-Hadn't Dr. Bennett said it would take about a week to heal?
-
-I glanced toward my bedroom clock.
-
-I'd only been discharged a couple of hours ago.
+Hadn't Dr. Bennett said it would take about a week to heal? I glanced toward my bedroom clock. I'd only been discharged a couple of hours ago.
 
 “What the hell?” I whispered.
 
-I sat there staring at my leg, trying to remember what a normal healing process was supposed to look like.
-
-First the light, then the burning, then my fingernails.
-
-And now this.
+I sat there staring at my leg, trying to remember what a normal healing process was supposed to look like. First the light, then the burning, then my fingernails. And now this.
 
 Individually, I'd managed to find somewhat reasonable explanations for everything that had happened.
 

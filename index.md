@@ -62,6 +62,6 @@ title: "Journey Through Worlds"
 const cards=Array.from(document.querySelectorAll('.book-card')), search=document.getElementById('book-search'), buttons=Array.from(document.querySelectorAll('[data-filter]')), count=document.getElementById('result-count');let filter='all';
 function apply(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(card=>{const show=(filter==='all'||card.dataset.status===filter)&&card.dataset.search.toLowerCase().includes(q);card.hidden=!show;if(show)n++});count.textContent=n+' '+(n===1?'project':'projects');document.getElementById('no-results').hidden=n!==0}
 buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));search.addEventListener('input',apply);
-try{const n=Number(localStorage.getItem('sv:book:atherien'));if(Number.isInteger(n)&&n>=1&&n<=4){const a=document.getElementById('home-resume');a.href='{{ "/phoenix-rising/" | relative_url }}chapter-'+n+'/';a.textContent='Continue Atherien · Ch. '+n;a.hidden=false}}catch(e){}
+try{const n=Number(localStorage.getItem('sv:book:atherien'));if(Number.isInteger(n)&&n>=1&&n<={{ site.pages | where: "book", "atherien" | size }}){const a=document.getElementById('home-resume');a.href='{{ "/phoenix-rising/" | relative_url }}chapter-'+n+'/';a.textContent='Continue Atherien · Ch. '+n;a.hidden=false}}catch(e){}
 })();
 </script>
