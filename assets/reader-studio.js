@@ -4,6 +4,8 @@
 const $=id=>document.getElementById(id), root=$('chapter');
 const bookId=root.dataset.book, chapterId=root.dataset.chapter, bookTitle=root.dataset.title, chapterTitle=root.dataset.chapterTitle;
 const KEY=root.dataset.storageKey||'sv:studio:'+bookId+':'+chapterId;
+const RESUME_KEY='sv:resume:latest';
+const themeKey='sv:reader-theme';
 const exportName=bookId+'-chapter-'+chapterId;
 const oldRecorded=()=>{try{return JSON.parse(localStorage.getItem('sv:recorded:'+bookId+':'+chapterId)||'{}')}catch(e){return {}}};
 let publicNotes=[];
@@ -12,9 +14,31 @@ try{Object.assign(data,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 
 if(!Number.isFinite(data.speed)||data.speed<.6||data.speed>1.8)data.speed=1;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}};
+function readResume(){try{return JSON.parse(localStorage.getItem(RESUME_KEY)||'null')}catch(e){return null}}
+function writeResume(kind,force=false){
+ const now=Date.now();
+ if(kind==='audio'&&!force&&now-lastResumeWrite<1000)return;
+ lastResumeWrite=now;
+ const item={kind,book:bookId,chapter:chapterId,url:location.pathname,updatedAt:now,index:kind==='bookmark'?data.bookmark:data.index,excerpt:kind==='bookmark'?data.bookmarkExcerpt:data.lastExcerpt,seconds:kind==='audio'?data.recordedTime||0:0};
+ try{localStorage.setItem(RESUME_KEY,JSON.stringify(item))}catch(e){}
+ updateResumeButton();
+}
+function updateResumeButton(){
+ const button=$('resumeLatest'),item=readResume();
+ if(!button)return;
+ button.hidden=!item;
+ if(item)button.textContent=item.kind==='audio'?'Resume audio':'Resume bookmark';
+}
 let sentences=[],selected=-1,playing=false;
 let loadedRevision=root.dataset.revision||'Current manuscript';
 let recordedCues=[],recordedAudio=$('studioAudio'),recordedReady=false,recordedActive=-1,recordedBlock=-1,selectedEnd=-1,selectedExcerpt='',blocks=[];
+let lastResumeWrite=0;
+const themeSelect=$('readerTheme');
+let readerTheme='cosmic';
+try{readerTheme=localStorage.getItem(themeKey)||'cosmic'}catch(e){}
+if(!['cosmic','night','paper'].includes(readerTheme))readerTheme='cosmic';
+document.documentElement.dataset.readerTheme=readerTheme;
+if(themeSelect){themeSelect.value=readerTheme;themeSelect.onchange=event=>{readerTheme=event.target.value;document.documentElement.dataset.readerTheme=readerTheme;try{localStorage.setItem(themeKey,readerTheme)}catch(e){}}}
 const norm=s=>String(s).replace(/…/g,'...').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/\s+/g,' ').trim();
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const split=t=>{const matches=t.match(/[^.!?…]*[.!?…]+[”"’']?|[^.!?…]+$/g)||[t];const out=[];let leading='';for(const part of matches){if(part.trim()){out.push(leading+part);leading=''}else if(out.length)out[out.length-1]+=part;else leading+=part}if(leading&&out.length)out[out.length-1]+=leading;return out.length?out:[t]};
@@ -113,8 +137,8 @@ selectionButton('Bookmark line',()=>{
  if(selected<0)return;
  data.bookmark=selected;
  data.bookmarkExcerpt=sentences[selected].text;
- delete data.bookmarkTime;
- save();showBookmark();selectSentence(-1);
+ data.bookmarkUpdatedAt=Date.now();
+ save();writeResume('bookmark',true);showBookmark();selectSentence(-1);
  setStatus('Line bookmarked.');
 });
 selectionButton('Add note',editSelectedNote);
@@ -167,7 +191,7 @@ function reconcileSavedLocations(){
   const match=matchPriorSentence(data.bookmarkExcerpt,data.bookmark);
   if(match>=0)data.bookmark=match;
  }
- save();
+ save();writeResume('audio');
 }
 $('restore').onclick=()=>{
  const line=root.querySelector('.bookmarked');
@@ -196,6 +220,7 @@ function playRecording(i){
 }
 function syncRecording(){
  const t=recordedAudio.currentTime;data.recordedTime=t;
+ data.audioUpdatedAt=Date.now();
  const duration=recordedAudio.duration;
  if(recordedCues.length){
   let lo=0,hi=recordedCues.length-1;while(lo<hi){const mid=Math.ceil((lo+hi)/2);if(recordedCues[mid].start<=t)lo=mid;else hi=mid-1}
@@ -205,7 +230,7 @@ function syncRecording(){
  save();
 }
 recordedAudio.addEventListener('play',()=>{if(!recordedReady){recordedAudio.pause();return}playing=true;setStatus('Recorded Kokoro Heart · playing'+(recordedCues.length?'':' · text-follow timing unavailable'));syncRecording()});
-recordedAudio.addEventListener('pause',()=>{if(!recordedReady)return;playing=false;save()});
+recordedAudio.addEventListener('pause',()=>{if(!recordedReady)return;playing=false;save();writeResume('audio',true)});
 recordedAudio.addEventListener('timeupdate',()=>{if(recordedReady)syncRecording()});
 recordedAudio.addEventListener('ended',()=>{setStatus('Chapter complete.');root.querySelectorAll('.recorded-active').forEach(el=>el.classList.remove('recorded-active'))});
 recordedAudio.addEventListener('error',()=>{if(recordedReady)setStatus('Recording could not load. Try reloading this chapter.')});
@@ -289,6 +314,24 @@ window.readerPosition = {
  },
  narrating(){return playing}
 };
+function resumeLatest(){
+ const item=readResume();
+ if(!item)return;
+ if(item.chapter!==chapterId&&item.url){location.href=item.url;return}
+ const index=Number.isFinite(item.index)?item.index:0;
+ if(item.kind==='bookmark'){
+  const match=matchPriorSentence(item.excerpt,index);
+  mark(match>=0?match:index,false);showBookmark();
+ }else{
+  data.recordedTime=Number(item.seconds)||0;
+  mark(index,false);
+  if(recordedReady&&Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.min(data.recordedTime,recordedAudio.duration);
+  save();
+ }
+ root.querySelector('[data-i="'+data.index+'"]')?.scrollIntoView({behavior:'smooth',block:'center'});
+}
+$('resumeLatest')?.addEventListener('click',resumeLatest);
+updateResumeButton();
 if(root.dataset.source){
  fetch(root.dataset.source).then(r=>{if(!r.ok)throw Error('File not found');return r.json()}).then(book=>{
   if(!Array.isArray(book.paragraphs))throw Error('Invalid manuscript');
