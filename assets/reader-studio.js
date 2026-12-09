@@ -63,6 +63,20 @@ function refreshSelection(){
  const sel=window.getSelection();
  const highlighted=sel && !sel.isCollapsed && sel.toString().trim() && root.contains(sel.anchorNode) && root.contains(sel.focusNode);
  actions.hidden=selected<0 && !highlighted;
+ if(actions.hidden)return;
+ const range=highlighted ? sel.getRangeAt(0) : null;
+ const target=range ? range.getBoundingClientRect() : root.querySelector('[data-i="'+selected+'"]')?.getBoundingClientRect();
+ if(!target)return;
+ requestAnimationFrame(()=>{
+  const gap=10, width=actions.offsetWidth, height=actions.offsetHeight;
+  let left=target.left+(target.width-width)/2;
+  let top=target.bottom+gap;
+  if(top+height>innerHeight-12)top=target.top-height-gap;
+  left=Math.max(12,Math.min(left,innerWidth-width-12));
+  top=Math.max(12,top);
+  actions.style.left=left+'px';
+  actions.style.top=top+'px';
+ });
 }
 function editSelectedNote(){
  if(!captureSelection() && selected<0){setStatus('Select a passage first.');return}
@@ -102,6 +116,8 @@ selectionButton('Bookmark line',()=>{
 });
 selectionButton('Add note',editSelectedNote);
 document.addEventListener('selectionchange',refreshSelection);
+window.addEventListener('scroll',refreshSelection,{passive:true});
+window.addEventListener('resize',refreshSelection);
 document.addEventListener('pointerdown',event=>{
  if(!root.contains(event.target) && !actions.contains(event.target) && !event.target.closest('#notesPanel,#highlightNote'))actions.hidden=true;
 });
