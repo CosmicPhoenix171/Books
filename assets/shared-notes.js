@@ -54,8 +54,6 @@ async function loadNotes() {
       document.getElementById('count').textContent = notes.length + (notes.length === 1 ? ' note' : ' notes');
       status.textContent = notes.length ? 'Showing the latest public notes.' : 'No public notes yet.';
       document.dispatchEvent(new CustomEvent('chapter-notes-loaded',{detail:notes}));
-      document.getElementById('exportNotes').disabled = false;
-      document.getElementById('exportAll').disabled = false;
     }, loadFailed);
   } catch {loadFailed()}
 }

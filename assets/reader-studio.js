@@ -96,9 +96,6 @@ function reconcileSavedLocations(){
  }
  save();
 }
-function download(text,name,type){const a=document.createElement('a');const url=URL.createObjectURL(new Blob([text],{type}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)}
-$('exportNotes').onclick=()=>download(JSON.stringify({book:bookTitle,bookId,chapter:chapterId,revision:loadedRevision,notes:publicNotes},null,2),exportName+'-Notes.json','application/json');
-$('exportAll').onclick=()=>{const out=['# '+bookTitle+' — '+chapterTitle+' revision review','','## Reader comments',''];if(!publicNotes.length)out.push('No notes recorded.');publicNotes.forEach((n,i)=>{out.push('### Note '+(i+1)+(n.sentence>=0?' — sentence '+(n.sentence+1):''),'',n.excerpt?'> '+n.excerpt:'', '',n.text,'')});out.push('## Full chapter draft','');blocks.forEach(p=>out.push(p.textContent,''));download(out.join('\n') ,exportName+'-Review.md','text/markdown')};
 $('bookmark').onclick=()=>{data.bookmark=data.index;if(recordedReady)data.bookmarkTime=recordedAudio.currentTime;data.bookmarkExcerpt=sentences[data.index]?.text||'';save();$('status').textContent='Reading position saved at sentence '+(data.index+1)};
 $('restore').onclick=()=>{mark(data.bookmark||0);scrollToIndex(data.index);if(recordedReady&&Number.isFinite(data.bookmarkTime))recordedAudio.currentTime=data.bookmarkTime};
 $('notesJump').onclick=()=>$('notesPanel').scrollIntoView({behavior:'smooth'});

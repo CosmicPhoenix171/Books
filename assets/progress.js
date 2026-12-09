@@ -1,4 +1,4 @@
-import {open} from './shared-notes.js';
+import {open} from './shared-notes.js?v=2';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('cloudResume'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
