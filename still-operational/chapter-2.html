@@ -23,7 +23,7 @@
 </section>
 <article id="chapter" data-book="still-operational" data-chapter="2" data-title="Still Operational" data-chapter-title="Chapter 2" data-storage-key="still-operational-review-ch2-v1" data-source="chapter-2.json" aria-label="Chapter Two"><p>Loading manuscript…</p></article>
 </main>
-<aside class="side" id="notesPanel"><div class="toolbar"><button id="googleLogin" class="btn">Sign in with Google</button><button id="cloudResume" class="btn" hidden>Resume saved place</button><span id="syncStatus" role="status"></span></div><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
+<div class="notes-drawer" id="notesDrawer" aria-hidden="true"><aside class="side" id="notesPanel" aria-label="Revision notes"><div class="drawer-head"><h2>Revision notes</h2><button class="drawer-close" id="closeNotes" type="button" aria-label="Close notes">×</button></div><div class="toolbar"><button id="googleLogin" class="btn">Sign in with Google</button><button id="cloudResume" class="btn" hidden>Resume saved place</button><span id="syncStatus" role="status"></span></div><div class="sectionhead"><span class="eyebrow" id="count">0 notes</span></div>
 <p class="hint">Revision notes are public. Tap a sentence or highlight a passage to attach it to your note.</p>
 <div class="eyebrow" style="margin-bottom:8px">Selected passage</div><div id="chosen" class="hint">No passage selected. A general chapter note will be created.</div>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
@@ -33,6 +33,6 @@
 <div class="setting"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"></div>
 <div id="followSetting" hidden class="setting"><label for="autoScroll"><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div>
 
-</aside></div>
+</aside></div></div>
 
 <script src="../assets/reader-studio.js?v=9" defer></script><script type="module" src="../assets/shared-notes.js?v=2"></script><script type="module" src="../assets/progress.js?v=2"></script></body></html>

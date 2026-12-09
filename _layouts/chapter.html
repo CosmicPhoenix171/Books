@@ -43,7 +43,7 @@
 
 <article id="chapter" data-book="{{ page.book | escape }}" data-chapter="{{ page.chapter_number | default: 1 }}" data-title="{{ book_name | escape }}" data-chapter-title="{{ page.title | escape }}" data-revision="{{ page.revision | default: 'Current manuscript' | escape }}"{% if page.audio_manifest %} data-audio-manifest="{{ page.audio_manifest | relative_url }}"{% elsif page.book == 'atherien' %} data-audio-manifest="{{ '/assets/audio/atherien/manifest.json' | relative_url }}"{% endif %}>{{ content }}</article>
 <nav class="studio-navigation" aria-label="Chapter navigation">{% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% endif %}</nav></main>
-<aside class="side" id="notesPanel"><div class="sectionhead"><h2>Revision notes</h2><span class="eyebrow" id="count">0 notes</span></div>
+<div class="notes-drawer" id="notesDrawer" aria-hidden="true"><aside class="side" id="notesPanel" aria-label="Revision notes"><div class="drawer-head"><h2>Revision notes</h2><button class="drawer-close" id="closeNotes" type="button" aria-label="Close notes">×</button></div><div class="sectionhead"><span class="eyebrow" id="count">0 notes</span></div>
 <p class="hint">Revision notes are public. Tap a sentence or highlight a passage to attach it to your note.</p>
 <div class="eyebrow" style="margin-bottom:8px">Selected passage</div><div id="chosen" class="hint">No passage selected. A general chapter note will be created.</div>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
@@ -53,6 +53,6 @@
 <div class="setting"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"></div>
 <div id="followSetting" hidden class="setting"><label for="autoScroll"><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div>
 
-</aside></div>
+</aside></div></div>
 
 <script src="{{ '/assets/reader-studio.js' | relative_url }}?v=9" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=2"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=2"></script></body></html>

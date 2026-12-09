@@ -67,8 +67,23 @@ function refreshSelection(){
 function editSelectedNote(){
  if(!captureSelection() && selected<0){setStatus('Select a passage first.');return}
  actions.hidden=true;
- $('notesPanel').scrollIntoView({behavior:'smooth',block:'start'});
+ openNotesDrawer();
  $('noteText').focus({preventScroll:true});
+}
+const notesDrawer=$('notesDrawer');
+function openNotesDrawer(){
+ if(!notesDrawer)return;
+ notesDrawer.classList.add('is-open');
+ notesDrawer.setAttribute('aria-hidden','false');
+ document.body.classList.add('notes-open');
+ $('closeNotes')?.focus();
+}
+function closeNotesDrawer(){
+ if(!notesDrawer)return;
+ notesDrawer.classList.remove('is-open');
+ notesDrawer.setAttribute('aria-hidden','true');
+ document.body.classList.remove('notes-open');
+ $('notesJump')?.focus();
 }
 function showBookmark(){
  root.querySelector('.bookmarked')?.classList.remove('bookmarked');
@@ -142,7 +157,10 @@ $('restore').onclick=()=>{
  line.focus({preventScroll:true});
  line.scrollIntoView({behavior:'smooth',block:'center'});
 };
-$('notesJump').onclick=()=>$('notesPanel').scrollIntoView({behavior:'smooth'});
+$('notesJump').onclick=openNotesDrawer;
+$('closeNotes')?.addEventListener('click',closeNotesDrawer);
+notesDrawer?.addEventListener('click',event=>{if(event.target===notesDrawer)closeNotesDrawer()});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&notesDrawer?.classList.contains('is-open'))closeNotesDrawer()});
 function seekRecording(delta){if(recordedReady&&Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.max(0,Math.min(recordedAudio.duration,recordedAudio.currentTime+delta))}
 $('rewind15').onclick=()=>seekRecording(-15);
 $('forward15').onclick=()=>seekRecording(15);
