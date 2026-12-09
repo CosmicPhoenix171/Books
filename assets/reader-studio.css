@@ -46,3 +46,6 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,.sentence:focus
 #studioAudio{width:100%;margin-top:12px}#studioAudio[hidden],#studioDownload[hidden]{display:none}.studio-navigation{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:32px auto;max-width:760px}.studio-navigation a{padding:12px 0}.book-detail{display:none}
 
 .selection-note{position:fixed;z-index:120;bottom:calc(112px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);max-width:calc(100vw - 24px);width:max-content;min-height:44px}.selection-note[hidden]{display:none}
+
+.selection-note{display:flex;gap:6px;align-items:center}
+#chapter .sentence.bookmarked{border-inline-start:3px solid var(--accent);padding-inline-start:.18em}

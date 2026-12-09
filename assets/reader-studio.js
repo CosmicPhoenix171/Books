@@ -37,7 +37,7 @@ function selectSentence(i,end=i,excerpt=''){
  selected=i;selectedEnd=end;selectedExcerpt=i<0?'':(excerpt||sentences[i].text);
  root.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('active-note',i>=0&&+el.dataset.i>=i&&+el.dataset.i<=end));
  $('chosen').textContent=i<0?'General chapter note':selectedExcerpt;
- $('noteText').focus({preventScroll:true});if(innerWidth<950)$('notesPanel').scrollIntoView({behavior:'smooth',block:'start'});
+ refreshSelection();
 }
 function captureSelection(){
  const sel=window.getSelection();if(!sel||sel.isCollapsed||!sel.rangeCount)return false;
@@ -46,13 +46,52 @@ function captureSelection(){
  const excerpt=sel.toString().trim();if(!hits.length||!excerpt)return false;
  selectSentence(+hits[0].dataset.i,+hits[hits.length-1].dataset.i,excerpt);sel.removeAllRanges();return true;
 }
-const floatingNote=document.createElement('button');floatingNote.type='button';floatingNote.className='btn primary selection-note';floatingNote.textContent='Add note to highlighted text';floatingNote.hidden=true;document.body.appendChild(floatingNote);
-function refreshSelection(){const sel=window.getSelection();floatingNote.hidden=!(sel&&!sel.isCollapsed&&sel.toString().trim()&&root.contains(sel.anchorNode)&&root.contains(sel.focusNode))}
-document.addEventListener('selectionchange',refreshSelection);
-for(const button of [$('highlightNote'),floatingNote]){
- button.addEventListener('pointerdown',e=>e.preventDefault());
- button.onclick=()=>{if(!captureSelection())setStatus('Select text in the chapter first, or tap a sentence to attach a note.');refreshSelection()};
+const actions=document.createElement('div');
+actions.className='selection-note';
+actions.hidden=true;
+actions.setAttribute('role','group');
+actions.setAttribute('aria-label','Selected passage');
+document.body.appendChild(actions);
+function selectionButton(label,handler){
+ const button=document.createElement('button');
+ button.type='button';button.className='btn primary';button.textContent=label;
+ button.addEventListener('pointerdown',event=>event.preventDefault());
+ button.onclick=handler;
+ actions.appendChild(button);
 }
+function refreshSelection(){
+ const sel=window.getSelection();
+ const highlighted=sel && !sel.isCollapsed && sel.toString().trim() && root.contains(sel.anchorNode) && root.contains(sel.focusNode);
+ actions.hidden=selected<0 && !highlighted;
+}
+function editSelectedNote(){
+ if(!captureSelection() && selected<0){setStatus('Select a passage first.');return}
+ actions.hidden=true;
+ $('notesPanel').scrollIntoView({behavior:'smooth',block:'start'});
+ $('noteText').focus({preventScroll:true});
+}
+function showBookmark(){
+ root.querySelector('.bookmarked')?.classList.remove('bookmarked');
+ const valid=Boolean(data.bookmarkExcerpt && sentences[data.bookmark]?.text===data.bookmarkExcerpt);
+ $('restore').hidden=!valid;
+ if(valid)root.querySelector('[data-i="'+data.bookmark+'"]')?.classList.add('bookmarked');
+}
+selectionButton('Bookmark line',()=>{
+ captureSelection();
+ if(selected<0)return;
+ data.bookmark=selected;
+ data.bookmarkExcerpt=sentences[selected].text;
+ delete data.bookmarkTime;
+ save();showBookmark();selectSentence(-1);
+ setStatus('Line bookmarked.');
+});
+selectionButton('Add note',editSelectedNote);
+document.addEventListener('selectionchange',refreshSelection);
+document.addEventListener('pointerdown',event=>{
+ if(!root.contains(event.target) && !actions.contains(event.target) && !event.target.closest('#notesPanel,#highlightNote'))actions.hidden=true;
+});
+$('highlightNote').addEventListener('pointerdown',event=>event.preventDefault());
+$('highlightNote').onclick=editSelectedNote;
 $('clearSelection').onclick=()=>selectSentence(-1);
 function refreshAnnotations(){
  const passages=sentences.map(sentence=>norm(sentence.text));
@@ -96,8 +135,13 @@ function reconcileSavedLocations(){
  }
  save();
 }
-$('bookmark').onclick=()=>{data.bookmark=data.index;if(recordedReady)data.bookmarkTime=recordedAudio.currentTime;data.bookmarkExcerpt=sentences[data.index]?.text||'';save();$('status').textContent='Reading position saved at sentence '+(data.index+1)};
-$('restore').onclick=()=>{mark(data.bookmark||0);scrollToIndex(data.index);if(recordedReady&&Number.isFinite(data.bookmarkTime))recordedAudio.currentTime=data.bookmarkTime};
+$('restore').onclick=()=>{
+ const line=root.querySelector('.bookmarked');
+ if(!line)return;
+ mark(data.bookmark,false);
+ line.focus({preventScroll:true});
+ line.scrollIntoView({behavior:'smooth',block:'center'});
+};
 $('notesJump').onclick=()=>$('notesPanel').scrollIntoView({behavior:'smooth'});
 function seekRecording(delta){if(recordedReady&&Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.max(0,Math.min(recordedAudio.duration,recordedAudio.currentTime+delta))}
 $('rewind15').onclick=()=>seekRecording(-15);
@@ -156,7 +200,7 @@ async function initRecording(){
   $('playSelection').hidden=!cues.length;
   $('followSetting').hidden=!cues.length;
   if(cues.length)root.querySelectorAll('.sentence').forEach(el=>{
-    el.title='Tap to attach a note. Double-click to play from here.';
+    el.title='Select to bookmark or add a note. Double-click to play from here.';
     el.ondblclick=()=>playRecording(Number(el.dataset.i));
   });
   setStatus('Recorded Kokoro Heart');
@@ -172,14 +216,14 @@ function prepareManuscript(){
    const idx=sentences.length;sentences.push({text:s.trim(),paragraph:p});
    const span=document.createElement('span');span.className='sentence';span.dataset.i=idx;span.tabIndex=0;
    if(original)span.append(...original);else span.textContent=s;
-   span.title='Tap to attach a note.';
+   span.title='Select to bookmark or add a note.';
    span.onclick=()=>{if(window.getSelection()?.toString().trim())return;selectSentence(idx)};
    span.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();selectSentence(idx)}};
    el.appendChild(span);
   }
  }
  if(!sentences.length){setStatus('No manuscript passages available.');return}
- reconcileSavedLocations();mark(data.index,false);refreshAnnotations();
+ reconcileSavedLocations();showBookmark();mark(data.index,false);refreshAnnotations();
  setStatus('Ready · '+blocks.length+' paragraphs, '+sentences.length+' passages. Tap Play to begin.');
  try{localStorage.setItem('sv:book:'+bookId,chapterId)}catch(e){}
  initRecording();
