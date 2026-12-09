@@ -1,18 +1,15 @@
 ---
 layout: default
-title: "Journey Through Worlds"
+title: "Books"
 ---
-<section class="hero">
-<div class="hero-copy">
-<p class="eyebrow">Stellar Vail original fiction</p>
-<h1>Journey through <span>worlds.</span></h1>
-<p>Hidden magic, distant battlefields, impossible love and realities waiting to be rewritten. Discover a growing collection of original stories.</p>
-<div class="book-actions"><a class="btn-primary" href="#library">Explore the library</a><a class="btn-secondary" href="{{ '/phoenix-rising/chapter-1/' | relative_url }}">Read Atherien ↗</a><a class="btn-secondary" id="home-resume" hidden>Continue reading</a></div>
-</div>
-</section>
-
 <section id="library" aria-labelledby="library-title">
-<div class="library-head"><div><p class="eyebrow">The collection</p><h2 id="library-title">Explore stories</h2><p id="result-count" aria-live="polite">8 projects</p></div><a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a></div>
+<div class="library-head" style="margin-top:0;flex-wrap:wrap">
+  <div><h1 id="library-title" style="margin:0;font-size:clamp(26px,4vw,36px)">Explore books</h1><p id="result-count" aria-live="polite">8 projects</p></div>
+  <nav aria-label="Reading shortcuts" style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem">
+    <a id="home-resume" hidden>Continue reading</a>
+    <a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a>
+  </nav>
+</div>
 <div class="library-controls">
 <label class="search-wrap"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="book-search" type="search" placeholder="Search stories or genres" aria-label="Search stories or genres"></label>
 <div class="filter-group" aria-label="Filter stories"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="available" aria-pressed="false">Read now</button><button type="button" data-filter="development" aria-pressed="false">In development</button></div>
