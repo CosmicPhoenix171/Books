@@ -37,6 +37,9 @@ function selectSentence(i,end=i,excerpt=''){
  selected=i;selectedEnd=end;selectedExcerpt=i<0?'':(excerpt||sentences[i].text);
  root.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('active-note',i>=0&&+el.dataset.i>=i&&+el.dataset.i<=end));
  $('chosen').textContent=i<0?'General chapter note':selectedExcerpt;
+ const hasNotes=i>=0&&root.querySelector('[data-i="'+i+'"]')?.classList.contains('annotated');
+ document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{excerpt:hasNotes?selectedExcerpt:undefined}}));
+ if(hasNotes)openNotesDrawer();
  refreshSelection();
 }
 function captureSelection(){
@@ -173,7 +176,7 @@ $('restore').onclick=()=>{
  line.focus({preventScroll:true});
  line.scrollIntoView({behavior:'smooth',block:'center'});
 };
-$('notesJump').onclick=openNotesDrawer;
+$('notesJump').onclick=()=>{openNotesDrawer();document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{showAll:true}}))};
 $('closeNotes')?.addEventListener('click',closeNotesDrawer);
 notesDrawer?.addEventListener('click',event=>{if(event.target===notesDrawer)closeNotesDrawer()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&notesDrawer?.classList.contains('is-open'))closeNotesDrawer()});

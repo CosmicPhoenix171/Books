@@ -13,6 +13,8 @@ const status = document.getElementById('publicStatus');
 const list = document.getElementById('publicNotes');
 const path = 'bookReaderNotes/' + chapter.dataset.book + '/' + chapter.dataset.chapter;
 let connection;
+let noteRows = [];
+let selectedNoteKey = '__none__';
 async function connect() {
   const [appSDK,db,authSDK] = await Promise.all(['firebase-app.js','firebase-database.js','firebase-auth.js'].map(name => import(sdk + name)));
   const app = appSDK.initializeApp(config,'book-notes');
@@ -44,9 +46,10 @@ async function loadNotes() {
         if (group) group.notes.push(note);
         else groups.set(key, {excerpt:note.excerpt,notes:[note]});
       }
-      const rows = Array.from(groups.values()).map(group => {
+      const rows = Array.from(groups.entries()).map(([key,group]) => {
         const row = document.createElement('div');
         row.className = 'note note-group';
+        row.dataset.noteExcerpt = key;
         if (group.excerpt) {
           const quote = document.createElement('blockquote');
           quote.textContent = group.excerpt;
@@ -74,8 +77,12 @@ async function loadNotes() {
         return row;
       });
       list.replaceChildren(...rows);
+      noteRows = rows;
+      filterNotes(selectedNoteKey);
       document.getElementById('count').textContent = notes.length + (notes.length === 1 ? ' note' : ' notes');
-      status.textContent = notes.length ? 'Showing the latest public notes.' : 'No public notes yet.';
+      status.textContent = notes.length
+        ? (selectedNoteKey === '__none__' ? 'Select a highlighted passage to view its notes.' : 'Showing the latest public notes.')
+        : 'No public notes yet.';
       document.dispatchEvent(new CustomEvent('chapter-notes-loaded',{detail:notes}));
     }, loadFailed);
   } catch {loadFailed()}
@@ -84,6 +91,21 @@ function loadFailed() {
   status.textContent = 'Public notes could not be loaded.';
   retry.hidden = false;
 }
+function filterNotes(excerpt, showAll=false) {
+  selectedNoteKey = showAll ? null : (excerpt || '__none__');
+  for (const row of noteRows) row.hidden = selectedNoteKey !== null && row.dataset.noteExcerpt !== selectedNoteKey;
+  if (noteRows.length) {
+    status.textContent = selectedNoteKey === '__none__'
+      ? 'Select a highlighted passage to view its notes.'
+      : selectedNoteKey === null
+        ? 'Showing the latest public notes.'
+        : 'Showing notes for this passage.';
+  }
+}
+document.addEventListener('chapter-note-selected', event => {
+  const excerpt = event.detail?.excerpt;
+  filterNotes(typeof excerpt === 'string' ? excerpt.trim().replace(/\s+/g, ' ') : undefined, event.detail?.showAll === true);
+});
 retry.onclick = loadNotes;
 loadNotes();
 button.onclick = async () => {
