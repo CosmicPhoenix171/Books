@@ -6,9 +6,10 @@ const bookId=root.dataset.book, chapterId=root.dataset.chapter, bookTitle=root.d
 const KEY=root.dataset.storageKey||'sv:studio:'+bookId+':'+chapterId;
 const exportName=bookId+'-chapter-'+chapterId;
 const oldRecorded=()=>{try{return JSON.parse(localStorage.getItem('sv:recorded:'+bookId+':'+chapterId)||'{}')}catch(e){return {}}};
-let data={notes:[],index:0,bookmark:0,speed:1,fontSize:19};
+let publicNotes=[];
+let data={index:0,bookmark:0,speed:1,fontSize:19};
 try{Object.assign(data,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
-if(!Array.isArray(data.notes))data.notes=[];
+
 if(!Number.isFinite(data.speed)||data.speed<.6||data.speed>1.8)data.speed=1;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(data))}catch(e){}};
 let sentences=[],selected=-1,playing=false;
@@ -53,8 +54,26 @@ for(const button of [$('highlightNote'),floatingNote]){
  button.onclick=()=>{if(!captureSelection())setStatus('Select text in the chapter first, or tap a sentence to attach a note.');refreshSelection()};
 }
 $('clearSelection').onclick=()=>selectSentence(-1);
-function renderNotes(){const el=$('notes');$('count').textContent=data.notes.length+' note'+(data.notes.length===1?'':'s');el.replaceChildren();if(!data.notes.length){el.innerHTML='<p class="empty">No notes yet.</p>';return}data.notes.forEach(n=>{const wrap=document.createElement('div');wrap.className='note';const title=document.createElement('strong');title.textContent=n.unmatched?'PASSAGE CHANGED · REVIEW':n.sentence<0?'GENERAL NOTE':'PASSAGE '+(n.sentence+1)+(n.endSentence>n.sentence?'–'+(n.endSentence+1):'');wrap.appendChild(title);if(n.excerpt){const q=document.createElement('div');q.className='excerpt';q.textContent=n.excerpt;wrap.appendChild(q)}const p=document.createElement('p');p.textContent=n.text;wrap.appendChild(p);const actions=document.createElement('div');actions.className='note-actions';const jump=document.createElement('button');jump.className='btn small';jump.textContent='Go to text';jump.disabled=n.sentence<0||n.unmatched;jump.onclick=()=>{mark(n.sentence);document.querySelector('[data-i="'+n.sentence+'"]')?.scrollIntoView({behavior:'smooth',block:'center'})};const del=document.createElement('button');del.className='btn small';del.textContent='Delete';del.onclick=()=>{data.notes=data.notes.filter(x=>x.id!==n.id);save();renderNotes();markAnnotated()};actions.append(jump,del);wrap.appendChild(actions);el.appendChild(wrap)})}
-function markAnnotated(){document.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('annotated',data.notes.some(n=>!n.unmatched&&n.sentence>=0&&+el.dataset.i>=n.sentence&&+el.dataset.i<=(n.endSentence??n.sentence))))}
+function refreshAnnotations(){
+ const passages=sentences.map(sentence=>norm(sentence.text));
+ const starts=[];
+ let offset=0;
+ for(const passage of passages){starts.push(offset);offset+=passage.length+1}
+ const chapterText=passages.join(' ');
+ const annotated=new Set();
+ for(const note of publicNotes){
+  const quote=norm(note.excerpt);
+  const start=quote ? chapterText.indexOf(quote) : -1;
+  if(start<0 || chapterText.indexOf(quote,start+1)!==-1)continue;
+  const end=start+quote.length;
+  starts.forEach((pos,i)=>{if(pos<end && pos+passages[i].length>start)annotated.add(i)});
+ }
+ root.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('annotated',annotated.has(Number(el.dataset.i))));
+}
+document.addEventListener('chapter-notes-loaded',event=>{
+ publicNotes=event.detail;
+ refreshAnnotations();
+});
 function matchPriorSentence(excerpt,oldIndex){
  if(!excerpt)return -1;
  let closest=-1,dist=Infinity;
@@ -75,29 +94,14 @@ function reconcileSavedLocations(){
   const match=matchPriorSentence(data.bookmarkExcerpt,data.bookmark);
   if(match>=0)data.bookmark=match;
  }
- for(const note of data.notes){
-  if(!note.excerpt)continue;
-  if(note.endSentence!==undefined){
-   const start=matchPriorSentence(note.startExcerpt,note.sentence),end=matchPriorSentence(note.endExcerpt,note.endSentence);
-   if(start>=0&&end>=start&&norm(sentences.slice(start,end+1).map(x=>x.text).join(' ')).includes(norm(note.excerpt))){note.sentence=start;note.endSentence=end;note.unmatched=false}else{note.unmatched=true}
-   continue;
-  }
-  if(note.sentence>=0&&sentences[note.sentence]?.text===note.excerpt){note.unmatched=false;continue}
-  const match=matchPriorSentence(note.excerpt,note.sentence);
-  if(match>=0){note.sentence=match;note.unmatched=false}
-  else{note.sentence=-1;note.unmatched=true}
- }
  save();
 }
-$('addNote').onclick=()=>{const text=$('noteText').value.trim();if(!text)return;data.notes.push({id:Date.now()+'-'+Math.random().toString(36).slice(2),sentence:selected,endSentence:selectedEnd,startExcerpt:sentences[selected]?.text||'',endExcerpt:sentences[selectedEnd]?.text||'',excerpt:selectedExcerpt,text,created:new Date().toISOString()});$('noteText').value='';save();renderNotes();markAnnotated()};
 function download(text,name,type){const a=document.createElement('a');const url=URL.createObjectURL(new Blob([text],{type}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),5000)}
-$('exportNotes').onclick=()=>download(JSON.stringify({book:bookTitle,bookId,chapter:chapterId,revision:loadedRevision,notes:data.notes},null,2),exportName+'-Notes.json','application/json');
-if($('exportPrior')){try{if(localStorage.getItem('still-operational-review-v2'))$('exportPrior').style.display='inline-block'}catch(e){}$('exportPrior').onclick=()=>{try{const prior=localStorage.getItem('still-operational-review-v2');if(prior)download(prior,'Still-Operational-Ch1-Draft2-Notes.json','application/json')}catch(e){}}}
-$('exportAll').onclick=()=>{const out=['# '+bookTitle+' — '+chapterTitle+' revision review','','## Reader comments',''];if(!data.notes.length)out.push('No notes recorded.');data.notes.forEach((n,i)=>{out.push('### Note '+(i+1)+(n.sentence>=0?' — sentence '+(n.sentence+1):''),'',n.excerpt?'> '+n.excerpt:'', '',n.text,'')});out.push('## Full chapter draft','');blocks.forEach(p=>out.push(p.textContent,''));download(out.join('\n') ,exportName+'-Review.md','text/markdown')};
+$('exportNotes').onclick=()=>download(JSON.stringify({book:bookTitle,bookId,chapter:chapterId,revision:loadedRevision,notes:publicNotes},null,2),exportName+'-Notes.json','application/json');
+$('exportAll').onclick=()=>{const out=['# '+bookTitle+' — '+chapterTitle+' revision review','','## Reader comments',''];if(!publicNotes.length)out.push('No notes recorded.');publicNotes.forEach((n,i)=>{out.push('### Note '+(i+1)+(n.sentence>=0?' — sentence '+(n.sentence+1):''),'',n.excerpt?'> '+n.excerpt:'', '',n.text,'')});out.push('## Full chapter draft','');blocks.forEach(p=>out.push(p.textContent,''));download(out.join('\n') ,exportName+'-Review.md','text/markdown')};
 $('bookmark').onclick=()=>{data.bookmark=data.index;if(recordedReady)data.bookmarkTime=recordedAudio.currentTime;data.bookmarkExcerpt=sentences[data.index]?.text||'';save();$('status').textContent='Reading position saved at sentence '+(data.index+1)};
 $('restore').onclick=()=>{mark(data.bookmark||0);scrollToIndex(data.index);if(recordedReady&&Number.isFinite(data.bookmarkTime))recordedAudio.currentTime=data.bookmarkTime};
 $('notesJump').onclick=()=>$('notesPanel').scrollIntoView({behavior:'smooth'});
-renderNotes();
 function seekRecording(delta){if(recordedReady&&Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.max(0,Math.min(recordedAudio.duration,recordedAudio.currentTime+delta))}
 $('rewind15').onclick=()=>seekRecording(-15);
 $('forward15').onclick=()=>seekRecording(15);
@@ -178,7 +182,7 @@ function prepareManuscript(){
   }
  }
  if(!sentences.length){setStatus('No manuscript passages available.');return}
- reconcileSavedLocations();mark(data.index,false);renderNotes();markAnnotated();
+ reconcileSavedLocations();mark(data.index,false);refreshAnnotations();
  setStatus('Ready · '+blocks.length+' paragraphs, '+sentences.length+' passages. Tap Play to begin.');
  try{localStorage.setItem('sv:book:'+bookId,chapterId)}catch(e){}
  initRecording();

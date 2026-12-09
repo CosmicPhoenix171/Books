@@ -23,27 +23,48 @@ export function open() {
   connection ||= connect().catch(error => {connection = null; throw error});
   return connection;
 }
-document.getElementById('showNotes').onclick = async () => {
+const retry = document.getElementById('retryNotes');
+async function loadNotes() {
+  retry.hidden = true;
+  status.textContent = 'Loading public notes…';
   try {
     const {ref,db} = await open();
-    const snap = await db.get(db.query(ref,db.orderByKey(),db.limitToLast(100)));
-    const rows = [];
-    snap.forEach(child => {
-      const note = child.val();
-      if (typeof note?.text !== 'string') return;
-      const row = document.createElement('div');
-      row.className = 'note';
-      const quote = document.createElement('blockquote');
-      quote.textContent = note.excerpt;
-      const comment = document.createElement('p');
-      comment.textContent = note.text;
-      row.append(quote,comment);
-      rows.unshift(row);
-    });
-    list.replaceChildren(...rows);
-    status.textContent = rows.length ? 'Showing the latest public notes.' : 'No public notes yet.';
-  } catch {status.textContent = 'Public notes could not be loaded.'}
-};
+    const query = db.query(ref,db.orderByKey(),db.limitToLast(100));
+    db.onValue(query, snapshot => {
+      const notes = [];
+      snapshot.forEach(child => {
+        const note = child.val();
+        if (typeof note?.text === 'string') notes.push({id:child.key,text:note.text,excerpt:note.excerpt || '',created:note.created});
+      });
+      notes.reverse();
+      const rows = notes.map(note => {
+        const row = document.createElement('div');
+        row.className = 'note';
+        if (note.excerpt) {
+          const quote = document.createElement('blockquote');
+          quote.textContent = note.excerpt;
+          row.append(quote);
+        }
+        const comment = document.createElement('p');
+        comment.textContent = note.text;
+        row.append(comment);
+        return row;
+      });
+      list.replaceChildren(...rows);
+      document.getElementById('count').textContent = notes.length + (notes.length === 1 ? ' note' : ' notes');
+      status.textContent = notes.length ? 'Showing the latest public notes.' : 'No public notes yet.';
+      document.dispatchEvent(new CustomEvent('chapter-notes-loaded',{detail:notes}));
+      document.getElementById('exportNotes').disabled = false;
+      document.getElementById('exportAll').disabled = false;
+    }, loadFailed);
+  } catch {loadFailed()}
+}
+function loadFailed() {
+  status.textContent = 'Public notes could not be loaded.';
+  retry.hidden = false;
+}
+retry.onclick = loadNotes;
+loadNotes();
 button.onclick = async () => {
   const text = draft.value.trim();
   const selected = chapter.querySelector('.active-note');
@@ -60,7 +81,6 @@ button.onclick = async () => {
     await db.push(ref,{uid:user.uid,text,excerpt,created:db.serverTimestamp()});
     if (draft.value.trim() === text) draft.value = '';
     status.textContent = 'Published.';
-    document.getElementById('showNotes').click();
   } catch {status.textContent = 'Publication failed. Your draft is still here.'}
   finally {button.disabled = false}
 };
