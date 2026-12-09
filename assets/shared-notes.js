@@ -37,17 +37,40 @@ async function loadNotes() {
         if (typeof note?.text === 'string') notes.push({id:child.key,text:note.text,excerpt:note.excerpt || '',created:note.created});
       });
       notes.reverse();
-      const rows = notes.map(note => {
+      const groups = new Map();
+      for (const note of notes) {
+        const key = note.excerpt.trim().replace(/\s+/g, ' ') || '__general__';
+        const group = groups.get(key);
+        if (group) group.notes.push(note);
+        else groups.set(key, {excerpt:note.excerpt,notes:[note]});
+      }
+      const rows = Array.from(groups.values()).map(group => {
         const row = document.createElement('div');
-        row.className = 'note';
-        if (note.excerpt) {
+        row.className = 'note note-group';
+        if (group.excerpt) {
           const quote = document.createElement('blockquote');
-          quote.textContent = note.excerpt;
+          quote.textContent = group.excerpt;
           row.append(quote);
         }
-        const comment = document.createElement('p');
-        comment.textContent = note.text;
-        row.append(comment);
+        if (group.notes.length > 1) {
+          const details = document.createElement('details');
+          details.className = 'note-thread';
+          const summary = document.createElement('summary');
+          summary.textContent = group.excerpt
+            ? group.notes.length + (group.notes.length === 1 ? ' note' : ' notes') + ' on this passage'
+            : group.notes.length + (group.notes.length === 1 ? ' general note' : ' general notes');
+          details.append(summary);
+          for (const note of group.notes) {
+            const comment = document.createElement('p');
+            comment.textContent = note.text;
+            details.append(comment);
+          }
+          row.append(details);
+        } else {
+          const comment = document.createElement('p');
+          comment.textContent = group.notes[0].text;
+          row.append(comment);
+        }
         return row;
       });
       list.replaceChildren(...rows);

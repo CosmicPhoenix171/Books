@@ -31,7 +31,7 @@ The public Atherien title is provisional. Keep the existing `/phoenix-rising/` U
 
 ## Stellar Vail design
 
-Shared styles live in `assets/site.css`, with a lightweight SVG identity in `assets/brand.svg`. The homepage uses the existing Stellar Vail music site artwork and includes local search and availability filters. Cosmic, Night and Paper themes are stored in the browser. The standalone Still Operational reading studio uses the shared recording player and notes scripts.
+Shared styles live in `assets/site.css`, with a lightweight SVG identity in `assets/brand.svg`. The homepage uses the existing Stellar Vail music site artwork and includes local search and availability filters. Cosmic, Night and Paper themes are stored in the browser. All reading-studio chapters, including JSON-backed Still Operational chapters, use the shared recording player and notes scripts.
 
 ## Pre-generated Atherien narration
 
@@ -40,4 +40,4 @@ The Render Atherien audiobooks workflow renders the existing Markdown of chapter
 
 ## Shared reading studio
 
-Published chapter pages use `_layouts/chapter.html` with `book`, `chapter_number`, `title` and optionally `book_title`, `image`, `revision`, and `audio_manifest` front matter. Every reading-studio chapter uses the shared `assets/reader-studio.js`, `assets/reader-studio.css`, and universal notes drawer. Notes, bookmarks and narration positions are isolated by book and chapter; existing note keys are retained. Recorded audio is discovered through the chapter's own manifest. Only prerecorded af_heart audio is playable. Chapters without a recording stay text-only. Unpublished book landing pages remain summaries until manuscript chapters are added.
+Published chapter pages use `_layouts/chapter.html` with `book`, `chapter_number`, `title` and optionally `book_title`, `image`, `revision`, `source`, `storage_key`, and `audio_manifest` front matter. Every reading-studio chapter uses the shared `assets/reader-studio.js`, `assets/reader-studio.css`, and universal notes drawer. JSON-backed chapters use `source` while Markdown chapters render their content directly. Notes, bookmarks and narration positions are isolated by book and chapter; existing note keys are retained. Recorded audio is discovered through the chapter's own manifest. Only prerecorded af_heart audio is playable. Chapters without a recording stay text-only. Unpublished book landing pages remain summaries until manuscript chapters are added.
