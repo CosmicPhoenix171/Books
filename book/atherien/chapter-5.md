@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Five"
 chapter_number: 5
 book: atherien
-prev_url: /phoenix-rising/chapter-4/
-next_url: /phoenix-rising/chapter-6/
+permalink: /atherien/chapter-5/
+prev_url: /atherien/chapter-4/
+next_url: /atherien/chapter-6/
 ---
 
 For the first time in what was probably my entire college career, I woke up before my alarm. Naturally, I assumed something was wrong.

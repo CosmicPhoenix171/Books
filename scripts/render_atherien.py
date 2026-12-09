@@ -59,7 +59,7 @@ def main():
     pipeline = None
     manifest = {}
     for n in range(1, 9):
-        src = ROOT / f"phoenix-rising/chapter-{n}.md"
+        src = ROOT / f"book/atherien/chapter-{n}.md"
         raw = src.read_bytes()
         source_hash = hashlib.sha256(raw).hexdigest()
         mp3 = OUT / f"chapter-{n}.mp3"

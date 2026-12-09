@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Seven"
 chapter_number: 7
 book: atherien
-prev_url: /phoenix-rising/chapter-6/
-next_url: /phoenix-rising/chapter-8/
+permalink: /atherien/chapter-7/
+prev_url: /atherien/chapter-6/
+next_url: /atherien/chapter-8/
 ---
 
 A deafening crack tore through the woods. The creature jerked violently, its fingers loosening around my throat. I dropped into the snow, landing hard on my knees before collapsing onto my side. I sucked in a breath. Pain tore through my throat, sending me into a coughing fit that left me gasping against the frozen ground.

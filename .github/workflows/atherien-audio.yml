@@ -6,7 +6,7 @@ on:
     paths:
       - '.github/workflows/atherien-audio.yml'
       - 'scripts/render_atherien.py'
-      - 'phoenix-rising/chapter-*.md'
+      - 'book/atherien/chapter-*.md'
 permissions:
   contents: write
   pages: write

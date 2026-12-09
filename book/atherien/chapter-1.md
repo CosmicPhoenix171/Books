@@ -3,7 +3,8 @@ layout: chapter
 title: "Chapter One"
 chapter_number: 1
 book: atherien
-next_url: /phoenix-rising/chapter-2/
+permalink: /atherien/chapter-1/
+next_url: /atherien/chapter-2/
 ---
 
 My alarm had been going off for the better part of ten minutes before I finally decided to acknowledge its existence. I felt around the nightstand with my eyes shut. The first thing I tried to snooze was my hairbrush. On the second try I found my phone and cracked one eye open.

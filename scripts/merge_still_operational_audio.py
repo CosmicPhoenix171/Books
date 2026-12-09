@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-BOOK=ROOT/"still-operational"
+BOOK=ROOT/"book"/"still-operational"
 PARTS=("01","02","03","04a","04b","05","06")
 source=json.loads((BOOK/"chapter-1.json").read_text(encoding="utf-8"))
 paragraphs=source["paragraphs"]

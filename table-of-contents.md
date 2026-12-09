@@ -6,7 +6,7 @@ permalink: /table-of-contents/
 
 # Table of Contents
 
-## [Atherien]({{ '/phoenix-rising/' | relative_url }})
+## [Atherien]({{ '/atherien/' | relative_url }})
 
 {% assign atherien_chapters = site.pages | where: "book", "atherien" | sort: "chapter_number" %}
 <div class="card-grid">

@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Three"
 chapter_number: 3
 book: atherien
-prev_url: /phoenix-rising/chapter-2/
-next_url: /phoenix-rising/chapter-4/
+permalink: /atherien/chapter-3/
+prev_url: /atherien/chapter-2/
+next_url: /atherien/chapter-4/
 ---
 
 By Friday afternoon, I'd had more than enough of this week. Between college assignments, Madison's irritating existence and Mom's increasingly frequent messages asking how I was feeling, I was desperate for a little time to myself.

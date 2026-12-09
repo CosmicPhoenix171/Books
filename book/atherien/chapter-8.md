@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Eight"
 chapter_number: 8
 book: atherien
-prev_url: /phoenix-rising/chapter-7/
-next_url: /phoenix-rising/chapter-9/
+permalink: /atherien/chapter-8/
+prev_url: /atherien/chapter-7/
+next_url: /atherien/chapter-9/
 ---
 
 Lucas was still staring at the radio when we pulled away from the restaurant.

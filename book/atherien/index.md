@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Atherien"
-permalink: /phoenix-rising/
+permalink: /atherien/
 image: /assets/covers/atherien.webp
 ---
 

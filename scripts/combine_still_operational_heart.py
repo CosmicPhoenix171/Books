@@ -7,7 +7,7 @@ import tempfile
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
-AUDIO=ROOT/"still-operational"/"audio"
+AUDIO=ROOT/"book"/"still-operational"/"audio"
 manifest_path=AUDIO/"manifest.json"
 manifest=json.loads(manifest_path.read_text(encoding="utf-8"))
 segments=manifest["segments"]

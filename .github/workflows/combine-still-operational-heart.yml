@@ -28,7 +28,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add still-operational/audio/chapter-1-heart.mp3 still-operational/audio/manifest.json
+          git add book/still-operational/audio/chapter-1-heart.mp3 book/still-operational/audio/manifest.json
           if git diff --cached --quiet; then
             echo "Full audiobook is current"
           else

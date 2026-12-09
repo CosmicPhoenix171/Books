@@ -7,8 +7,8 @@ on:
       - ".github/workflows/still-operational-heart.yml"
       - "scripts/render_still_operational_heart.py"
       - "scripts/merge_still_operational_audio.py"
-      - "still-operational/chapter-1.json"
-      - "still-operational/draft-3/**"
+      - "book/still-operational/chapter-1.json"
+      - "book/still-operational/draft-3/**"
 
 permissions:
   contents: write
@@ -47,8 +47,8 @@ jobs:
         with:
           name: heart-part-${{ matrix.part }}
           path: |
-            still-operational/audio/heart-${{ matrix.part }}.mp3
-            still-operational/audio/heart-${{ matrix.part }}.json
+            book/still-operational/audio/heart-${{ matrix.part }}.mp3
+            book/still-operational/audio/heart-${{ matrix.part }}.json
           if-no-files-found: error
           retention-days: 7
 
@@ -65,7 +65,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           pattern: heart-part-*
-          path: still-operational/audio
+          path: book/still-operational/audio
           merge-multiple: true
       - name: Verify and combine timing metadata
         run: python scripts/merge_still_operational_audio.py
@@ -77,7 +77,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add still-operational/audio/
+          git add book/still-operational/audio/
           if git diff --cached --quiet; then
             echo "No audio changes"
           else

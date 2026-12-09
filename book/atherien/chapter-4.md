@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Four"
 chapter_number: 4
 book: atherien
-prev_url: /phoenix-rising/chapter-3/
-next_url: /phoenix-rising/chapter-5/
+permalink: /atherien/chapter-4/
+prev_url: /atherien/chapter-3/
+next_url: /atherien/chapter-5/
 ---
 
 “Miss? Can you hear me?”

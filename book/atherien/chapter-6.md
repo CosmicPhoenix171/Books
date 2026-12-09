@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Six"
 chapter_number: 6
 book: atherien
-prev_url: /phoenix-rising/chapter-5/
-next_url: /phoenix-rising/chapter-7/
+permalink: /atherien/chapter-6/
+prev_url: /atherien/chapter-5/
+next_url: /atherien/chapter-7/
 ---
 
 “What?!” I stared at Emma.

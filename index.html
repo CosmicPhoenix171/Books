@@ -16,8 +16,8 @@ title: "Books"
 </div>
 <div class="catalog">
 <article class="book-card" data-status="available" data-search="Atherien Urban fantasy A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.">
-  <a class="book-cover book-cover-art" href="phoenix-rising/" aria-label="Explore Atherien"><img src="assets/covers/atherien.webp" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async" loading="lazy"></a>
-  <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>10 chapters</div><h3><a href="phoenix-rising/">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="phoenix-rising/">Explore chapters <span aria-hidden="true">↗</span></a></div>
+  <a class="book-cover book-cover-art" href="atherien/" aria-label="Explore Atherien"><img src="assets/covers/atherien.webp" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async" loading="lazy"></a>
+  <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>10 chapters</div><h3><a href="atherien/">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="atherien/">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Still Operational Military sci-fi A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.">
   <a class="book-cover book-cover-art" href="still-operational/" aria-label="Explore Still Operational"><img src="assets/covers/still-operational.webp" alt="Still Operational cover showing the eight young mech pilots together in front of their combat mech" width="1024" height="1536" decoding="async" loading="lazy"></a>
@@ -59,6 +59,6 @@ title: "Books"
 const cards=Array.from(document.querySelectorAll('.book-card')), search=document.getElementById('book-search'), buttons=Array.from(document.querySelectorAll('[data-filter]')), count=document.getElementById('result-count');let filter='all';
 function apply(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(card=>{const show=(filter==='all'||card.dataset.status===filter)&&card.dataset.search.toLowerCase().includes(q);card.hidden=!show;if(show)n++});count.textContent=n+' '+(n===1?'project':'projects');document.getElementById('no-results').hidden=n!==0}
 buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));search.addEventListener('input',apply);
-try{const n=Number(localStorage.getItem('sv:book:atherien'));if(Number.isInteger(n)&&n>=1&&n<=10){const a=document.getElementById('home-resume');a.href='phoenix-rising/chapter-'+n+'.html';a.textContent='Continue Atherien · Ch. '+n;a.hidden=false}}catch(e){}
+try{const n=Number(localStorage.getItem('sv:book:atherien'));if(Number.isInteger(n)&&n>=1&&n<=10){const a=document.getElementById('home-resume');a.href='atherien/chapter-'+n+'.html';a.textContent='Continue Atherien · Ch. '+n;a.hidden=false}}catch(e){}
 })();
 </script>

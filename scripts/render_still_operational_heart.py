@@ -2,7 +2,7 @@
 """Render one part of Still Operational Chapter 1 using Kokoro Heart.
 
 Input: the published chapter-1.json, divided into contiguous, ordered sections.
-Outputs: one MP3 and a timing sidecar in still-operational/audio/.
+Outputs: one MP3 and a timing sidecar in book/still-operational/audio/.
 The sidecar stores measured start/end times for every spoken paragraph.
 """
 from __future__ import annotations
@@ -18,7 +18,7 @@ import numpy as np
 from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).resolve().parents[1]
-BOOK = ROOT / "still-operational"
+BOOK = ROOT / "book" / "still-operational"
 PARTS = ("01", "02", "03", "04a", "04b", "05", "06")
 SAMPLE_RATE = 24000
 BITRATE = "80k"

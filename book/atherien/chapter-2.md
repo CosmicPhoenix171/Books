@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Two"
 chapter_number: 2
 book: atherien
-prev_url: /phoenix-rising/chapter-1/
-next_url: /phoenix-rising/chapter-3/
+permalink: /atherien/chapter-2/
+prev_url: /atherien/chapter-1/
+next_url: /atherien/chapter-3/
 ---
 
 By the time I reached Professor Hendricks's classroom, most of the anger I'd been feeling had settled into a nasty headache. Wonderful. It wasn't even ten in the morning, and I was already looking forward to going home.

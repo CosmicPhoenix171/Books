@@ -3,7 +3,7 @@
 {% assign chapters = site.pages | where: "book", page.book | sort: "chapter_number" %}
 {% assign book_url = '/table-of-contents/' %}
 {% assign book_name = page.book_title | default: page.book %}
-{% if page.book == 'atherien' %}{% assign book_url = '/phoenix-rising/' %}{% assign book_name = 'Atherien' %}{% endif %}
+{% if page.book == 'atherien' %}{% assign book_url = '/atherien/' %}{% assign book_name = 'Atherien' %}{% endif %}
 {% if page.book == 'accidental-reaper' %}{% assign book_url = '/accidental-reaper/' %}{% assign book_name = 'The Accidental Reaper' %}{% endif %}
 {% if page.book == 'g-plus-plus' %}{% assign book_url = '/g-plus-plus/' %}{% assign book_name = 'G++' %}{% endif %}
 {% if page.book == 'the-mortal-game' %}{% assign book_url = '/the-mortal-game/' %}{% assign book_name = 'The Mortal Game' %}{% endif %}

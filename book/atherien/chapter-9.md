@@ -3,8 +3,9 @@ layout: chapter
 title: "Chapter Nine"
 chapter_number: 9
 book: atherien
-prev_url: /phoenix-rising/chapter-8/
-next_url: /phoenix-rising/chapter-10/
+permalink: /atherien/chapter-9/
+prev_url: /atherien/chapter-8/
+next_url: /atherien/chapter-10/
 ---
 
 “Considering I just got attacked by a vampire, I think I've got time.”
