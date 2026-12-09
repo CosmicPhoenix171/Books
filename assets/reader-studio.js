@@ -27,7 +27,7 @@ function updateResumeButton(){
  const button=$('resumeLatest'),item=readResume();
  if(!button)return;
  button.hidden=!item;
- if(item)button.textContent=item.kind==='audio'?'Resume audio':'Resume bookmark';
+ if(item)button.textContent='Go to bookmark';
 }
 let sentences=[],selected=-1,playing=false;
 let loadedRevision=root.dataset.revision||'Current manuscript';
@@ -330,6 +330,7 @@ function resumeLatest(){
  }
  root.querySelector('[data-i="'+data.index+'"]')?.scrollIntoView({behavior:'smooth',block:'center'});
 }
+window.resumeLatest=resumeLatest;
 $('resumeLatest')?.addEventListener('click',resumeLatest);
 updateResumeButton();
 if(root.dataset.source){

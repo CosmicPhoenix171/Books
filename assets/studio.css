@@ -36,12 +36,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-bottom:c
 @media(max-height:460px) and (orientation:landscape){.playback-dock{display:flex;gap:8px}.dock-caption{flex:1}.dock-actions{width:auto}.dock-play{min-width:90px}}
 
 /* Official Still Operational portrait cover. */
-.studio-book-intro{display:grid;grid-template-columns:minmax(140px,200px) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,32px)}
-.studio-book-cover{display:block;width:100%;height:auto;max-width:200px;border:1px solid var(--edge);border-radius:10px;aspect-ratio:2/3;object-fit:contain}
+.studio-book-intro{display:grid;grid-template-columns:minmax(120px,160px) minmax(0,1fr);align-items:center;gap:clamp(16px,2.5vw,26px)}
+.studio-book-cover{display:block;width:100%;height:auto;max-width:160px;border:1px solid var(--edge);border-radius:9px;aspect-ratio:2/3;object-fit:contain}
 .studio-book-copy{min-width:0}.studio-book-copy h1{overflow-wrap:break-word}
 @media(max-width:700px){.studio-book-intro{grid-template-columns:minmax(0,1fr);gap:18px}.studio-book-cover{width:min(62vw,220px);max-width:100%;margin-inline:auto}}
 
-.simple-player.controls { position:fixed; inset:auto 0 0; z-index:100; margin:0; padding:7px max(10px,calc((100vw - 900px)/2)) calc(7px + env(safe-area-inset-bottom,0px)); border:1px solid var(--edge); background:var(--panel,#191620); border-radius:12px; }
+.simple-player.controls { position:fixed; inset:auto 0 0; z-index:100; margin:0; padding:5px max(10px,calc((100vw - 1000px)/2)) calc(5px + env(safe-area-inset-bottom,0px)); border:1px solid var(--edge); background:var(--panel,#191620); border-radius:10px; }
 .simple-player audio { display:block; width:100%; height:42px; }
 .simple-player [hidden] { display:none !important; }
 .simple-player summary { cursor:pointer; font-size:.85rem; padding:6px 0; }
@@ -51,10 +51,10 @@ body:has(.simple-player) { padding-bottom:calc(105px + env(safe-area-inset-botto
 .simple-player #studioAudio { margin-top:0; }
 .simple-player #speechControls { display:flex; flex-wrap:wrap; }
 
-.simple-player #recordedControls { display:grid; grid-template-columns:minmax(76px,auto) auto minmax(0,1fr) auto minmax(76px,auto); align-items:center; gap:6px; }
-.simple-player #recordedControls .btn { min-height:44px; padding-inline:10px; white-space:nowrap; }
+.simple-player #recordedControls { display:grid; grid-template-columns:minmax(68px,auto) auto minmax(0,1fr) auto minmax(68px,auto); align-items:center; gap:5px; }
+.simple-player #recordedControls .btn { min-height:38px; padding:7px 9px; white-space:nowrap; }
 .simple-player #studioAudio { min-width:0; }
 .chapter-dock-navigation{display:contents}.chapter-dock-navigation a{color:var(--muted);font-size:12px;text-decoration:none;white-space:nowrap}.chapter-dock-navigation a:hover{color:var(--accent)}.chapter-dock-navigation:last-child a{text-align:right}
 #chapterPlayer[hidden], #followSetting[hidden], #playSelection[hidden] { display:none; }
 body:has(#chapterPlayer[hidden]) { padding-bottom:0; }
-@media(max-width:700px){.simple-player #recordedControls{grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:4px}.chapter-dock-navigation a{font-size:11px}}
+@media(max-width:700px){.simple-player #recordedControls{grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:4px}.chapter-dock-navigation a{font-size:11px}.simple-player.controls{padding:4px 8px calc(4px + env(safe-area-inset-bottom,0px))}}
