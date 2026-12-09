@@ -13,17 +13,9 @@
 </head>
 <body class="{% if page.url == '/' %}home-page{% elsif page.layout == 'chapter' %}reading-page{% else %}inner-page{% endif %}">
 <a class="skip-link" href="#main-content">Skip to content</a>
-<header class="site-header">
-<div class="header-inner">
-  <a class="brand" href="{{ '/' | relative_url }}" aria-label="Stellar Vail Stories home"><img src="{{ '/assets/brand.svg' | relative_url }}" width="40" height="40" alt=""><span><strong>STELLAR VAIL</strong><small>STORIES</small></span></a>
-  <nav class="site-nav" aria-label="Main navigation">
-    <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Library</a>
-    <a href="{{ '/table-of-contents/' | relative_url }}"{% if page.url == '/table-of-contents/' %} aria-current="page"{% endif %}>Contents</a>
-    <a href="https://cosmicphoenix171.github.io/StellarVail/">Music <span aria-hidden="true">↗</span></a>
-  </nav>
-  <button class="theme-button" id="theme-toggle" type="button" aria-label="Change color theme" title="Change color theme"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg><span id="theme-name">Cosmic</span></button>
-</div>
-</header>
+<header class="top universal-top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a><span>/ Stories</span></div>
+<nav aria-label="Main navigation" style="display:flex;gap:14px;flex-wrap:wrap"><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Library</a><a href="{{ '/table-of-contents/' | relative_url }}"{% if page.url == '/table-of-contents/' %} aria-current="page"{% endif %}>Contents</a><a href="https://cosmicphoenix171.github.io/StellarVail/">Music ↗</a></nav>
+<div class="account-tools"><button class="theme-button" id="theme-toggle" type="button" aria-label="Change color theme" title="Change color theme"><span id="theme-name">Cosmic</span></button></div></header>
 <main id="main-content" class="site-main" tabindex="-1">{{ content }}</main>
 <footer class="site-footer"><div><a class="footer-brand" href="{{ '/' | relative_url }}">STELLAR VAIL / STORIES</a><p>Journey through worlds.</p></div><div class="footer-links"><a href="{{ '/table-of-contents/' | relative_url }}">Table of contents</a><a href="https://cosmicphoenix171.github.io/StellarVail/">Journey through sound ↗</a><small>© {{ site.time | date: '%Y' }} Stellar Vail</small></div></footer>
 <div id="progress-bar" aria-hidden="true"></div>

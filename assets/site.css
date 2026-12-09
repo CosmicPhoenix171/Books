@@ -13,6 +13,14 @@ button{cursor:pointer}
 .skip-link{position:fixed;top:-100px;left:12px;padding:12px 16px;background:var(--surface);z-index:100}
 .skip-link:focus{top:12px}
 .site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--border)}
+.universal-top{background:var(--bg);border-bottom:1px solid var(--border);padding:17px max(18px,calc((100vw - 1460px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.universal-top .brand{gap:12px;align-items:center;color:var(--text);font-weight:800;letter-spacing:.11em;font-size:13px;text-transform:uppercase}
+.universal-top .studio-home{color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;gap:9px;letter-spacing:.12em;font-size:11px;font-weight:750}
+.universal-top .studio-home img{width:32px;height:32px}
+.universal-top nav a{color:var(--muted);font-size:13px;text-decoration:none}
+.universal-top nav a:hover,.universal-top nav a[aria-current=page]{color:var(--accent)}
+.universal-top .account-tools{margin-left:auto}
+.universal-top .theme-button{border:1px solid var(--border);border-radius:8px;background:var(--surface);padding:8px 11px;font-size:12px}
 .header-inner{max-width:var(--max);margin:auto;min-height:76px;padding:12px 24px;display:flex;align-items:center;gap:30px}
 .brand{display:flex;gap:12px;align-items:center;color:var(--text);text-decoration:none;white-space:nowrap}
 .brand img{display:block;flex:none}
