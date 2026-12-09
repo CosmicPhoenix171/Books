@@ -51,9 +51,10 @@ body:has(.simple-player) { padding-bottom:calc(105px + env(safe-area-inset-botto
 .simple-player #studioAudio { margin-top:0; }
 .simple-player #speechControls { display:flex; flex-wrap:wrap; }
 
-.simple-player #recordedControls { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:6px; }
+.simple-player #recordedControls { display:grid; grid-template-columns:minmax(76px,auto) auto minmax(0,1fr) auto minmax(76px,auto); align-items:center; gap:6px; }
 .simple-player #recordedControls .btn { min-height:44px; padding-inline:10px; white-space:nowrap; }
 .simple-player #studioAudio { min-width:0; }
-.chapter-dock-navigation{display:flex;justify-content:space-between;gap:12px;margin-top:7px}.chapter-dock-navigation a{color:var(--muted);font-size:12px;text-decoration:none}.chapter-dock-navigation a:hover{color:var(--accent)}.chapter-dock-navigation a:last-child{text-align:right;margin-left:auto}
+.chapter-dock-navigation{display:contents}.chapter-dock-navigation a{color:var(--muted);font-size:12px;text-decoration:none;white-space:nowrap}.chapter-dock-navigation a:hover{color:var(--accent)}.chapter-dock-navigation:last-child a{text-align:right}
 #chapterPlayer[hidden], #followSetting[hidden], #playSelection[hidden] { display:none; }
 body:has(#chapterPlayer[hidden]) { padding-bottom:0; }
+@media(max-width:700px){.simple-player #recordedControls{grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:4px}.chapter-dock-navigation a{font-size:11px}}
