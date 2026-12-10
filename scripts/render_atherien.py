@@ -22,6 +22,14 @@ VOICE = "af_heart"
 RATE = 24000
 VERSION = "kokoro-0.9.4-af_heart-96k-v1"
 
+def chapter_sources():
+    sources = []
+    for source in (ROOT / "book/atherien").glob("chapter-*.md"):
+        match = re.fullmatch(r"chapter-(\d+)\.md", source.name)
+        if match:
+            sources.append((int(match.group(1)), source))
+    return sorted(sources)
+
 def paragraphs(source):
     body = re.sub(r"\A---\s*\n[\s\S]*?\n---\s*\n", "", source, count=1)
     soup = BeautifulSoup(markdown.markdown(body), "html.parser")
@@ -122,8 +130,10 @@ def main():
     torch.set_num_threads(min(4, os.cpu_count() or 1))
     pipeline = None
     manifest = {}
-    for n in range(1, 9):
-        src = ROOT / f"book/atherien/chapter-{n}.md"
+    sources = chapter_sources()
+    if not sources:
+        raise FileNotFoundError("No Atherien chapter Markdown files found")
+    for n, src in sources:
         raw = src.read_bytes()
         source_hash = hashlib.sha256(raw).hexdigest()
         mp3 = OUT / f"chapter-{n}.mp3"
