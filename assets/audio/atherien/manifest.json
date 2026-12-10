@@ -54,5 +54,19 @@
     "duration": 2047.945,
     "voice": "af_heart",
     "source_sha256": "0e194ba6bbf607dece8a400633550fb9dfaf8ad99da91f051aff95cef7dca704"
+  },
+  "9": {
+    "audio": "chapter-9.mp3",
+    "timings": "chapter-9.json",
+    "duration": 1367.77,
+    "voice": "af_heart",
+    "source_sha256": "81ef5311612bb0c8bac2e714e586e6a14509429a1b32634686436f5a907ee255"
+  },
+  "10": {
+    "audio": "chapter-10.mp3",
+    "timings": "chapter-10.json",
+    "duration": 1414.765,
+    "voice": "af_heart",
+    "source_sha256": "7d524cd71ed7d22561aec82b8fc228b7ff255bb93655005075d602150ee0cfdd"
   }
 }
