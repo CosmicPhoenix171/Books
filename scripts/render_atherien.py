@@ -1,11 +1,13 @@
 """Render existing Atherien Markdown chapters to static 96 kbps MP3s with Kokoro Heart."""
 from pathlib import Path
+from difflib import SequenceMatcher
 import hashlib
 import json
 import os
 import re
 import subprocess
 import tempfile
+import shutil
 import markdown
 from bs4 import BeautifulSoup
 import soundfile as sf
@@ -54,6 +56,68 @@ def valid_previous(n, source_hash):
     except (OSError, ValueError, KeyError):
         return False
 
+def previous_blocks(mp3, meta):
+    if not mp3.exists() or not meta.exists():
+        return None
+    try:
+        data = json.loads(meta.read_text(encoding="utf-8"))
+        if (
+            data["voice"] != VOICE
+            or data["render_version"] not in (VERSION, "kokoro-v1.0-heart-local-v1")
+            or mp3.stat().st_size <= 10000
+            or not data["paragraphs"]
+        ):
+            return None
+        return data["paragraphs"]
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+def matching_blocks(old_paragraphs, new_paragraphs):
+    old_text = [item["text"] for item in old_paragraphs]
+    new_text = list(new_paragraphs)
+    matches = {}
+    matcher = SequenceMatcher(a=old_text, b=new_text, autojunk=False)
+    for tag, old_start, old_end, new_start, new_end in matcher.get_opcodes():
+        if tag == "equal":
+            for old_index, new_index in zip(range(old_start, old_end), range(new_start, new_end)):
+                matches[new_index] = old_index
+    return matches
+
+def extract_previous_block(mp3, block, destination):
+    subprocess.run(
+        [
+            "ffmpeg", "-nostdin", "-v", "error", "-y",
+            "-ss", str(block["start"]), "-i", str(mp3),
+            "-t", str(block["end"] - block["start"]),
+            "-ar", str(RATE), "-ac", "1",
+            "-c:a", "pcm_s16le", str(destination),
+        ],
+        check=True,
+    )
+    samples, sample_rate = sf.read(str(destination), dtype="float32")
+    if sample_rate != RATE or not samples.size:
+        raise RuntimeError("Extracted previous audio is empty or has the wrong sample rate")
+    return np.asarray(samples, dtype=np.float32).reshape(-1)
+
+def render_new_block(pipeline, text, chapter, paragraph_number):
+    samples = []
+    for chunk in chunks(text):
+        if not re.search(r"\w", chunk):
+            samples.append(np.zeros(RATE, np.float32))
+            continue
+        for _, _, audio in pipeline(chunk, voice=VOICE, speed=1.0):
+            if audio is None:
+                raise RuntimeError(f"Empty audio for chapter {chapter} paragraph {paragraph_number}")
+            part = audio.detach().cpu().numpy().astype(np.float32).reshape(-1) if hasattr(audio, "detach") else np.asarray(audio, dtype=np.float32).reshape(-1)
+            if not part.size:
+                raise RuntimeError(f"Empty waveform for chapter {chapter} paragraph {paragraph_number}")
+            samples.append(part)
+    samples.append(np.zeros(int(RATE * 0.18), np.float32))
+    result = np.concatenate(samples) if samples else np.array([], dtype=np.float32)
+    if not result.size:
+        raise RuntimeError(f"No audio for chapter {chapter} paragraph {paragraph_number}")
+    return result
+
 def main():
     torch.set_num_threads(min(4, os.cpu_count() or 1))
     pipeline = None
@@ -70,39 +134,29 @@ def main():
             paras = paragraphs(raw.decode("utf-8"))
             if not paras:
                 raise ValueError(f"No text in chapter {n}")
+            old_blocks = previous_blocks(mp3, meta)
+            reused = matching_blocks(old_blocks, paras) if old_blocks else {}
             position = 0
             timings = []
             with tempfile.TemporaryDirectory() as tmp:
                 wav = Path(tmp) / "chapter.wav"
                 encoded = Path(tmp) / "chapter.mp3"
+                old_audio = Path(tmp) / "old-block.wav"
                 with sf.SoundFile(str(wav), "w", RATE, 1, subtype="PCM_16") as stream:
                     for i, para in enumerate(paras):
                         start = position / RATE
-                        for text in chunks(para):
-                            if not re.search(r"\w", text):
-                                stream.write(np.zeros(RATE, np.float32))
-                                position += RATE
-                                continue
-                            for _, _, audio in pipeline(text, voice=VOICE, speed=1.0):
-                                if audio is None:
-                                    raise RuntimeError(f"Empty audio for chapter {n} paragraph {i+1}")
-                                samples = audio.detach().cpu().numpy().astype(np.float32).reshape(-1) if hasattr(audio, "detach") else np.asarray(audio, dtype=np.float32).reshape(-1)
-                                if not samples.size:
-                                    raise RuntimeError("Empty waveform")
-                                stream.write(samples)
-                                position += samples.size
-                        if position / RATE <= start:
-                            raise RuntimeError(f"No audio for chapter {n} paragraph {i+1}")
-                        pause = np.zeros(int(RATE * 0.18), np.float32)
-                        stream.write(pause)
-                        position += pause.size
+                        if i in reused:
+                            samples = extract_previous_block(mp3, old_blocks[reused[i]], old_audio)
+                            print(f"Chapter {n}: reusing paragraph {i + 1}", flush=True)
+                        else:
+                            samples = render_new_block(pipeline, para, n, i + 1)
+                            print(f"Chapter {n}: rendering paragraph {i + 1}", flush=True)
+                        stream.write(samples)
+                        position += samples.size
                         timings.append({"start": round(start, 3), "end": round(position/RATE, 3), "text": para})
-                        if i % 20 == 0:
-                            print(f"Chapter {n}: {i+1}/{len(paras)} paragraphs", flush=True)
                 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(wav), "-c:a", "libmp3lame", "-b:a", "96k", "-metadata", f"title=Atherien Chapter {n}", "-metadata", "artist=Stellar Vail", str(encoded)], check=True)
                 if not encoded.exists() or encoded.stat().st_size < 10000:
                     raise RuntimeError("Encoded audio missing")
-                import shutil
                 shutil.copyfile(encoded, mp3)
                 data = {"chapter": n, "voice": VOICE, "render_version": VERSION, "source_sha256": source_hash, "duration": round(position / RATE, 3), "paragraphs": timings}
                 meta.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
