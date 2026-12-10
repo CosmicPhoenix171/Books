@@ -5,6 +5,7 @@ chapter_number: 10
 book: atherien
 permalink: /atherien/chapter-10/
 prev_url: /atherien/chapter-9/
+next_url: /atherien/chapter-11/
 ---
 
 I hit the seat belt release and pulled the door handle. The latch clicked. The door opened about an inch before the bent metal caught, and I slammed my knee into it hard enough to see spots.
@@ -83,7 +84,7 @@ I knew that voice. He was the one who’d leaned down to the window.
 
 Clayton spat blood onto the gravel. When he lifted his head, his eyes found mine. He pulled against the men holding him, hard enough that one of them lost his footing.
 
-The man rubbing his knuckles followed Clayton’s gaze. “Well, who do we have here?” He looked from me to Clayton. “This your daughter or something? She’s beautiful.”
+The man rubbing his knuckles followed Clayton’s gaze. “Well, who do we have here?” He looked from me to Clayton. “This your new partner or something? She’s beautiful.”
 
 “It’s me you want,” Clayton barked. “Leave her out of this.”
 
@@ -131,7 +132,7 @@ I quickly looked away before any of them noticed me staring. If the car really w
 
 Clayton let out a quiet chuckle.
 
-“Definitely not your daughter,” the man remarked, looking back at Clayton. “Although I can certainly see the resemblance.”
+“Not your partner, and definitely not your daughter,” the man remarked, looking back at Clayton. “Although I can certainly see the resemblance.”
 
 He approached me, and I instinctively pulled against the man restraining me. The warmth in my chest intensified again as he reached toward my face.
 
@@ -399,6 +400,4 @@ I unfastened my seat belt and stepped out, but stopped before closing the door.
 
 I hurried toward the workshop, spotting a door near the far wall. The closer I got, the harder it became to hold back my tears.
 
-I didn't care about the argument we'd had earlier. I didn't care how many secrets she'd kept from me or how angry I'd been when I'd left.
-
-I just wanted Emma.
+I stopped with my hand on the handle. Somewhere on the other side, Emma and Lucas were waiting for Clayton to bring me back.

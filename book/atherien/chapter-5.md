@@ -24,7 +24,7 @@ Grabbing a towel and some clothes, I made my way into the bathroom. I flicked on
 
 As I undressed, my attention drifted toward my left thigh. The little scar had become even less noticeable over the past week. If I hadn't known exactly where to look, I probably would've missed it entirely.
 
-Nine days ago, I'd been shot. Nine days ago, I'd been lying in a hospital bed with absolutely no idea how I'd gotten there. And less than twenty-four hours after being shot, I'd sat on the edge of my bed staring at a completely healed wound and a handful of stitches that had somehow come out on their own.
+Ten days ago, I'd been shot. Ten days ago, I'd been lying in a hospital bed with absolutely no idea how I'd gotten there. And less than twenty-four hours after being shot, I'd sat on the edge of my bed staring at a completely healed wound and a handful of stitches that had somehow come out on their own.
 
 I'd spent an embarrassing amount of time searching the internet for an explanation. Unfortunately, most of my searches either suggested that I should seek immediate medical attention or led me to some questionable website trying to sell me supplements. I'd eventually given up.
 
@@ -352,7 +352,7 @@ Emma studied me for a moment before returning to her notes.
 
 I tried reading the paragraph again. It wasn't that I was particularly distracted by what had happened with Madison. If anything, I was pleased with how I'd handled her. It was more of an uncomfortable feeling I couldn't seem to shake. Like when someone was standing behind you, just outside your field of vision. Except nobody was there.
 
-I shifted in my seat and tried to put the feeling out of my mind. Perhaps the events of last weekend were finally catching up with me. Getting held at gunpoint probably wasn't something a person simply got over in nine days, regardless of how well their leg had healed.
+I shifted in my seat and tried to put the feeling out of my mind. Perhaps the events of last weekend were finally catching up with me. Getting held at gunpoint probably wasn't something a person simply got over in ten days, regardless of how well their leg had healed.
 
 ...
 
