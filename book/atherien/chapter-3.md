@@ -100,11 +100,33 @@ Clothes covered my bed, shoes littered the floor, and Emma had somehow managed t
 
 “And freeze everything below our knees?” I asked.
 
-“But you'd look so cute in it!” Emma protested, holding the dress against me.
+Emma sighed and tossed the dress onto the bed.
 
-“I'd prefer to look cute with all ten toes still attached,” I replied.
+Eventually, I settled on a fitted black top and dark jeans. Emma chose a dark green dress with black tights and boots.
 
-Eventually, I settled on a fitted black top, dark jeans and a pair of heeled ankle boots. Emma chose a dark green dress with black tights and boots. She spent a lot more time doing her makeup than I did.
+Then she picked up my heeled ankle boots.
+
+“These,” Emma said, holding them up.
+
+“Absolutely not. I'm not dancing in heels all night,” I protested.
+
+“They're barely heels!” Emma insisted.
+
+“They're three inches, Emma,” I replied.
+
+“Exactly! Barely!” Emma said, pushing them into my hands. “Besides, they make your legs look amazing.”
+
+“My legs won't look amazing when I'm limping back to the Jeep,” I argued.
+
+“You'll forget all about them once we start dancing. I promise,” Emma said.
+
+I stared at the boots. Emma stared at me.
+
+“Fine,” I sighed. “But if I break an ankle, you're carrying me.”
+
+“Deal!” Emma exclaimed, clapping her hands.
+
+She spent a lot more time doing her makeup than I did.
 
 I was standing in front of my mirror applying lipstick when Emma appeared behind me.
 
@@ -258,13 +280,15 @@ And God, had I missed this.
 
 After nearly an hour of dancing, we finally decided to give our legs a break. We made our way toward the counter and ordered something to drink before finding an unoccupied table. Emma collapsed into her chair.
 
-“My feet are going to hate me tomorrow,” Emma complained, taking a long drink.
+“My feet are going to hate me tomorrow,” I complained, slipping a finger into the side of my boot.
 
-“At least you've still got all ten toes,” I replied.
+“Did you forget about them like I said?” Emma asked, taking a long drink.
 
-Emma looked down at her boots.
+“For about an hour,” I admitted.
 
-“I'm not entirely convinced,” she muttered.
+Emma looked down at her own boots.
+
+“Okay, mine might hate me too,” she muttered.
 
 I laughed.
 

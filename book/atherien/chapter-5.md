@@ -360,11 +360,11 @@ By lunchtime, I'd accumulated two new assignments and worked up quite an appetit
 
 Again.
 
-I purchased a chicken sandwich, a serving of fries and a bowl of macaroni and cheese before making my way toward our usual table.
+I purchased a chicken sandwich, a serving of fries and a bowl of macaroni and cheese before making my way toward our usual table. Emma spotted me coming and pulled her backpack off the chair beside her, dropping it at her feet so I could sit down.
 
 “Are we expecting company?” Lucas asked as I set my tray down.
 
-“Very funny,” I muttered, pulling out my chair.
+“Very funny,” I muttered, sliding into the seat Emma had saved me.
 
 “Seriously, I could've saved us a table for four,” he added.
 
