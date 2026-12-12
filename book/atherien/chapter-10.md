@@ -5,7 +5,6 @@ chapter_number: 10
 book: atherien
 permalink: /atherien/chapter-10/
 prev_url: /atherien/chapter-9/
-next_url: /atherien/chapter-11/
 ---
 
 I hit the seat belt release and pulled the door handle. The latch clicked. The door opened about an inch before the bent metal caught, and I slammed my knee into it hard enough to see spots.

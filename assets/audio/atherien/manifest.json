@@ -68,12 +68,5 @@
     "duration": 1413.485,
     "voice": "af_heart",
     "source_sha256": "582b3bddaa7507a0524314086c3896f447a030237a93677e3284ec2617cc0b90"
-  },
-  "11": {
-    "audio": "chapter-11.mp3",
-    "timings": "chapter-11.json",
-    "duration": 511.86,
-    "voice": "af_heart",
-    "source_sha256": "51cee5699259052fe1a717d68c4b229ac2a41a48fd5ffbd82346158f6898149d"
   }
 }
