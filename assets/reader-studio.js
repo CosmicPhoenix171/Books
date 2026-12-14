@@ -229,6 +229,27 @@ function syncRecording(){
  }
  save();
 }
+function readingIndex(){
+ const bounds=root.getBoundingClientRect();
+ const visible=document.caretRangeFromPoint?.(bounds.left+Math.min(80,bounds.width/2),innerHeight*.4)?.startContainer;
+ const passage=(visible?.parentElement)?.closest('.sentence');
+ return passage ? Number(passage.dataset.i) : -1;
+}
+function syncReadingPosition(index){
+ if(playing||index<0||!recordedCues.length)return;
+ const paragraph=sentences[index]?.paragraph;
+ const cue=recordedCues.find(item=>item.paragraph===paragraph);
+ if(!cue)return;
+ const changed=data.index!==index||data.recordedTime!==cue.start;
+ data.index=index;
+ data.lastExcerpt=sentences[index]?.text||'';
+ data.recordedTime=cue.start;
+ if(recordedReady&&Number.isFinite(recordedAudio.duration)){
+  recordedAudio.currentTime=Math.min(cue.start,recordedAudio.duration);
+ }
+ if(changed){save();writeResume('audio')}
+}
+window.addEventListener('scroll',()=>syncReadingPosition(readingIndex()),{passive:true});
 recordedAudio.addEventListener('play',()=>{if(!recordedReady){recordedAudio.pause();return}playing=true;setStatus('Recorded Kokoro Heart · playing'+(recordedCues.length?'':' · text-follow timing unavailable'));syncRecording()});
 recordedAudio.addEventListener('pause',()=>{if(!recordedReady)return;playing=false;save();writeResume('audio',true)});
 recordedAudio.addEventListener('timeupdate',()=>{if(recordedReady)syncRecording()});
@@ -293,10 +314,9 @@ function prepareManuscript(){
 window.readerPosition = {
  snapshot() {
    if (!sentences.length) return null;
-   const bounds=root.getBoundingClientRect();
-   const visible=document.caretRangeFromPoint?.(bounds.left+Math.min(80,bounds.width/2),innerHeight*.4)?.startContainer;
-   const passage=(visible?.parentElement)?.closest('.sentence');
-   const index=!playing && passage ? Number(passage.dataset.i) : data.index;
+   const visibleIndex=readingIndex();
+   const index=!playing&&visibleIndex>=0?visibleIndex:data.index;
+   if(!playing)syncReadingPosition(index);
    return {index,excerpt:sentences[index]?.text.slice(0,1500)||'',seconds:data.recordedTime||0};
  },
  restore(p) {
