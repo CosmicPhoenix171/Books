@@ -19,7 +19,7 @@ function writeResume(kind,force=false){
  const now=Date.now();
  if(kind==='audio'&&!force&&now-lastResumeWrite<1000)return;
  lastResumeWrite=now;
- const item={kind,book:bookId,chapter:chapterId,url:location.pathname,updatedAt:now,index:kind==='bookmark'?data.bookmark:data.index,excerpt:kind==='bookmark'?data.bookmarkExcerpt:data.lastExcerpt,seconds:kind==='audio'?data.recordedTime||0:0};
+ const item={kind,book:bookId,chapter:chapterId,url:location.pathname,updatedAt:now,index:kind==='bookmark'?data.bookmark:data.index,excerpt:kind==='bookmark'?data.bookmarkExcerpt:data.lastExcerpt,seconds:data.recordedTime||0};
  try{localStorage.setItem(RESUME_KEY,JSON.stringify(item))}catch(e){}
  updateResumeButton();
 }
@@ -132,12 +132,28 @@ function showBookmark(){
  $('restore').hidden=!valid;
  if(valid)root.querySelector('[data-i="'+data.bookmark+'"]')?.classList.add('bookmarked');
 }
+function recordingCueForSentence(index){
+ const paragraph=sentences[index]?.paragraph;
+ return recordedCues.find(cue=>cue.paragraph===paragraph);
+}
+function moveAudioToSentence(index){
+ const cue=recordingCueForSentence(index);
+ if(!cue)return false;
+ data.index=index;
+ data.lastExcerpt=sentences[index]?.text||'';
+ data.recordedTime=cue.start;
+ if(recordedReady&&Number.isFinite(recordedAudio.duration)){
+  recordedAudio.currentTime=Math.min(cue.start,recordedAudio.duration);
+ }
+ return true;
+}
 selectionButton('Bookmark line',()=>{
  captureSelection();
  if(selected<0)return;
  data.bookmark=selected;
  data.bookmarkExcerpt=sentences[selected].text;
  data.bookmarkUpdatedAt=Date.now();
+ moveAudioToSentence(selected);
  save();writeResume('bookmark',true);showBookmark();selectSentence(-1);
  setStatus('Line bookmarked.');
 });
@@ -196,7 +212,9 @@ function reconcileSavedLocations(){
 $('restore').onclick=()=>{
  const line=root.querySelector('.bookmarked');
  if(!line)return;
+ moveAudioToSentence(data.bookmark);
  mark(data.bookmark,false);
+ save();writeResume('bookmark',true);
  line.focus({preventScroll:true});
  line.scrollIntoView({behavior:'smooth',block:'center'});
 };
@@ -229,27 +247,6 @@ function syncRecording(){
  }
  save();
 }
-function readingIndex(){
- const bounds=root.getBoundingClientRect();
- const visible=document.caretRangeFromPoint?.(bounds.left+Math.min(80,bounds.width/2),innerHeight*.4)?.startContainer;
- const passage=(visible?.parentElement)?.closest('.sentence');
- return passage ? Number(passage.dataset.i) : -1;
-}
-function syncReadingPosition(index){
- if(playing||index<0||!recordedCues.length)return;
- const paragraph=sentences[index]?.paragraph;
- const cue=recordedCues.find(item=>item.paragraph===paragraph);
- if(!cue)return;
- const changed=data.index!==index||data.recordedTime!==cue.start;
- data.index=index;
- data.lastExcerpt=sentences[index]?.text||'';
- data.recordedTime=cue.start;
- if(recordedReady&&Number.isFinite(recordedAudio.duration)){
-  recordedAudio.currentTime=Math.min(cue.start,recordedAudio.duration);
- }
- if(changed){save();writeResume('audio')}
-}
-window.addEventListener('scroll',()=>syncReadingPosition(readingIndex()),{passive:true});
 recordedAudio.addEventListener('play',()=>{if(!recordedReady){recordedAudio.pause();return}playing=true;setStatus('Recorded Kokoro Heart · playing'+(recordedCues.length?'':' · text-follow timing unavailable'));syncRecording()});
 recordedAudio.addEventListener('pause',()=>{if(!recordedReady)return;playing=false;save();writeResume('audio',true)});
 recordedAudio.addEventListener('timeupdate',()=>{if(recordedReady)syncRecording()});
@@ -314,9 +311,7 @@ function prepareManuscript(){
 window.readerPosition = {
  snapshot() {
    if (!sentences.length) return null;
-   const visibleIndex=readingIndex();
-   const index=!playing&&visibleIndex>=0?visibleIndex:data.index;
-   if(!playing)syncReadingPosition(index);
+   const index=!playing&&data.bookmarkExcerpt?data.bookmark:data.index;
    return {index,excerpt:sentences[index]?.text.slice(0,1500)||'',seconds:data.recordedTime||0};
  },
  restore(p) {
@@ -341,7 +336,11 @@ function resumeLatest(){
  const index=Number.isFinite(item.index)?item.index:0;
  if(item.kind==='bookmark'){
   const match=matchPriorSentence(item.excerpt,index);
-  mark(match>=0?match:index,false);showBookmark();
+  const bookmarkIndex=match>=0?match:index;
+  data.bookmark=bookmarkIndex;
+  data.bookmarkExcerpt=sentences[bookmarkIndex]?.text||item.excerpt||'';
+  moveAudioToSentence(bookmarkIndex);
+  mark(bookmarkIndex,false);showBookmark();
  }else{
   data.recordedTime=Number(item.seconds)||0;
   mark(index,false);
