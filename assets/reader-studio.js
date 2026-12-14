@@ -312,7 +312,7 @@ window.readerPosition = {
  snapshot() {
    if (!sentences.length) return null;
    const index=!playing&&data.bookmarkExcerpt?data.bookmark:data.index;
-   return {index,excerpt:sentences[index]?.text.slice(0,1500)||'',seconds:data.recordedTime||0};
+   return {index,excerpt:sentences[index]?.text.slice(0,1500)||'',seconds:data.recordedTime||0,updatedAt:Math.max(data.audioUpdatedAt||0,data.bookmarkUpdatedAt||0)};
  },
  restore(p) {
    if (!sentences.length) return false;

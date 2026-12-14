@@ -49,6 +49,9 @@
               "url": {
                 ".validate": "newData.isString() && newData.val().length <= 500"
               },
+              "updatedAt": {
+                ".validate": "newData.isNumber() && newData.val() >= 0"
+              },
               "$other": {
                 ".validate": false
               }

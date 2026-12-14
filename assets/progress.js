@@ -4,6 +4,7 @@ const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncS
 const {book,chapter} = el('chapter').dataset;
 let account, db, ref, saved, last, dirty = false, ready = false;
 let lastChapter;
+const progressTime=p=>Number(p?.updatedAt)||0;
 function save(){
   const p = window.readerPosition?.snapshot();
   if (!ready || !dirty || !p) return;
@@ -55,9 +56,12 @@ open().then(({auth,db:database,authSDK})=>{
       if(owner!==account)return;
       const state=snapshot.val();
       lastChapter=String(state?.latest||chapter);
-      saved=state?.chapters?.[chapter];
+      const remoteSaved=state?.chapters?.[chapter];
+      const localSaved=window.readerPosition?.snapshot();
+      const keepLocal=localSaved && progressTime(localSaved)>progressTime(remoteSaved);
+      saved=keepLocal?localSaved:remoteSaved;
       resume.textContent='Go to bookmark';
-      if(lastChapter!==chapter && state?.chapters?.[lastChapter]?.url){
+      if(!keepLocal && lastChapter!==chapter && state?.chapters?.[lastChapter]?.url){
         const url=new URL(state.chapters[lastChapter].url,location.origin);
         if(url.origin===location.origin && url.pathname.startsWith('/Books/')){
           sessionStorage.setItem('readerResumeUrl:'+book+':'+lastChapter,url.pathname);
@@ -66,6 +70,10 @@ open().then(({auth,db:database,authSDK})=>{
       }else resume.textContent='Go to bookmark';
       if(saved)resume.hidden=false;
       ready=true;
+      if(keepLocal){
+        dirty=true;
+        save();
+      }
       status.textContent=saved?'Signed in. Your saved place is available.':'Signed in. Progress sync is on.';
     }catch{if(owner===account)status.textContent='Signed in. Firebase denied or could not load saved progress.'}
   });
