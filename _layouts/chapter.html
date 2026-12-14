@@ -26,10 +26,11 @@
 {% assign cover = page.image %}{% if page.book == 'atherien' %}{% assign cover = '/assets/covers/atherien.webp' %}{% endif %}
 {% if cover %}<meta property="og:image" content="{{ cover | absolute_url }}">{% endif %}
 <link rel="icon" href="{{ '/assets/brand.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=3"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
-</head><body>
+<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=4"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
+</head><body class="auth-required">
 <header class="top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a> {{ book_name | escape }} <span>/ Reading Studio</span></div>
 <nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a></nav><div class="account-tools"><details class="reader-settings"><summary>Settings</summary><div class="reader-settings-menu"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"><label for="readerTheme">Page color</label><select id="readerTheme"><option value="cosmic">Cosmic</option><option value="night">Night</option><option value="paper">Paper</option></select><label id="followSetting" hidden><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div></details><button id="resumeLatest" class="btn small" hidden>Go to bookmark</button><button id="googleLogin" class="btn small">Sign in with Google</button><span id="syncStatus" role="status"></span></div></header>
+<section class="signin-gate" id="signinGate" role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Google sign-in is required to read books and use reading progress across your devices.</p><p>Use the <strong>Sign in with Google</strong> button above to continue.</p></section>
 <div class="layout"><main class="main"><div class="intro{% if cover %} studio-book-intro{% endif %}">
 {% if cover %}<img class="studio-book-cover" src="{{ cover | relative_url }}" alt="{{ book_name | escape }} cover" width="1024" height="1536">{% endif %}
 <div class="studio-book-copy"><div class="eyebrow">Manuscript · <span id="chapterRevision">{{ page.revision | default: 'Current manuscript' | escape }}</span></div><h1>{{ book_name | escape }}</h1><div class="subtitle">{{ page.title | escape }} · Reading and annotation studio</div>
@@ -51,4 +52,4 @@
 <p id="publicStatus" role="status">Loading public notes…</p><button class="btn" id="retryNotes" hidden>Retry loading notes</button><div id="publicNotes"></div>
 </aside></div></div>
 
-<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=12" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=2"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=4"></script></body></html>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=12" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=2"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=5"></script></body></html>

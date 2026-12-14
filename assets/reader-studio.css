@@ -7,6 +7,11 @@ button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer}a{
 .top{padding:10px max(18px,calc((100vw - 1460px)/2));display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--edge);background:var(--panel)}
 .brand{font-weight:800;letter-spacing:.11em;font-size:13px;text-transform:uppercase}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:700}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 355px;max-width:1450px;margin:auto;min-height:calc(100vh - 75px)}
+body.auth-required .layout{display:none}
+.signin-gate{max-width:620px;margin:12vh auto;padding:32px 28px;text-align:center;background:var(--panel);border:1px solid var(--edge);border-radius:14px}
+.signin-gate h1{font-size:clamp(32px,5vw,48px)}
+.signin-gate p{color:var(--muted)}
+.signin-gate[hidden]{display:none}
 .main{min-width:0;padding:30px clamp(20px,4vw,64px) 88px}.side{border-left:1px solid var(--edge);background:var(--panel);padding:18px;position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto}
 h1{font:700 clamp(37px,5vw,60px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:8px 0 5px}h2{font:700 21px Georgia,serif;margin:0 0 6px}.subtitle{color:var(--muted);font-size:14px}.intro{padding-bottom:20px;border-bottom:1px solid var(--edge);margin-bottom:22px}
 .toolbar{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.btn{background:var(--panel2);border:1px solid var(--edge);border-radius:8px;padding:9px 12px;font-weight:650}.btn:hover{border-color:var(--accent)}.primary{background:var(--accent);color:#1b1711;border-color:var(--accent)}.small{font-size:12px;padding:7px 9px}

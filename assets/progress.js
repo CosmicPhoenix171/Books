@@ -5,6 +5,12 @@ const {book,chapter} = el('chapter').dataset;
 let account, db, ref, saved, last, dirty = false, ready = false;
 let lastChapter;
 let stopProgressWatch=()=>{};
+document.body.classList.add('auth-required');
+const signinGate=el('signinGate');
+function setReadingAccess(allowed){
+  document.body.classList.toggle('auth-required',!allowed);
+  if(signinGate)signinGate.hidden=allowed;
+}
 const progressTime=p=>Number(p?.updatedAt)||0;
 function save(){
   const p = window.readerPosition?.snapshot();
@@ -52,6 +58,7 @@ open().then(({auth,db:database,authSDK})=>{
     account=user?.providerData.some(p=>p.providerId==='google.com')?user:null;
     ready=false;dirty=false;last=null;saved=null;
     login.textContent=account?'Sign out':'Sign in with Google';
+    setReadingAccess(Boolean(account));
     if(!account){status.textContent='';return}
     const owner=account;
     ref=db.ref(db.getDatabase(auth.app),'readerProgress/'+user.uid+'/'+book);
