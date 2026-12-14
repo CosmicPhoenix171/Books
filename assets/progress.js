@@ -25,6 +25,7 @@ audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused)dirty=true});
 audio.addEventListener('pause',save);
 setInterval(()=>{if(ready && window.readerPosition?.narrating())dirty=true;save()},5000);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
+document.addEventListener('reader-progress-changed',()=>{if(ready){dirty=true;save()}});
 resume.onclick=()=>{
   if(!saved){window.resumeLatest?.();return}
   if(!saved)return;

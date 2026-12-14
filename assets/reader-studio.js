@@ -155,6 +155,7 @@ selectionButton('Bookmark line',()=>{
  data.bookmarkUpdatedAt=Date.now();
  moveAudioToSentence(selected);
  save();writeResume('bookmark',true);showBookmark();selectSentence(-1);
+ document.dispatchEvent(new CustomEvent('reader-progress-changed'));
  setStatus('Line bookmarked.');
 });
 selectionButton('Add note',editSelectedNote);
