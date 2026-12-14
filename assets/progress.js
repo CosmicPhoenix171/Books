@@ -4,6 +4,7 @@ const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncS
 const {book,chapter} = el('chapter').dataset;
 let account, db, ref, saved, last, dirty = false, ready = false;
 let lastChapter;
+let stopProgressWatch=()=>{};
 const progressTime=p=>Number(p?.updatedAt)||0;
 function save(){
   const p = window.readerPosition?.snapshot();
@@ -46,6 +47,8 @@ open().then(({auth,db:database,authSDK})=>{
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
   };
   authSDK.onAuthStateChanged(auth,async user=>{
+    stopProgressWatch();
+    stopProgressWatch=()=>{};
     account=user?.providerData.some(p=>p.providerId==='google.com')?user:null;
     ready=false;dirty=false;last=null;saved=null;
     login.textContent=account?'Sign out':'Sign in with Google';
@@ -61,6 +64,7 @@ open().then(({auth,db:database,authSDK})=>{
       const localSaved=window.readerPosition?.snapshot();
       const keepLocal=localSaved && progressTime(localSaved)>progressTime(remoteSaved);
       saved=keepLocal?localSaved:remoteSaved;
+      const restoreCurrent=!keepLocal && Boolean(remoteSaved) && lastChapter===chapter;
       resume.textContent='Go to bookmark';
       if(!keepLocal && lastChapter!==chapter && state?.chapters?.[lastChapter]?.url){
         const url=new URL(state.chapters[lastChapter].url,location.origin);
@@ -69,12 +73,24 @@ open().then(({auth,db:database,authSDK})=>{
           saved=state.chapters[lastChapter];resume.textContent='Go to bookmark';
         }
       }else resume.textContent='Go to bookmark';
+      if(restoreCurrent)window.readerPosition?.restore(remoteSaved);
       if(saved)resume.hidden=false;
       ready=true;
       if(keepLocal){
         dirty=true;
         save();
       }
+      stopProgressWatch=db.onValue(ref,liveSnapshot=>{
+        if(owner!==account)return;
+        const liveState=liveSnapshot.val();
+        const remote=liveState?.chapters?.[chapter];
+        const local=window.readerPosition?.snapshot();
+        if(!remote || !local || progressTime(remote)<=progressTime(local))return;
+        saved=remote;
+        lastChapter=String(liveState?.latest||chapter);
+        if(lastChapter===chapter)window.readerPosition?.restore(remote);
+        status.textContent='A newer saved place was synced.';
+      });
       status.textContent=saved?'Signed in. Your saved place is available.':'Signed in. Progress sync is on.';
     }catch{if(owner===account)status.textContent='Signed in. Firebase denied or could not load saved progress.'}
   });
