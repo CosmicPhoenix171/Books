@@ -321,9 +321,13 @@ window.readerPosition = {
      const match=sentences.findIndex(s=>s.text.slice(0,1500)===p.excerpt);
      if(match>=0)index=match;
    }
+   data.bookmark=index;
+   data.bookmarkExcerpt=sentences[index]?.text||p.excerpt||'';
+   data.bookmarkUpdatedAt=Number(p.updatedAt)||data.bookmarkUpdatedAt||Date.now();
    data.recordedTime=p.seconds;
    if(recordedAudio.readyState && Number.isFinite(recordedAudio.duration))recordedAudio.currentTime=Math.min(p.seconds,recordedAudio.duration);
    mark(index,false);
+   showBookmark();
    root.querySelector('[data-i="'+index+'"]')?.scrollIntoView({block:'center'});
    return true;
  },
