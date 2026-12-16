@@ -90,7 +90,8 @@ async function loadUpdate() {
     if (!commitResponse.ok) throw new Error(`GitHub commit request failed (${commitResponse.status})`);
     const details = await commitResponse.json();
     const file = details.files?.find(item => item.filename === sourcePath);
-    if (!file?.patch) return;
+    // A chapter's first publication has no earlier text to compare.
+    if (!file?.patch || file.status === 'added') return;
     showChanges({sha:commit.sha,patch:file.patch,message:details.commit?.message?.split('\n')[0] || 'Chapter updated',date:details.commit?.author?.date || details.commit?.committer?.date});
     let seen = '';
     try { seen = localStorage.getItem(seenKey) || ''; } catch {}
