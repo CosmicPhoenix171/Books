@@ -74,7 +74,7 @@ I'd been so exhausted when we arrived that I hadn't really appreciated how impos
 
 “Then how did Lucas get in?”
 
-“Clayton invited him into his home,” Emma explained. “Lucas can come through that door with us. He still couldn't follow me through a portal into the Under Realm.”
+“Clayton invited all three of us into his home,” Emma explained, nodding toward the door. “That's why Lucas could come through with us. He still couldn't follow me through a portal into the Under Realm.”
 
 Lucas turned toward Clayton. “So if I walked out of here right now and tried coming back in without permission?”
 

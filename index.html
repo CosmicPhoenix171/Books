@@ -2,12 +2,13 @@
 layout: default
 title: "Books"
 ---
+{% assign atherien_count = site.pages | where: "book", "atherien" | size %}
 <section id="library" aria-labelledby="library-title">
 <div class="library-head" style="margin-top:0;flex-wrap:wrap">
   <div><h1 id="library-title" style="margin:0;font-size:clamp(26px,4vw,36px)">Explore books</h1><p id="result-count" aria-live="polite">8 projects</p></div>
   <nav aria-label="Reading shortcuts" style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem">
     <a id="home-resume" hidden>Continue reading</a>
-    <a href="table-of-contents.html">All chapters ↗</a>
+    <a href="{{ '/table-of-contents/' | relative_url }}">All chapters ↗</a>
   </nav>
 </div>
 <div class="library-controls">
@@ -17,7 +18,7 @@ title: "Books"
 <div class="catalog">
 <article class="book-card" data-status="available" data-search="Atherien Urban fantasy A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.">
   <a class="book-cover book-cover-art" href="atherien/" aria-label="Explore Atherien"><img src="assets/covers/atherien.webp" alt="Atherien book cover featuring a golden celestial phoenix-dragon with purple and blue wings" width="1024" height="1536" decoding="async" loading="lazy"></a>
-  <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>10 chapters</div><h3><a href="atherien/">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="atherien/">Explore chapters <span aria-hidden="true">↗</span></a></div>
+  <div class="book-card-body"><div class="book-meta"><span class="status-dot available"></span>{{ atherien_count }} chapters</div><h3><a href="atherien/">Atherien</a></h3><p>A damaged pendant threatens to unravel the secrets behind Stella’s ordinary college life.</p><a class="card-link" href="atherien/">Explore chapters <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="book-card" data-status="available" data-search="Still Operational Military sci-fi A young mech unit struggles to survive a war that has already taken four of its original twelve soldiers.">
   <a class="book-cover book-cover-art" href="still-operational/" aria-label="Explore Still Operational"><img src="assets/covers/still-operational.webp" alt="Still Operational cover showing the eight young mech pilots together in front of their combat mech" width="1024" height="1536" decoding="async" loading="lazy"></a>
@@ -59,6 +60,16 @@ title: "Books"
 const cards=Array.from(document.querySelectorAll('.book-card')), search=document.getElementById('book-search'), buttons=Array.from(document.querySelectorAll('[data-filter]')), count=document.getElementById('result-count');let filter='all';
 function apply(){const q=search.value.trim().toLowerCase();let n=0;cards.forEach(card=>{const show=(filter==='all'||card.dataset.status===filter)&&card.dataset.search.toLowerCase().includes(q);card.hidden=!show;if(show)n++});count.textContent=n+' '+(n===1?'project':'projects');document.getElementById('no-results').hidden=n!==0}
 buttons.forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply()}));search.addEventListener('input',apply);
-try{const n=Number(localStorage.getItem('sv:book:atherien'));if(Number.isInteger(n)&&n>=1&&n<=10){const a=document.getElementById('home-resume');a.href='atherien/chapter-'+n+'.html';a.textContent='Continue Atherien · Ch. '+n;a.hidden=false}}catch(e){}
+try {
+  const chapter = Number(localStorage.getItem('sv:book:atherien'));
+  if (Number.isInteger(chapter) && chapter >= 1 && chapter <= {{ atherien_count }}) {
+    const resume = document.getElementById('home-resume');
+    resume.href = '{{ "/atherien/" | relative_url }}chapter-' + chapter + '/';
+    resume.textContent = 'Continue Atherien · Ch. ' + chapter;
+    resume.hidden = false;
+  }
+} catch (error) {
+  // Browsers can block access to local storage.
+}
 })();
 </script>

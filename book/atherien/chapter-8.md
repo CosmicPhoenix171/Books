@@ -118,7 +118,7 @@ Clayton raised an eyebrow. “You really don't know much about any of this, do y
 
 “Fair point.” He tapped his fingers against the steering wheel. “Merlin, would you be so kind?”
 
-“Certainly. Mana is the energy upon which magic depends. Supernatural beings possess varying amounts of it, and certain species are capable of manipulating it to produce magical phenomena,” Merlin explained.
+“Certainly. Mana is the energy upon which magic depends. All living things possess varying amounts of it, and certain species are capable of manipulating it to produce magical phenomena,” Merlin explained.
 
 “So, like a mana bar in a video game?” Lucas asked.
 
@@ -178,21 +178,17 @@ Clayton led us toward the abandoned storefront. Up close, the building looked ev
 
 “Wouldn't surprise me,” Clayton said.
 
-He stopped in front of an old wooden door, adjusting his hold on Emma. “Darlin', mind gettin' the door for me?”
+He stopped in front of an old wooden door and shifted Emma a little higher in his arms. I reached for the tarnished brass handle.
 
-I reached for the tarnished brass handle.
+“Hang on, darlin'.” He nodded toward the door. “I'll get it. Just hold it open for me, would ya?”
 
-“Hold on a second,” he added.
+I stepped back, curious to see how he planned on managing that.
 
-I pulled my hand away.
-
-Clayton looked at Lucas. “Son, I'm grantin' you permission to enter my residence. Stay with us, and don't go wanderin' off.”
+Clayton looked from Lucas to me, then down at Emma. “All three of you have my permission to enter my home. Once we're inside, stick with me. No wanderin' off.”
 
 “Uh... okay?” Lucas frowned.
 
-Clayton nodded toward the door. “I'll set the destination. You just turn the handle.”
-
-I turned the handle and pulled. Warm air brushed against my face. For several seconds, I couldn't move. Beyond the doorway was a beautiful room with polished wooden floors, intricately carved furniture and a large stone fireplace. Tall bookshelves lined the walls, filled with hundreds of books, some so large they looked like they belonged in a museum. A leather couch faced the fireplace, with two comfortable armchairs and a low wooden table between them. It looked like something straight out of a fantasy novel.
+Clayton turned sideways, pressed the brass lever down with his elbow and nudged the door open with the toe of his boot. I stepped in front of him to hold it open. Warm air brushed against my face. For several seconds, I couldn't move. Beyond the doorway was a beautiful room with polished wooden floors, intricately carved furniture and a large stone fireplace. Tall bookshelves lined the walls, filled with hundreds of books, some so large they looked like they belonged in a museum. A leather couch faced the fireplace, with two comfortable armchairs and a low wooden table between them. It looked like something straight out of a fantasy novel.
 
 I checked the boarded-up windows beside me, then peered through the doorway again. “What the hell?”
 
@@ -220,21 +216,21 @@ I looked back through the doorway. The abandoned parking lot was still visible o
 
 “Could you do that with any door?” I asked.
 
-“Pretty much,” Clayton replied.
+“Only the ones with the right mark on 'em,” Clayton replied. With Emma still in his arms, he nodded toward a faint symbol carved into the doorframe. I hadn't noticed it until now.
 
-“Any door?” I blinked.
+“A mark?” I blinked.
 
-“Doors, staircases. Depends on where I'm tryin' to go,” he explained.
+“Doors, staircases. Long as both ends are marked,” he explained.
 
-Lucas looked positively delighted. “So you could open your bathroom door and walk into a completely different building?”
+Lucas looked positively delighted. “So you could carve one on your bathroom door and walk into a completely different building?”
 
-“Provided I've got permission to be there, sure,” Clayton said.
+“If I wanted to pay for it. Runes ain't cheap, son,” Clayton said. “And I'd still need permission to be there.”
 
 I imagined accidentally walking into somebody else's bathroom in the middle of the night. That sounded like an absolute nightmare.
 
 I shut the door behind us. “Then why did we have to drive all the way out here?”
 
-Clayton looked down at Emma. “Would you rather I'd carried her through a busy restaurant lookin' like this?”
+Clayton looked down at Emma. “Restaurant ain't got a marked door, darlin'. And even if it did, would you rather I'd carried her through a busy dinner crowd lookin' like this?”
 
 “Fair enough.” I took another look at her pointed ears, then down at my own bloodstained clothes.
 
@@ -666,9 +662,9 @@ The sound of ceramic touching wood drew my attention toward the table. Clayton s
 
 “Now, before you go puttin' all that on your friend, there's somethin' you oughta understand,” he said.
 
-He returned to the kitchen and emerged a moment later with three glasses of water.
+He went back to the kitchen and came out a moment later with a tray holding three glasses of water and a fourth bowl of chili.
 
-“She ain't the only one who's been keepin' things from ya.” Clayton set the glasses on the table.
+“She ain't the only one who's been keepin' things from ya.” Clayton handed out the glasses and set his bowl on the table beside the empty armchair.
 
 “Mom?” I looked up at him.
 

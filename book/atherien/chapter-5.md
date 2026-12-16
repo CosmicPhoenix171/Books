@@ -276,7 +276,7 @@ Against my better judgment, I stopped.
 
 Madison gestured toward her own neck.
 
-“Your precious little necklace. You certainly made a big enough deal about it last week.”
+“Your precious little necklace. You certainly made a big enough deal about it two weeks ago.”
 
 My fingers instinctively curled.
 
@@ -302,7 +302,7 @@ Madison's smile widened.
 
 “I was wondering how long that would take.”
 
-And suddenly, I understood. She wanted me to get angry. Every little comment, every insult, every condescending smile was intended to accomplish exactly that. I'd practically handed her what she wanted last week. I wasn't going to make that mistake again.
+And suddenly, I understood. She wanted me to get angry. Every little comment, every insult, every condescending smile was intended to accomplish exactly that. I'd practically handed her what she wanted last time. I wasn't going to make that mistake again.
 
 “Do you seriously have nothing better to do with your time?” I asked.
 
@@ -352,7 +352,7 @@ Emma studied me for a moment before returning to her notes.
 
 I tried reading the paragraph again. It wasn't that I was particularly distracted by what had happened with Madison. If anything, I was pleased with how I'd handled her. It was more of an uncomfortable feeling I couldn't seem to shake. Like when someone was standing behind you, just outside your field of vision. Except nobody was there.
 
-I shifted in my seat and tried to put the feeling out of my mind. Perhaps the events of last weekend were finally catching up with me. Getting held at gunpoint probably wasn't something a person simply got over in ten days, regardless of how well their leg had healed.
+I shifted in my seat and tried to put the feeling out of my mind. Perhaps the events of that Friday night were finally catching up with me. Getting held at gunpoint probably wasn't something a person simply got over in ten days, regardless of how well their leg had healed.
 
 ...
 
@@ -494,7 +494,7 @@ I slipped my phone back into my pocket. Between the unfamiliar man, the strange 
 
 Who in their right mind would find any of that interesting?
 
-I'd actually managed to finish my philosophy assignment by the time Emma found me in the library. Granted, that had more to do with my phone being nearly dead than any newfound sense of academic responsibility.
+I'd actually managed to finish my philosophy assignment by the time Emma found me in the library. Granted, that had more to do with my phone battery getting low than any newfound sense of academic responsibility.
 
 “There you are!” Emma whispered, dropping into the chair beside me. “Are you almost done?”
 
