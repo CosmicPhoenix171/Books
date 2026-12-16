@@ -60,3 +60,10 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,.sentence:focus
 
 .selection-note{display:flex;gap:6px;align-items:center}
 #chapter .sentence.bookmarked{border-inline-start:3px solid var(--accent);padding-inline-start:.18em}
+.chapter-updates{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 14px;margin-bottom:18px;border:1px solid var(--accent);border-radius:10px;background:var(--panel2)}
+.chapter-updates-copy{display:flex;flex-direction:column;min-width:0}.chapter-updates-copy strong{font-size:13px}.chapter-updates-copy span{color:var(--muted);font-size:12px}
+.chapter-update-drawer{position:fixed;inset:0;z-index:145;pointer-events:none;visibility:hidden}.chapter-update-drawer::before{content:"";position:absolute;inset:0;background:rgba(4,7,12,.64);opacity:0;transition:opacity .2s ease}.chapter-update-drawer.is-open{pointer-events:auto;visibility:visible}.chapter-update-drawer.is-open::before{opacity:1}.chapter-update-drawer .side{position:absolute;inset:0 0 0 auto;width:min(560px,100%);max-height:none;overflow-y:auto;border:0;border-left:1px solid var(--edge);padding:18px;box-shadow:-18px 0 45px rgba(0,0,0,.28);transform:translateX(100%);transition:transform .24s ease}.chapter-update-drawer.is-open .side{transform:translateX(0)}
+.chapter-change-list{padding:0;margin:18px 0;list-style:none;font:12px/1.5 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.chapter-change-list li{padding:5px 8px;border-left:3px solid var(--edge);background:#111923}.chapter-change-list li+li{border-top:1px solid var(--edge)}.chapter-change-added{color:#9ce7a8;border-left-color:#4caf68!important}.chapter-change-removed{color:#ffaaa8;border-left-color:#d45d5d!important}
+.chapter-highlight-setting{display:flex;align-items:center;gap:8px;margin:12px 0;color:var(--text);font-size:13px}.chapter-highlight-setting input{accent-color:var(--accent)}
+#chapter .sentence.changed{background:rgba(255,214,92,.35);box-shadow:0 0 0 2px rgba(255,214,92,.25)}
+@media(prefers-reduced-motion:reduce){.chapter-update-drawer::before,.chapter-update-drawer .side{transition:none}}

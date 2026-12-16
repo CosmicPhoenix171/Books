@@ -8,7 +8,7 @@ const RESUME_KEY='sv:resume:latest';
 const themeKey='sv:reader-theme';
 const exportName=bookId+'-chapter-'+chapterId;
 const oldRecorded=()=>{try{return JSON.parse(localStorage.getItem('sv:recorded:'+bookId+':'+chapterId)||'{}')}catch(e){return {}}};
-let publicNotes=[];
+let publicNotes=[],changedPassages=[],highlightChanged=true;
 let data={index:0,bookmark:0,speed:1,fontSize:19};
 try{Object.assign(data,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 
@@ -184,9 +184,28 @@ function refreshAnnotations(){
  }
  root.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('annotated',annotated.has(Number(el.dataset.i))));
 }
+function normalizeChangedText(text){
+ return String(text).replace(/!\[[^\]]*\]\([^)]*\)/g,'').replace(/\[([^\]]+)\]\([^)]*\)/g,'$1').replace(/[`*_>#]/g,'').replace(/\s+/g,' ').trim();
+}
+function refreshChangedLines(){
+ const lines=changedPassages.map(normalizeChangedText).filter(line=>line.length>=20);
+ root.querySelectorAll('.sentence').forEach(el=>{
+  const sentence=normalizeChangedText(el.textContent);
+  const changed=highlightChanged&&lines.some(line=>sentence.includes(line)||line.includes(sentence));
+  el.classList.toggle('changed',changed);
+ });
+}
 document.addEventListener('chapter-notes-loaded',event=>{
  publicNotes=event.detail;
  refreshAnnotations();
+});
+document.addEventListener('chapter-changes-loaded',event=>{
+ changedPassages=Array.isArray(event.detail?.lines)?event.detail.lines:[];
+ refreshChangedLines();
+});
+document.addEventListener('chapter-change-highlighting',event=>{
+ highlightChanged=event.detail?.enabled===true;
+ refreshChangedLines();
 });
 function matchPriorSentence(excerpt,oldIndex){
  if(!excerpt)return -1;
@@ -305,6 +324,7 @@ function prepareManuscript(){
  }
  if(!sentences.length){setStatus('No manuscript passages available.');return}
  reconcileSavedLocations();showBookmark();mark(data.index,false);refreshAnnotations();
+ refreshChangedLines();
  setStatus('Ready · '+blocks.length+' paragraphs, '+sentences.length+' passages. Tap Play to begin.');
  try{localStorage.setItem('sv:book:'+bookId,chapterId)}catch(e){}
  initRecording();
