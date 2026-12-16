@@ -34,6 +34,7 @@ function formatDate(value) {
 function changedLines(patch) {
   let oldLine = 0;
   let newLine = 0;
+  let frontMatter = false;
   const changes = [];
   for (const line of patch.split('\n')) {
     const header = line.match(/^@@ -(\d+)/);
@@ -44,11 +45,16 @@ function changedLines(patch) {
       continue;
     }
     if (line.startsWith('+++') || line.startsWith('---')) continue;
+    const sourceLine = line.slice(1);
+    if (sourceLine.trim() === '---') {
+      frontMatter = !frontMatter;
+      continue;
+    }
     if (line.startsWith('+')) {
-      changes.push({line, label:`L${newLine}`, className:'chapter-change-added'});
+      if (!frontMatter) changes.push({line, label:`L${newLine}`, className:'chapter-change-added'});
       newLine++;
     } else if (line.startsWith('-')) {
-      changes.push({line, label:`L${oldLine}`, className:'chapter-change-removed'});
+      if (!frontMatter) changes.push({line, label:`L${oldLine}`, className:'chapter-change-removed'});
       oldLine++;
     } else if (line.startsWith(' ')) {
       oldLine++;
@@ -61,7 +67,7 @@ function changedLines(patch) {
 function showChanges(update) {
   currentUpdate = update;
   const changes = changedLines(update.patch);
-  list.replaceChildren(...(changes.length ? changes : [{line:'No line-level patch was provided by GitHub.',label:'',className:''}]).map(change => {
+  list.replaceChildren(...(changes.length ? changes : [{line:'No manuscript prose changes were found in this update.',label:'',className:''}]).map(change => {
     const item = document.createElement('li');
     item.className = change.className;
     item.textContent = change.label ? `${change.label} ${change.line}` : change.line;
