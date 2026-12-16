@@ -5,6 +5,7 @@ chapter_number: 10
 book: atherien
 permalink: /atherien/chapter-10/
 prev_url: /atherien/chapter-9/
+next_url: /atherien/chapter-11/
 ---
 
 I hit the seat belt release and pulled the door handle. The latch clicked. The door opened about an inch before the bent metal caught, and the jolt ran all the way up my arm.
@@ -93,7 +94,7 @@ The man rubbing his knuckles followed Clayton’s gaze. “Well, who do we have 
 
 “No? Then what's she doing in your car?”
 
-“Enjoyin' a lovely evening drive until you assholes ruined it.”
+“Enjoyin' a lovely evening drive,” Clayton drawled. He gave the battered car a long, mournful look. “Until you assholes ruined it.”
 
 The man struck him again. I flinched at the sound, struggling against the enormous hands wrapped around my wrists. Clayton lowered his head briefly before looking back up at him with a bloodied grin.
 
@@ -115,7 +116,7 @@ The man crouched in front of him, resting his forearms on his knees. For the fir
 
 Under any other circumstances, I probably would've laughed. Instead, I stood there wondering how someone could be so damn calm while getting the crap beaten out of them.
 
-A metallic pop came from the Trans Am. I turned toward it, remembering what I'd seen while trying to force the door open. The dent along the passenger side was considerably smaller now, and the twisted metal around the wheel well was slowly pulling itself back into shape.
+A metallic pop came from the Trans Am. I turned toward it, remembering what I'd seen while trying to force the door open. The dent along the passenger side was considerably smaller now, and the twisted metal around the wheel well was slowly pulling itself back into shape. The driver's side, where we'd come down the hardest, was still caved in.
 
 One of the men holding Clayton glanced toward the car.
 
@@ -221,7 +222,7 @@ The man frowned. “What's so funny?”
 
 The roar of an engine made me jump. The man standing in front of me turned, and I finally caught sight of the Trans Am.
 
-Its headlights illuminated the gravel, and although the front bumper was still slightly crooked, the damage I'd seen earlier was almost completely gone.
+Its headlights illuminated the gravel. The front bumper was still slightly crooked, and the driver's side was still caved in from the roll, but all four wheels were turning.
 
 It was coming straight toward us.
 
@@ -267,7 +268,7 @@ I hesitated, looking between him and the open passenger door. Every part of me w
 
 I threw myself into the passenger seat, and the door slammed shut beside me. The dashboard was illuminated, although several warning indicators were still flashing. The engine roared as the Trans Am accelerated, throwing me back against the seat.
 
-“Wait! Merlin, we need to get Clayton!” I shouted, twisting around to look through the rear window.
+“Wait! Merlin, we need to get Clayton!” I shouted, twisting around to look through the cracked rear window.
 
 The car continued accelerating.
 
@@ -347,11 +348,11 @@ I straightened in my seat, looking around the interior of the old Trans Am.
 
 “Did we seriously just run out of magic?”
 
-“In a manner of speaking,” Merlin replied. “The vehicle utilizes a specialized magical fuel to sustain its alternate configuration, protective barrier and self-repair enchantments. Unfortunately, repairing the extensive damage caused by the collision consumed most of our remaining reserves.”
+“In a manner of speaking,” Merlin replied. “The vehicle utilizes a specialized magical fuel to sustain its alternate configuration, protective barrier and self-repair enchantments. Unfortunately, repairing even part of the damage caused by the collision consumed most of our remaining reserves.”
 
 “So it can't fix itself anymore?” I asked.
 
-“Not until it has been replenished. Fortunately, the essential mechanical components have already been restored.”
+“Not until it has been replenished. Fortunately, the essential mechanical components have already been restored. I'm afraid the bodywork will have to wait.”
 
 “And we're not going to run out of actual gas, are we?”
 
@@ -375,7 +376,7 @@ The old door began rolling upward. I expected to see a cramped garage filled wit
 
 As we drove inside, overhead lights switched on in succession, revealing an enormous garage. Several cars were parked neatly along one wall, ranging from older classics to modern sports cars. A pair of vans occupied the spaces farther down, beside a workbench lined with tools and equipment. There were even two vehicle lifts, one of which held a partially dismantled car.
 
-I turned around in my seat. Through the rear window, I could still see the narrow driveway we'd just entered from before the garage door rolled shut behind us.
+I turned around in my seat. Through the cracked rear window, I could still see the narrow driveway we'd just entered from before the garage door rolled shut behind us.
 
 “Wait. Is this another one of those dimensional doorway things?” I asked.
 
