@@ -87,6 +87,10 @@ function selectionButton(label,handler){
  actions.appendChild(button);
 }
 function refreshSelection(){
+ if(notesDrawer?.classList.contains('is-open')){
+  actions.hidden=true;
+  return;
+ }
  const sel=window.getSelection();
  const highlighted=sel && !sel.isCollapsed && sel.toString().trim() && root.contains(sel.anchorNode) && root.contains(sel.focusNode);
  actions.hidden=selected<0 && !highlighted;
@@ -112,19 +116,24 @@ function editSelectedNote(){
  $('noteText').focus({preventScroll:true});
 }
 const notesDrawer=$('notesDrawer');
-function openNotesDrawer(){
- if(!notesDrawer)return;
+let notesReturnTarget;
+function openNotesDrawer(opener = root.querySelector('.active-note')){
+ if(!notesDrawer || notesDrawer.classList.contains('is-open'))return;
+ notesReturnTarget=opener || $('notesJump');
+ actions.hidden=true;
  notesDrawer.classList.add('is-open');
  notesDrawer.setAttribute('aria-hidden','false');
  document.body.classList.add('notes-open');
- $('closeNotes')?.focus();
+ $('notesPanel').scrollTop=0;
+ $('closeNotes')?.focus({preventScroll:true});
 }
 function closeNotesDrawer(){
- if(!notesDrawer)return;
+ if(!notesDrawer || !notesDrawer.classList.contains('is-open'))return;
+ notesReturnTarget?.focus({preventScroll:true});
+ notesReturnTarget=null;
  notesDrawer.classList.remove('is-open');
  notesDrawer.setAttribute('aria-hidden','true');
  document.body.classList.remove('notes-open');
- $('notesJump')?.focus();
 }
 function showBookmark(){
  root.querySelector('.bookmarked')?.classList.remove('bookmarked');
@@ -238,7 +247,7 @@ $('restore').onclick=()=>{
  line.focus({preventScroll:true});
  line.scrollIntoView({behavior:'smooth',block:'center'});
 };
-$('notesJump').onclick=()=>{openNotesDrawer();document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{showAll:true}}))};
+$('notesJump').onclick=()=>{openNotesDrawer($('notesJump'));document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{showAll:true}}))};
 $('closeNotes')?.addEventListener('click',closeNotesDrawer);
 notesDrawer?.addEventListener('click',event=>{if(event.target===notesDrawer)closeNotesDrawer()});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&notesDrawer?.classList.contains('is-open'))closeNotesDrawer()});
