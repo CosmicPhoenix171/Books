@@ -1,28 +1,15 @@
-import {watchReaders} from "./reader-positions.js?v=1";
-const sdk = 'https://www.gstatic.com/firebasejs/11.10.0/';
-const config = {
-  apiKey: 'AIzaSyCHzlVoWG1WqTb1llACxqcBEmMfHtUehY0',
-  authDomain: 'blackwell-45fb8.firebaseapp.com',
-  databaseURL: 'https://blackwell-45fb8-default-rtdb.firebaseio.com',
-  projectId: 'blackwell-45fb8',
-  appId: '1:863206331351:web:c7efc55bc179a1b97a7192'
-};
+import {watchReaders} from "./reader-positions.js?v=2";
+import {openAccount} from './reader-account.js?v=1';
 const chapter = document.getElementById('chapter');
 const button = document.getElementById('publishNote');
 const draft = document.getElementById('noteText');
 const status = document.getElementById('publicStatus');
 const list = document.getElementById('publicNotes');
 const path = 'bookReaderNotes/' + chapter.dataset.book + '/' + chapter.dataset.chapter;
-let connection;
-async function connect() {
-  const [appSDK,db,authSDK] = await Promise.all(['firebase-app.js','firebase-database.js','firebase-auth.js'].map(name => import(sdk + name)));
-  const app = appSDK.initializeApp(config,'book-notes');
-  const ref = db.ref(db.getDatabase(app),path);
-  return {ref,db,auth:authSDK.getAuth(app),authSDK};
-}
-export function open() {
-  connection ||= connect().catch(error => {connection = null; throw error});
-  return connection;
+export async function open() {
+  const api = await openAccount();
+  const {db,auth} = api;
+  return {...api,ref:db.ref(db.getDatabase(auth.app),path)};
 }
 const retry = document.getElementById('retryNotes');
 let session;

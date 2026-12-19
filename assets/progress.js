@@ -1,5 +1,4 @@
-import {open,loadNotes} from './shared-notes.js?v=3';
-import {registerReader} from './reader-positions.js?v=1';
+import {open,loadNotes} from './shared-notes.js?v=4';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
@@ -96,15 +95,11 @@ open().then(api=>{
     clearTimeout(viewTimer);
     viewPending=false;manualUntil=0;
     resume.hidden=true;
-    el('identityStatus').hidden=true;
     loadNotes(api,account);
     login.textContent=account?'Sign out':'Sign in with Google';
     setReadingAccess(Boolean(account));
     if(!account){status.textContent='';return}
     const owner=account;
-    registerReader(api,owner).catch(()=>{
-      if(owner===account)el('identityStatus').hidden=false;
-    });
     ref=db.ref(db.getDatabase(auth.app),'readerProgress/'+user.uid+'/'+book);
     try{
       const snapshot=await db.get(ref);

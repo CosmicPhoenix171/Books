@@ -64,6 +64,45 @@
           ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email != null && auth.uid === $uid && newData.isString() && newData.val().length > 0 && !newData.val().contains('@') && auth.token.email.beginsWith(newData.val() + '@') && $label === newData.val().replace('%','%25').replace(',','%2C').replace('.',',').replace('#','%23').replace('$','%24').replace('[','%5B').replace(']','%5D').replace('/','%2F')"
         }
       }
+    },
+    "readerProgressByName": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'",
+      "$label": {
+        "$uid": {
+          ".write": "((auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__') || (auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.uid === $uid && auth.token.email.beginsWith(root.child('readerProgress').child($uid).child('handle').val() + '@'))) && root.child('readerProgress').child($uid).child('handle').val() != null && $label === root.child('readerProgress').child($uid).child('handle').val().replace('%','%25').replace(',','%2C').replace('.',',').replace('#','%23').replace('$','%24').replace('[','%5B').replace(']','%5D').replace('/','%2F')",
+          ".validate": "newData.hasChildren(['handle']) && newData.child('handle').val() === root.child('readerProgress').child($uid).child('handle').val()",
+          "handle": {
+            ".validate": "newData.isString()"
+          },
+          "$book": {
+            ".validate": "newData.hasChildren()",
+            "latest": {
+              ".validate": "newData.isString() && newData.val() === root.child('readerProgress').child($uid).child($book).child('latest').val()"
+            },
+            "reading": {
+              ".validate": "newData.hasChildren()",
+              "$chapter": {
+                ".validate": "newData.hasChildren()",
+                "$field": {
+                  ".validate": "(newData.isNumber() || newData.isString()) && newData.val() === root.child('readerProgress').child($uid).child($book).child('reading').child($chapter).child($field).val()"
+                }
+              }
+            },
+            "chapters": {
+              ".validate": "newData.hasChildren()",
+              "$chapter": {
+                ".validate": "newData.hasChildren()",
+                "$field": {
+                  ".validate": "(newData.isNumber() || newData.isString()) && newData.val() === root.child('readerProgress').child($uid).child($book).child('chapters').child($chapter).child($field).val()"
+                }
+              }
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      }
     }
   }
 }

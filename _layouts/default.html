@@ -29,5 +29,9 @@
   if(document.body.classList.contains('reading-page')){window.addEventListener('scroll',progress,{passive:true});window.addEventListener('resize',progress);progress()}
 })();
 </script>
+<script type="module">
+import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=1";
+openAccount().catch(()=>{}); // Public pages still work when sign-in is unavailable.
+</script>
 </body>
 </html>
