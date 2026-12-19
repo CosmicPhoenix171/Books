@@ -68,3 +68,12 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,.sentence:focus
 .chapter-highlight-setting{display:flex;align-items:center;gap:8px;margin:12px 0;color:var(--text);font-size:13px}.chapter-highlight-setting input{accent-color:var(--accent)}
 #chapter .sentence.changed{background:rgba(255,214,92,.35);box-shadow:0 0 0 2px rgba(255,214,92,.25)}
 @media(prefers-reduced-motion:reduce){.chapter-update-drawer::before,.chapter-update-drawer .side{transition:none}}
+#readerPositions{border-bottom:1px solid var(--edge);padding:14px 0;font-size:14px}
+#readerPositions summary{cursor:pointer;color:var(--accent);font-weight:650}
+#positionList{list-style:none;padding:0;margin:0;max-height:55vh;overflow:auto;overscroll-behavior:contain}
+#positionList li{padding:14px 0;border-top:1px solid var(--edge);overflow-wrap:anywhere}
+#positionList small{display:block;color:var(--muted);margin-top:4px}
+#positionList p{line-height:1.55;margin:8px 0}
+#publicNotes .note{background:var(--panel2);overflow-wrap:anywhere}
+#publicNotes blockquote{margin:0 0 12px;border-left:2px solid var(--accent);padding-left:10px;color:var(--muted);font-size:13px}
+#publicNotes .comment+.comment{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}

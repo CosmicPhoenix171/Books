@@ -8,7 +8,7 @@ const RESUME_KEY='sv:resume:latest';
 const themeKey='sv:reader-theme';
 const exportName=bookId+'-chapter-'+chapterId;
 const oldRecorded=()=>{try{return JSON.parse(localStorage.getItem('sv:recorded:'+bookId+':'+chapterId)||'{}')}catch(e){return {}}};
-let publicNotes=[],changedPassages=[],highlightChanged=true;
+let visibleNotes=[],changedPassages=[],highlightChanged=true;
 let data={index:0,bookmark:0,speed:1,fontSize:19};
 try{Object.assign(data,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 
@@ -62,7 +62,7 @@ function selectSentence(i,end=i,excerpt=''){
  root.querySelectorAll('.sentence').forEach(el=>el.classList.toggle('active-note',i>=0&&+el.dataset.i>=i&&+el.dataset.i<=end));
  $('chosen').textContent=i<0?'General chapter note':selectedExcerpt;
  const hasNotes=i>=0&&root.querySelector('[data-i="'+i+'"]')?.classList.contains('annotated');
- document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{excerpt:hasNotes?selectedExcerpt:undefined}}));
+ document.dispatchEvent(new CustomEvent('chapter-note-selected',{detail:{excerpt:i>=0?selectedExcerpt:undefined}}));
  if(hasNotes)openNotesDrawer();
  refreshSelection();
 }
@@ -184,7 +184,7 @@ function refreshAnnotations(){
  for(const passage of passages){starts.push(offset);offset+=passage.length+1}
  const chapterText=passages.join(' ');
  const annotated=new Set();
- for(const note of publicNotes){
+ for(const note of visibleNotes){
   const quote=norm(note.excerpt);
   const start=quote ? chapterText.indexOf(quote) : -1;
   if(start<0 || chapterText.indexOf(quote,start+1)!==-1)continue;
@@ -205,7 +205,7 @@ function refreshChangedLines(){
  });
 }
 document.addEventListener('chapter-notes-loaded',event=>{
- publicNotes=event.detail;
+ visibleNotes=event.detail;
  refreshAnnotations();
 });
 document.addEventListener('chapter-changes-loaded',event=>{

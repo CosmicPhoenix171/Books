@@ -26,11 +26,11 @@
 {% assign cover = page.image %}{% if page.book == 'atherien' %}{% assign cover = '/assets/covers/atherien.webp' %}{% endif %}
 {% if cover %}<meta property="og:image" content="{{ cover | absolute_url }}">{% endif %}
 <link rel="icon" href="{{ '/assets/brand.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=6"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
+<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=7"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
 </head><body class="auth-required">
 <header class="top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a> {{ book_name | escape }} <span>/ Reading Studio</span></div>
 <nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a></nav><div class="account-tools"><details class="reader-settings"><summary>Settings</summary><div class="reader-settings-menu"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"><label for="readerTheme">Page color</label><select id="readerTheme"><option value="cosmic">Cosmic</option><option value="night">Night</option><option value="paper">Paper</option></select><label id="followSetting" hidden><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div></details><button id="resumeLatest" class="btn small" hidden>Go to bookmark</button><button id="googleLogin" class="btn small">Sign in with Google</button><span id="syncStatus" role="status"></span></div></header>
-<section class="signin-gate" id="signinGate" role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Google sign-in is required to read books and use reading progress across your devices.</p><p>Use the <strong>Sign in with Google</strong> button above to continue.</p></section>
+<section class="signin-gate" id="signinGate" role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Sign in with Google to sync your progress. The author can see your notes, last recorded passage and the part of your email before @.</p><p>Use the <strong>Sign in with Google</strong> button above to continue.</p></section>
 <div class="layout"><main class="main"><section class="chapter-updates" id="chapterUpdates" hidden aria-live="polite">
 <div class="chapter-updates-copy"><strong id="chapterUpdatesTitle">Chapter update</strong><span id="chapterUpdatesSummary"></span></div>
 <button class="btn small" id="chapterUpdatesView" type="button">View changes</button>
@@ -38,6 +38,12 @@
 {% if cover %}<img class="studio-book-cover" src="{{ cover | relative_url }}" alt="{{ book_name | escape }} cover" width="1024" height="1536">{% endif %}
 <div class="studio-book-copy"><div class="eyebrow">Manuscript · <span id="chapterRevision">{{ page.revision | default: 'Current manuscript' | escape }}</span></div><h1>{{ book_name | escape }}</h1><div class="subtitle">{{ page.title | escape }} · Reading and annotation studio</div>
 <div class="toolbar"><button class="btn small" id="restore" hidden>Go to bookmark</button><button class="btn small" id="notesJump">✎ Notes</button><button class="btn small" id="highlightNote" type="button">Note highlighted text</button></div></div></div>
+<p id="identityStatus" class="status" hidden>Could not sync your reader label. Your notes and bookmarks are separate.</p>
+<details id="readerPositions" hidden>
+<summary>Reader positions · Admin</summary>
+<p class="status" id="positionStatus" role="status"></p>
+<ul id="positionList"></ul>
+</details>
 <section class="controls simple-player" aria-label="Recorded Heart audiobook" id="chapterPlayer" hidden>
 <div id="recordedControls" hidden><nav class="chapter-dock-navigation" aria-label="Chapter navigation">{% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">← Previous</a>{% else %}<span></span>{% endif %}</nav><button class="btn" type="button" id="rewind15" aria-label="Back 15 seconds">−15s</button><audio id="studioAudio" controls preload="none" hidden aria-label="Chapter recording"></audio><button class="btn" type="button" id="forward15" aria-label="Forward 15 seconds">+15s</button><nav class="chapter-dock-navigation" aria-label="Chapter navigation">{% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next →</a>{% else %}<span></span>{% endif %}</nav></div>
 <details><summary>Playback settings</summary>
@@ -50,11 +56,12 @@
 <nav class="studio-navigation" aria-label="Chapter navigation">{% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% endif %}</nav></main>
 <div class="notes-drawer" id="notesDrawer" aria-hidden="true"><aside class="side" id="notesPanel" aria-label="Revision notes"><div class="drawer-head"><h2>Revision notes</h2><button class="drawer-close" id="closeNotes" type="button" aria-label="Close notes">×</button></div><div class="sectionhead"><span class="eyebrow" id="count">0 notes</span></div>
 <div id="chosen" class="hint" aria-live="polite"></div>
+<p class="hint">Only you and the author can view, edit or delete your notes.</p>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
-<div class="toolbar"><button class="btn primary" id="publishNote">Post note</button><button class="btn" id="playSelection" hidden>▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
-<p id="publicStatus" role="status">Loading public notes…</p><button class="btn" id="retryNotes" hidden>Retry loading notes</button><div id="publicNotes"></div>
+<div class="toolbar"><button class="btn primary" id="publishNote" disabled>Post note</button><button class="btn" id="playSelection" hidden>▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
+<p id="publicStatus" role="status">Loading notes…</p><button class="btn" id="retryNotes" hidden>Retry loading notes</button><div id="publicNotes"></div>
 </aside></div></div>
 
 <div class="chapter-update-drawer" id="chapterUpdateDrawer" aria-hidden="true"><aside class="side" aria-label="Chapter changes"><div class="drawer-head"><h2 id="chapterUpdateHeading">Chapter changes</h2><button class="drawer-close" id="closeChapterUpdate" type="button" aria-label="Close chapter changes">×</button></div><p class="status" id="chapterUpdateMeta"></p><label class="chapter-highlight-setting"><input id="highlightChapterChanges" type="checkbox" checked> Highlight changed lines in the chapter</label><ol class="chapter-change-list" id="chapterChangeList"></ol></aside></div>
 
-<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=13" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=2"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=5"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=14" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=3"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=6"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>

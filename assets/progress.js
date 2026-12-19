@@ -1,4 +1,5 @@
-import {open} from './shared-notes.js?v=2';
+import {open,loadNotes} from './shared-notes.js?v=3';
+import {registerReader} from './reader-positions.js?v=1';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
@@ -26,13 +27,47 @@ function save(){
     if(owner===account){last=null;dirty=true;status.textContent='Sync failed. Check your connection or Firebase permissions.'}
   });
 }
-window.addEventListener('scroll',()=>{const bounds=el('chapter').getBoundingClientRect();if(ready && bounds.top < innerHeight*.4 && bounds.bottom > innerHeight*.4)dirty=true},{passive:true});
+// Silent reading has its own position so scrolling never moves a bookmark.
+let manualUntil = 0, viewPending = false, viewTimer;
+function manualScroll() {
+  if (ready && !document.body.classList.contains('notes-open')) manualUntil = Date.now()+1500;
+}
+window.addEventListener('wheel',manualScroll,{passive:true});
+window.addEventListener('touchmove',manualScroll,{passive:true});
+window.addEventListener('keydown',e=>{
+  if (['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(e.key)) manualScroll();
+});
+window.addEventListener('pointerdown',e=>{if (e.clientX >= document.documentElement.clientWidth) manualScroll()});
+window.addEventListener('scroll',()=>{
+  if (!ready || Date.now()>manualUntil || window.readerPosition?.narrating()) return;
+  viewPending=true;
+  clearTimeout(viewTimer);
+  viewTimer=setTimeout(saveView,900);
+},{passive:true});
+function saveView() {
+  if (!ready || !viewPending) return;
+  viewPending=false;
+  const lines=el('chapter').querySelectorAll('.sentence');
+  const y=innerHeight*0.4;
+  if (!lines.length || lines[0].getBoundingClientRect().top>innerHeight ||
+      lines[lines.length-1].getBoundingClientRect().bottom<0) return;
+  let lo=0,hi=lines.length-1;
+  while (lo<hi) {
+    const mid=(lo+hi)>>1;
+    if (lines[mid].getBoundingClientRect().bottom<y) lo=mid+1;
+    else hi=mid;
+  }
+  const owner=account;
+  db.set(db.child(ref,'reading/'+chapter),{
+    index:lo,excerpt:lines[lo].textContent.trim().slice(0,1500),updatedAt:db.serverTimestamp()
+  }).catch(()=>{if(owner===account)status.textContent='Could not sync your last viewed passage.'});
+}
 const audio=el('studioAudio');
-audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused)dirty=true});
+audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused){viewPending=false;dirty=true}});
 audio.addEventListener('pause',save);
 setInterval(()=>{if(ready && window.readerPosition?.narrating())dirty=true;save()},5000);
-document.addEventListener('visibilitychange',()=>{if(document.hidden)save()});
-document.addEventListener('reader-progress-changed',()=>{if(ready){dirty=true;save()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){saveView();save()}});
+document.addEventListener('reader-progress-changed',()=>{if(ready){viewPending=false;dirty=true;save()}});
 resume.onclick=()=>{
   if(!saved){window.resumeLatest?.();return}
   if(!saved)return;
@@ -43,12 +78,13 @@ resume.onclick=()=>{
   if(window.readerPosition?.restore(saved)){dirty=false;last=JSON.stringify(saved);status.textContent='Saved place restored.'}
 };
 login.disabled=true;
-open().then(({auth,db:database,authSDK})=>{
+open().then(api=>{
+  const {auth,db:database,authSDK}=api;
   db=database;
   login.disabled=false;
   login.onclick=async()=>{
     try{
-      if(account){save();await authSDK.signOut(auth)}
+      if(account){saveView();save();await authSDK.signOut(auth)}
       else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
   };
@@ -57,10 +93,18 @@ open().then(({auth,db:database,authSDK})=>{
     stopProgressWatch=()=>{};
     account=user?.providerData.some(p=>p.providerId==='google.com')?user:null;
     ready=false;dirty=false;last=null;saved=null;
+    clearTimeout(viewTimer);
+    viewPending=false;manualUntil=0;
+    resume.hidden=true;
+    el('identityStatus').hidden=true;
+    loadNotes(api,account);
     login.textContent=account?'Sign out':'Sign in with Google';
     setReadingAccess(Boolean(account));
     if(!account){status.textContent='';return}
     const owner=account;
+    registerReader(api,owner).catch(()=>{
+      if(owner===account)el('identityStatus').hidden=false;
+    });
     ref=db.ref(db.getDatabase(auth.app),'readerProgress/'+user.uid+'/'+book);
     try{
       const snapshot=await db.get(ref);

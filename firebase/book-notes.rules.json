@@ -3,63 +3,65 @@
     "bookReaderNotes": {
       "$book": {
         "$chapter": {
-          ".read": "query.orderByKey && query.limitToLast != null && query.limitToLast <= 100",
+          ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && ((auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__') || (query.orderByChild === 'uid' && query.equalTo === auth.uid))",
+          ".indexOn": ["uid"],
           "$note": {
-            ".write": "auth != null && !data.exists() && newData.exists()",
+            ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && (data.child('uid').val() === auth.uid || (auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'))",
+            ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && ((!data.exists() && newData.child('uid').val() === auth.uid) || (data.exists() && (data.child('uid').val() === auth.uid || (auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'))))",
             ".validate": "newData.hasChildren(['uid','text','excerpt','created'])",
-            "uid": {
-              ".validate": "newData.val() === auth.uid"
-            },
-            "text": {
-              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"
-            },
-            "excerpt": {
-              ".validate": "newData.isString() && newData.val().length <= 4000"
-            },
-            "created": {
-              ".validate": "newData.val() === now"
-            },
-            "$other": {
-              ".validate": false
-            }
+            "uid": {".validate": "(!data.exists() && newData.val() === auth.uid) || (data.exists() && newData.val() === data.val())"},
+            "text": {".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"},
+            "excerpt": {".validate": "(!data.exists() && newData.isString() && newData.val().length <= 4000) || (data.exists() && newData.val() === data.val())"},
+            "created": {".validate": "(!data.exists() && newData.val() === now) || (data.exists() && newData.val() === data.val())"},
+            "$other": {".validate": false}
           }
         }
       }
     },
     "readerProgress": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'",
       "$uid": {
-        ".read": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === \"google.com\"",
-        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === \"google.com\"",
+        ".read": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'google.com'",
+        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'google.com'",
+        ".validate": "newData.hasChildren()",
+        "handle": {".validate": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email != null && newData.isString() && newData.val().length > 0 && !newData.val().contains('@') && auth.token.email.beginsWith(newData.val() + '@')"},
         "$book": {
-          "latest": {
-            ".validate": "newData.isString() && newData.val().length <= 100"
-          },
+          ".validate": "newData.hasChildren()",
+          "latest": {".validate": "newData.isString() && newData.val().length <= 100"},
           "chapters": {
             "$chapter": {
               ".validate": "newData.hasChildren(['index','seconds','excerpt','url'])",
-              "index": {
-                ".validate": "newData.isNumber() && newData.val() >= 0"
-              },
-              "seconds": {
-                ".validate": "newData.isNumber() && newData.val() >= 0"
-              },
-              "excerpt": {
-                ".validate": "newData.isString() && newData.val().length <= 1500"
-              },
-              "url": {
-                ".validate": "newData.isString() && newData.val().length <= 500"
-              },
-              "updatedAt": {
-                ".validate": "newData.isNumber() && newData.val() >= 0"
-              },
-              "$other": {
-                ".validate": false
-              }
+              "index": {".validate": "newData.isNumber() && newData.val() >= 0"},
+              "seconds": {".validate": "newData.isNumber() && newData.val() >= 0"},
+              "excerpt": {".validate": "newData.isString() && newData.val().length <= 1500"},
+              "url": {".validate": "newData.isString() && newData.val().length <= 500"},
+              "updatedAt": {".validate": "newData.isNumber() && newData.val() >= 0"},
+              "$other": {".validate": false}
             }
           },
-          "$other": {
-            ".validate": false
-          }
+          "reading": {
+            "$chapter": {
+              ".validate": "newData.hasChildren(['index','excerpt','updatedAt'])",
+              "index": {".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000"},
+              "excerpt": {".validate": "newData.isString() && newData.val().length <= 1500"},
+              "updatedAt": {".validate": "newData.val() === now"},
+              "$other": {".validate": false}
+            }
+          },
+          "$other": {".validate": false}
+        }
+      }
+    },
+    "readerPermissions": {
+      "admin": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'"
+      }
+    },
+    "readersByName": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'",
+      "$label": {
+        "$uid": {
+          ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email != null && auth.uid === $uid && newData.isString() && newData.val().length > 0 && !newData.val().contains('@') && auth.token.email.beginsWith(newData.val() + '@') && $label === newData.val().replace('%','%25').replace(',','%2C').replace('.',',').replace('#','%23').replace('$','%24').replace('[','%5B').replace(']','%5D').replace('/','%2F')"
         }
       }
     }
