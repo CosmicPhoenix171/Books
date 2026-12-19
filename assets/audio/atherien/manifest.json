@@ -82,5 +82,12 @@
     "duration": 1759.26,
     "voice": "af_heart",
     "source_sha256": "e14bd9c64084827a24f6a498b7df75bfc042706ee208d474f01b8203a44fe5a4"
+  },
+  "13": {
+    "audio": "chapter-13.mp3",
+    "timings": "chapter-13.json",
+    "duration": 1861.495,
+    "voice": "af_heart",
+    "source_sha256": "486813c56fa674a6b9b128b8cdca258ea286544f63ede9bb4f15f7b9e681172b"
   }
 }
