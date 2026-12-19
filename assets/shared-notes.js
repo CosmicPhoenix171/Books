@@ -1,5 +1,5 @@
-import {watchReaders} from "./reader-positions.js?v=2";
-import {openAccount} from './reader-account.js?v=1';
+import {watchReaders} from "./reader-positions.js?v=3";
+import {openAccount} from './reader-account.js?v=2';
 const chapter = document.getElementById('chapter');
 const button = document.getElementById('publishNote');
 const draft = document.getElementById('noteText');

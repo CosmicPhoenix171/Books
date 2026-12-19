@@ -1,11 +1,15 @@
 # Reading studio permissions
 
-The rules file is a template for Firebase Realtime Database. Replace every occurrence of `__ADMIN_EMAIL__` with the verified Google sign-in address in a private copy before publishing. Keep the configured copy outside the public repository. Check for any additional database branches in use before replacing live rules.
+Use a private copy of the Realtime Database rules with every occurrence of `__ADMIN_EMAIL__` replaced with the verified Google admin email. Keep that copy outside this repository. Back up the database and check for any additional application rules before publishing.
 
-Google account IDs keep note ownership and bookmarks stable. The admin can read all recorded positions and manage notes. Each reader can manage their own notes and progress. Reader note queries must use `orderByChild('uid')` with `equalTo(user.uid)`.
+## Progress storage
 
-The site uses the part before @ as the display label. It writes the verified label to `readerProgress/<uid>/handle` and adds a lookup under `readersByName/<label>/<uid>` on authenticated site visits, including restored Google sessions. Periods in directory keys become commas. The value preserves the original label. The UID distinguishes duplicate labels. The admin can browse `readerProgressByName/<label>/<uid>/<book>` in Firebase. This view copies only saved positions and the verified handle. The original records under `readerProgress/<uid>` remain the source for bookmarks and account ownership. The rules check copied fields against those records.
+The live book data is at `readerProgress/<handle>/<book>`. A handle uses the verified Google email prefix. Periods become commas in database keys. The record stores the exact handle and a permanent owner UID. For a duplicate handle, the next account is assigned a suffix such as `~2`. The private `readerProgressKeys/<uid>` lookup keeps the selected key stable across sessions. Never merge records on the basis of matching handles.
 
-When an admin opens a chapter, the site fills in the named view for readers who already have a saved handle. Older accounts without a verified handle appear when their signed-in browser next loads the updated site. A tab that predates this feature needs a refresh or navigation. The updated client retries failed writes after reconnecting or a rules change.
+After publishing the rules, open the site as the admin to migrate records with verified handles. Unidentified records stay under their old keys until the owner returns. The updated site handles restored sessions and retries if a tab was opened before the rules were published. Tabs running an older site release need to reload.
 
-Silent reading updates `reading/<chapter>` separately from the saved bookmark and playback state in `chapters/<chapter>`. The admin panel displays the newer recorded passage for each reader in the current chapter.
+The rules freeze legacy writes. The client creates the destination and lookup together, checks the destination against the source, and only then removes the old progress entry and retired indexes. A mismatch leaves the source intact for review. The migration is safe to resume. Bookmarks and audio remain under `chapters`. Silent reading stays under `reading`.
+
+## Notes
+
+Notes stay in `bookReaderNotes`. Only the original UID and the verified admin can read, edit or delete a note. Reader queries must use `orderByChild('uid')` with `equalTo(user.uid)`. The admin can see all reader positions. Each reader can change only their own saved progress.

@@ -38,11 +38,11 @@
 {% if cover %}<img class="studio-book-cover" src="{{ cover | relative_url }}" alt="{{ book_name | escape }} cover" width="1024" height="1536">{% endif %}
 <div class="studio-book-copy"><div class="eyebrow">Manuscript · <span id="chapterRevision">{{ page.revision | default: 'Current manuscript' | escape }}</span></div><h1>{{ book_name | escape }}</h1><div class="subtitle">{{ page.title | escape }} · Reading and annotation studio</div>
 <div class="toolbar"><button class="btn small" id="restore" hidden>Go to bookmark</button><button class="btn small" id="notesJump">✎ Notes</button><button class="btn small" id="highlightNote" type="button">Note highlighted text</button></div></div></div>
-<p id="identityStatus" class="status" hidden>Your username hasn’t synced yet. Retrying automatically.</p>
-<p id="nameIndexStatus" class="status" hidden>Retrying the username list. Your saved places are separate.</p>
+<p id="identityStatus" class="status" hidden>Could not load your saved place yet. Retrying automatically.</p>
 <details id="readerPositions" hidden>
 <summary>Reader positions · Admin</summary>
-<p id="indexStatus" class="status" hidden>The Firebase username list couldn’t sync. Check the readerProgressByName rules. Retrying automatically.</p>
+<p id="missingHandles" class="status" hidden></p>
+<p id="indexStatus" class="status" hidden>Some saved places are waiting to migrate. Retrying automatically.</p>
 <p class="status" id="positionStatus" role="status"></p>
 <ul id="positionList"></ul>
 </details>
@@ -66,4 +66,4 @@
 
 <div class="chapter-update-drawer" id="chapterUpdateDrawer" aria-hidden="true"><aside class="side" aria-label="Chapter changes"><div class="drawer-head"><h2 id="chapterUpdateHeading">Chapter changes</h2><button class="drawer-close" id="closeChapterUpdate" type="button" aria-label="Close chapter changes">×</button></div><p class="status" id="chapterUpdateMeta"></p><label class="chapter-highlight-setting"><input id="highlightChapterChanges" type="checkbox" checked> Highlight changed lines in the chapter</label><ol class="chapter-change-list" id="chapterChangeList"></ol></aside></div>
 
-<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=14" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=4"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=7"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=14" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=5"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=8"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>

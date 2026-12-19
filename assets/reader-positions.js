@@ -1,4 +1,3 @@
-import {namedProgress} from './reader-account.js?v=1';
 const chapter = document.getElementById('chapter');
 const panel = document.getElementById('readerPositions');
 const results = document.getElementById('positionList');
@@ -47,13 +46,20 @@ function renderPositions(rows) {
 export function watchReaders({auth,db},user,onLabels) {
   let active = true;
   let previous = '';
-  const index = namedProgress({auth,db},user,'indexStatus');
   const stop = db.onValue(db.ref(db.getDatabase(auth.app),'readerProgress'),snapshot => {
     if (!active || auth.currentUser !== user) return;
-    const readers = Object.entries(snapshot.val() || {});
-    index.sync(readers.filter(([uid])=>uid!==user.uid));
+    const readers = new Map();
+    snapshot.forEach(child=>{
+      const entry=child.val();
+      const uid=entry.ownerUid || child.key;
+      if (!readers.has(uid) || entry.ownerUid) readers.set(uid,{...entry,key:child.key});
+    });
     const labels = new Map();
     const counts = new Map();
+    const missing=Array.from(readers.values()).filter(reader=>!reader.handle).length;
+    const waiting=document.getElementById('missingHandles');
+    waiting.hidden=!missing;
+    waiting.textContent=missing ? (missing===1 ? '1 account still needs' : missing+' accounts still need')+' a username. These records move when the readers next visit while signed in.' : '';
     const rows = [];
     for (const [,reader] of readers) {
       if (reader.handle) counts.set(reader.handle,(counts.get(reader.handle) || 0)+1);
@@ -61,7 +67,7 @@ export function watchReaders({auth,db},user,onLabels) {
     for (const [uid,reader] of readers) {
       const {handle} = reader;
       const label = !handle ? 'Reader · '+uid.slice(-6)
-        : counts.get(handle)>1 ? handle+' · '+uid.slice(-6) : handle;
+        : counts.get(handle)>1 && reader.ownerUid ? reader.key.replaceAll(',', '.') : handle;
       labels.set(uid,label);
       const state = reader[book];
       const saved = state?.chapters?.[number];
@@ -75,12 +81,13 @@ export function watchReaders({auth,db},user,onLabels) {
     if (previous !== current) renderPositions(rows);
     previous = current;
     panel.hidden = false;
-  },() => { if (active) {index.stop();clearReaders()} });
-  return () => { active = false; index.stop(); stop(); clearReaders() };
+  },() => { if (active) {clearReaders()} });
+  return () => { active = false;  stop(); clearReaders() };
 }
 function clearReaders() {
   panel.hidden = true;
   panel.open = false;
   results.replaceChildren();
+  document.getElementById('missingHandles').textContent = '';
   document.getElementById('positionStatus').textContent = '';
 }
