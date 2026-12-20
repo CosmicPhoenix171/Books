@@ -5,6 +5,7 @@ chapter_number: 12
 book: atherien
 permalink: /atherien/chapter-12/
 prev_url: /atherien/chapter-11/
+next_url: /atherien/chapter-13/
 ---
 
 Clayton gave me a couple of awkward pats on the back.
@@ -69,7 +70,7 @@ I pushed my torn sleeve back and ran a finger along the thin pink line on my for
 
 Clayton lowered the bottle and held my gaze. When he finally answered, his voice was softer. “Most folks like us heal a whole lot quicker than your average human, darlin'.”
 
-Folks like us.
+*Folks like us.*
 
 I opened my mouth to ask what that meant. He was already eyeing his bowl of chili.
 
@@ -135,7 +136,7 @@ A snort came from the couch. Emma had a hand clamped over her mouth, her shoulde
 
 “Don't need to.” The teasing had gone out of Clayton's voice. “Just think about where you're goin'. The house knows the rest.”
 
-I felt a little stupid. I thought kitchen anyway, as hard as I could, and opened the door.
+I felt a little stupid. I thought *kitchen* anyway, as hard as I could, and opened the door.
 
 Warm light spilled across my boots. For a second, the smell of tomatoes, beef and spices was so strong I checked the front of my coat for chili.
 
@@ -275,13 +276,13 @@ Clayton looked her over with his eyebrows raised. “You any good?”
 
 “What about me?” Lucas asked, shifting on the coffee table. “I don't have claws or daggers.”
 
-Clayton looked him over. “You ever held a gun before, boy?”
+Clayton looked him over. “We'll find somethin' for you, son.”
 
-Lucas pushed his glasses up his nose. “Does a controller count?”
+Lucas pushed his glasses up his nose. “Should I be worried?”
 
-“No,” Clayton said flatly.
+“Probably,” Clayton said flatly.
 
-“Then I'm in charge of ice packs,” Lucas said, eyeing the slits in my jeans. “Something tells me we're gonna need a lot of them.”
+Lucas eyed the slits in my jeans. “Great,” he said. “Can't wait.”
 
 Emma laughed, and even Clayton's mouth twitched before he caught it.
 
@@ -383,7 +384,7 @@ Rule one.
 
 I gave him a small nod. He settled back in his chair.
 
-I walked to the door beside the bookshelf, put my hand on the knob and thought guest room as clearly as I could. When I opened it, I found myself in a quiet hallway lined with closed doors. The first one on the left stood open, a lamp already glowing on the nightstand inside, like somebody had been expecting me.
+I walked to the door beside the bookshelf, put my hand on the knob and thought *guest room* as clearly as I could. When I opened it, I found myself in a quiet hallway lined with closed doors. The first one on the left stood open, a lamp already glowing on the nightstand inside, like somebody had been expecting me.
 
 Merlin, probably.
 

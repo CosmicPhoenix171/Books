@@ -488,7 +488,7 @@ My attention drifted toward the pavement. There, beside the discarded gun, lay m
 
 Mom's words suddenly came back to me.
 
-Would you please keep it on? For me?
+*Would you please keep it on? For me?*
 
 Oh, God.
 

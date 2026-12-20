@@ -353,9 +353,13 @@ A few students laughed.
 
 Beside me, Emma had stopped writing. She was staring at the Phoenix on the screen with a look I couldn't read.
 
+“Anything to add, Miss Larethiel?” Professor Martin asked.
+
+Emma jumped. “Nope! I'm good!”
+
 “You okay?” I whispered, leaning closer to her.
 
-“Hmm? Oh, yeah.” Emma smiled at me. “Sorry, I got a little distracted.”
+“Oh, yeah.” Emma smiled at me. “Sorry, I got a little distracted.”
 
 She went back to her notes.
 

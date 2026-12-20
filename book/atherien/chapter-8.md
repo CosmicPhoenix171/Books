@@ -562,7 +562,7 @@ My stomach growled at the mere mention of food.
 
 “Yeah, well, it's been a very eventful evening,” I replied, slipping my coat back on.
 
-“Apparently fighting vampires works up an appetite,” Lucas added, following us down the hallway.
+“Apparently fighting Mana Vamps works up an appetite,” Lucas added, following us down the hallway.
 
 “Among other things,” Clayton remarked.
 
@@ -702,7 +702,7 @@ Clayton rubbed his beard thoughtfully before returning his attention to Lucas. �
 
 Clayton studied him for another moment before leaning back in his chair. “Good enough for me.”
 
-I wrapped my hands around my warm bowl of chili, trying to organize the countless questions racing through my head. Then I remembered something Professor Martin had said during one of our philosophy lectures. At what point does something become mythology? Is it when we can no longer prove it existed, or when society simply stops believing in it? At the time, I'd thought it was an interesting philosophical question. Now, I wasn't so sure.
+I wrapped my hands around my warm bowl of chili, trying to organize the countless questions racing through my head. Then I remembered something Professor Martin had said during one of our philosophy lectures. *At what point does something become mythology? Is it when we can no longer prove it existed, or when society simply stops believing in it?* At the time, I'd thought it was an interesting philosophical question. Now, I wasn't so sure.
 
 “Clayton?” I asked.
 

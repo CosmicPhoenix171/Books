@@ -8,7 +8,7 @@ prev_url: /atherien/chapter-8/
 next_url: /atherien/chapter-10/
 ---
 
-“Considering I just got attacked by a vampire, I think I've got time.”
+“Considering I just got attacked by a Mana Vampire, I think I've got time.”
 
 Clayton chuckled, settling a little deeper into his armchair. “Fair enough. Reckon the best place to start would be somewhere around the Dark Ages.”
 
@@ -128,7 +128,7 @@ Emma smiled sheepishly. “Partly. My magic is much stronger when I'm surrounded
 
 “And here I thought you just really liked trees.”
 
-“I do really like trees.”
+“I *do* really like trees.”
 
 “Yeah, that much was obvious.”
 
@@ -318,11 +318,41 @@ I turned toward the passenger window while Merlin gave him directions. I barely 
 
 Clayton checked his mirror. “Would’ve preferred he finish his shopping.”
 
-He reached beneath the dash and flipped down a little cover. There was a shiny red button tucked behind it. I had just enough time to think Oh, what the hell does that do? before he pushed it.
+He reached beneath the dash and flipped down a little cover. There was a shiny red button tucked behind it.
 
-The sides of my seat drew snug around my ribs. The whole car settled lower, and glossy black swept across the gold hood. The Firebird stretched its wings over the new contours, every feather picked out in gold.
+“Oh, what the hell does that do?” I asked.
 
-Clayton flipped a switch. Red and blue washed across the storefronts, the siren wound up, and the sedan ahead pulled aside. He hit the gas. My back sank into the seat hard enough to knock the breath out of me.
+“Watch.” Clayton pushed it with his thumb.
+
+The engine went silent. Every needle on the dash dropped to zero, and for a few seconds we just rolled down the street in the dark with nothing but the tires humming under us.
+
+“Did you break it?” I asked, grabbing the edge of my seat.
+
+“Give her a second.” His eyes were on the road, but he was smiling.
+
+I felt it in my boots first. Something deep and low started to shake the floor, and then it climbed until my teeth buzzed. A thin line of gold light raced across the dash, and everything it touched changed. The old gauges sank out of sight, and bright new ones rose up in their place. The radio folded in on itself and left a strip of blue light behind.
+
+“Ah,” Merlin sighed, clearer than I’d ever heard him. “Much better.”
+
+My seat squeezed in around my ribs, and I yelped. The whole car sank toward the road. Out past the windshield, black spilled down the hood like ink and swallowed the gold an inch at a time. The metal moved underneath it, stretching and swelling into a shape that hadn’t been there before.
+
+Then the black reached the Firebird, and the Firebird lit up. Gold burned outward from its chest, one feather at a time, until its wings opened across the entire hood. It looked so much like my necklace that I reached for my throat before I remembered it was gone.
+
+We passed a row of dark shop windows, and I finally saw us. The old gold car had disappeared. The one sliding through the glass was low and wide and black, like one of those new Camaros. But somebody had given it the old car’s face. It had the same pointed nose and split grille, with square headlights glaring out on either side. The scoop still stuck up through the middle of the hood. Even the wheels were the same gold snowflakes, only bigger. As the last window slid by, I caught the taillights burning red across the back, striped with black just like before.
+
+I forgot I was mad at anybody. I spun around to see Emma’s face.
+
+The back seat was empty.
+
+“You alright?” Clayton asked, glancing over at me.
+
+I faced front again. “Lucas is going to be so mad he missed this.” Then I saw the new speedometer. “Clayton, why does that go up to three hundred?”
+
+“Give her a straightaway, and she’ll hit two-ten without even tryin’.” He patted the wheel like a proud dad. “After that, it gets fun.”
+
+“After that?” I squeaked.
+
+Clayton flipped a switch. Red and blue washed across the storefronts, the siren wound up, and the sedan ahead pulled aside. He hit the gas, and the engine roared so loud that I felt it in my bones. My back sank into the seat hard enough to knock the breath out of me.
 
 “Hold on,” Clayton said.
 
@@ -378,25 +408,23 @@ Cold air tore through the cabin as his window went down. Clayton fired once. Eve
 
 “Yes, ma’am. Saw that.” He holstered the revolver.
 
-Ahead of us, the gunman hauled the rear door shut. The van swerved into a right turn so hard its whole body leaned. Clayton brought the Trans Am around after it, and the road map slid off my knees into the footwell.
+Ahead of us, the gunman hauled the rear door shut. The van swerved right at the corner so hard its whole body leaned. Clayton swung the Trans Am around after it, and the road map slid off my knees into the footwell. Now we were racing along the river. It ran right beside the road on Clayton’s side, flat and black past a strip of gravel.
 
-“Marshal,” Merlin said, “this road ends at the river.”
+“There’s my straightaway,” Clayton said, and he put his foot down.
 
-I could see the red markers now, dead ahead. The van was still gaining speed.
+The gap between us and the van started to disappear. Up ahead, I could see a four-way crossing. A side street came in on my side, and a boat ramp ran down to the water on his. The light hanging over the middle was red.
 
-“Clayton.” I grabbed the handle above my door. “I don’t think he’s planning to turn.”
+“He’s not slowing down.” I grabbed the handle above my door again. “Clayton, he’s not slowing down!”
 
-The white van turned so late I thought it had gone off the road. Then its taillights swung left past the red markers, and I caught a glimpse of pavement running both ways along the riverbank.
+The white van blew straight through the light.
 
-“Okay,” I breathed. “So he was planning to turn.”
+“Neither are we.” Clayton had both hands on the wheel. “I’ve almost got him.”
 
-Clayton was already on the brakes. The loose road map slid over the toes of my boots as he brought the nose of the Trans Am around to follow.
+We shot into the crossing with the siren screaming. I was watching the van’s taillights when a pair of headlights snapped on to my right. I turned my head. They were coming straight at my window, close enough that I could see the Ford badge between them.
 
-I was still looking left after the white van when the dash lit up from my side. I turned. Headlights were coming straight at my window from the right-hand stretch of the river road. Close enough that I could see the Ford badge between them.
+It was a second van. It had been sitting on that side street in the dark, waiting for us.
 
-A second van.
-
-“Clayton!”
+“Clayton!” I screamed.
 
 It hit my door before he could even look.
 
@@ -410,7 +438,7 @@ The impact knocked the breath out of me. We rolled onto the roof, then onto my s
 
 Then Clayton’s side dipped, and over we went.
 
-I shut my eyes for the second roll. I felt the roof hit. Felt my door hit. The tires caught for an instant before we rolled a third time, and all I could think was I want Emma.
+I shut my eyes for the second roll. I felt the roof hit. Felt my door hit. The tires caught for an instant before we rolled a third time, and all I could think was *I want Emma.*
 
 On that last turn, I opened my eyes just as the gravel fell away from my window. The Trans Am came down hard on all four wheels and skidded sideways to a stop. I squeezed my eyes shut, waiting for it to roll again. A few pebbles ticked against the underside of the car. When I finally opened my eyes, Clayton was still in the seat beside me, looking over at me.
 

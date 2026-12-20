@@ -36,25 +36,25 @@ Mom.
 
 I waited until Professor Hendricks turned toward the whiteboard before discreetly checking the message.
 
-Emma sent me a picture of your necklace. Are you still wearing it?
+*Emma sent me a picture of your necklace. Are you still wearing it?*
 
 I frowned. Of all the questions she could've asked, that wasn't the one I'd been expecting.
 
-Yeah. I think I might've scratched it somehow, I typed back.
+*Yeah. I think I might've scratched it somehow,* I typed back.
 
 Her response came almost immediately.
 
-Did something happen this morning, sweetheart? Emma didn't tell me much.
+*Did something happen this morning, sweetheart? Emma didn't tell me much.*
 
 Well, that was a loaded question. I considered telling her about Madison, but knowing Mom, she'd probably insist on having an unpleasant conversation with someone at the college. The last thing I needed was my mother fighting my battles for me.
 
-Got into an argument with Madison. Nothing serious, I replied.
+*Got into an argument with Madison. Nothing serious,* I replied.
 
 Three little dots appeared beneath my message, disappeared, then appeared again.
 
-I'm sorry, sweetheart. Are you okay? She didn't hurt you, did she?
+*I'm sorry, sweetheart. Are you okay? She didn't hurt you, did she?*
 
-I'm fine, Mom. Just a little tired.
+*I'm fine, Mom. Just a little tired.*
 
 I slipped my phone beneath my notebook as Professor Hendricks turned back toward the class.
 
@@ -66,21 +66,21 @@ Fortunately, someone near the front volunteered an answer.
 
 My phone vibrated again. I resisted the temptation to check it for approximately thirty seconds.
 
-I'd like to take a look at your necklace myself. What time are you getting home today?
+*I'd like to take a look at your necklace myself. What time are you getting home today?*
 
-Probably around four. We're going grocery shopping after class. Lucas and Emma want to make homemade pizza tonight, I replied.
+*Probably around four. We're going grocery shopping after class. Lucas and Emma want to make homemade pizza tonight,* I replied.
 
-That sounds nice. I'll stop by this evening.
+*That sounds nice. I'll stop by this evening.*
 
 Another message appeared before I could respond.
 
-And sweetheart, please keep your necklace on until I've had a chance to look at it.
+*And sweetheart, please keep your necklace on until I've had a chance to look at it.*
 
 I stared at the message. Mom had always been particular about me wearing the necklace, but I'd never really questioned it. I figured it was simply one of those sentimental things parents got attached to. Still, between Emma's reaction earlier and Mom's messages, I was beginning to wonder if there was something about the necklace I didn't know. Maybe it was a family heirloom. That would certainly explain why she was so concerned about a little scratch.
 
-I will. Love you, I typed.
+*I will. Love you,* I typed.
 
-Love you too, sweetheart.
+*Love you too, sweetheart.*
 
 I put my phone on silent and slipped it into my coat pocket. When I returned my attention to the whiteboard, Professor Hendricks had already moved on to another diagram. Great.
 

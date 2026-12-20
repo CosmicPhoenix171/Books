@@ -138,7 +138,7 @@ It came out in the wrong order. I started with the hat floating between us, back
 
 By the time I got to the part where Clayton told me to run, Lucas had both hands pressed over his mouth.
 
-“He knew him,” I said. “The guy in charge. He said something like, ‘In all the years I've known you.’ And he kept asking Clayton where he was. Like Clayton was supposed to know who that meant.”
+“He knew him,” I said. “The guy in charge. He said something like, ‘In all the years I've known you.’ And he kept asking Clayton where *he* was. Like Clayton was supposed to know who that meant.”
 
 Emma's thumb stopped moving on the back of my hand.
 
@@ -300,7 +300,7 @@ Something in my chest finally let go.
 
 Across from us, Lucas cleared his throat.
 
-“For the record,” Lucas said, counting on his fingers, “since dinner, I've found out vampires are real. Elves are real. My next-door neighbor is a princess. There are portals to a secret world. A unicorn fixed my rib. And the car talks.” He ran out of fingers. “You being a little extra doesn't even make the top five.”
+“For the record,” Lucas said, counting on his fingers, “since dinner, I've found out Mana Vampires are real. Elves are real. My next-door neighbor is a princess. There are portals to a secret world. A unicorn fixed my rib. And the car talks.” He ran out of fingers. “You being a little extra doesn't even make the top five.”
 
 Emma laughed first. Then I did, and this time it came out right.
 
@@ -318,7 +318,7 @@ It crept up on me slowly. I sat there replaying all of it. The big man's hand cl
 
 Again.
 
-The vampire in the woods. The robber in the alley. Every single time, somebody had to come running. Emma, Lucas, Clayton. They kept getting hurt, and I kept being the reason.
+The Mana Vampire in the woods. The robber in the alley. Every single time, somebody had to come running. Emma, Lucas, Clayton. They kept getting hurt, and I kept being the reason.
 
 The warmth started in my chest before I even noticed it. My fingertips began to prickle.
 

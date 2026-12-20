@@ -436,7 +436,7 @@ I nearly jumped out of my seat.
 
 A faint blue light swept across the interior of the car. A strange tingling sensation traveled across my skin before disappearing.
 
-“Three passengers identified. Beginning with the front passenger. Emma, royal wood elf, princess of—” Merlin began.
+“Three passengers identified. Beginning with the front passenger. Emmara Rosella Larethiel, royal wood elf, princess of—” Merlin began.
 
 “Princess?!” Lucas exclaimed.
 
@@ -446,7 +446,13 @@ Emma closed her eyes. Oh, we were definitely having a conversation later.
 
 “Figured as much,” Clayton muttered.
 
-“Rear passenger, Lucas. Human male. No detectable magical energy. Significant bruising surrounding the thoracic region, with a suspected rib fracture. Further medical examination is recommended,” Merlin reported.
+“Rear passenger, Lucas Mortimer Miller. Human male—”
+
+“Mortimer?” Emma mumbled, her eyes still closed.
+
+“You don't get to talk, Princess,” Lucas said.
+
+“No detectable magical energy,” Merlin continued. “Significant bruising surrounding the thoracic region, with a suspected rib fracture. Further medical examination is recommended.”
 
 Lucas frowned. “Did your car just give me a medical diagnosis?”
 

@@ -136,7 +136,7 @@ I glanced toward the mirror. Everything about my reflection looked perfectly nor
 
 So why did it feel like something about me was changing?
 
-The smell of bacon greeted me as I entered the kitchen. Lucas was standing beside the stove, wearing an apron I'd bought Emma as a joke for Christmas. Printed across the front were the words Kiss the Cook in large pink letters.
+The smell of bacon greeted me as I entered the kitchen. Lucas was standing beside the stove, wearing an apron I'd bought Emma as a joke for Christmas. Printed across the front were the words *Kiss the Cook* in large pink letters.
 
 “Morning, sleeping beauty,” he greeted me.
 
@@ -476,17 +476,17 @@ My phone vibrated in my pocket.
 
 Emma.
 
-Where are you?
+*Where are you?*
 
-Heading to the library. Why?
+*Heading to the library. Why?*
 
 Her response arrived almost immediately.
 
-Stay there! I'll come find you when I'm done.
+*Stay there! I'll come find you when I'm done.*
 
 I sighed.
 
-Yes, Mother.
+*Yes, Mother.*
 
 A laughing emoji appeared beneath my message, followed by a heart.
 

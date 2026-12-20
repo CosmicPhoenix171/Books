@@ -12,7 +12,7 @@ I hit the seat belt release and pulled the door handle. The latch clicked. The d
 
 A strange metallic creaking came from somewhere beneath me. I looked down and watched a small dent near the bottom of the door slowly push itself outward.
 
-Was the damn car fixing itself?
+*Was the damn car fixing itself?*
 
 Beside me, Clayton grunted. I looked back in time to see his hand slip off the steering wheel. Somebody had him by the coat. His boot caught on the sill as they dragged him out, and for half a second I could’ve grabbed it.
 
@@ -34,15 +34,15 @@ Between them, they shoved me against the side of the van. My shoulder struck the
 
 “Get your fucking hands off me!” I shouted, struggling against his grip.
 
-That familiar warmth began building in my chest again, spreading through my shoulders and down my arms. I'd felt it in the woods when we'd fought the vampire, and now it was getting stronger with every passing second.
+That familiar warmth began building in my chest again, spreading through my shoulders and down my arms. I'd felt it in the woods when we'd fought the Mana Vampire, and now it was getting stronger with every passing second.
 
 As I turned my head, I caught my reflection in the passenger-side mirror. I stopped struggling, staring at my own eyes. The amber in my irises was growing brighter, gradually taking on a brilliant golden glow. As the warmth in my chest intensified, I watched in disbelief as my normally round pupils contracted into narrow, vertical slits.
 
-What the hell?
+*What the hell?*
 
 I blinked several times and leaned closer to the mirror. Those were my eyes, but they looked more like the eyes of a reptile than a human. I'd never seen anything like them before. I suddenly remembered the way Lucas had looked at me in the woods.
 
-Is this what he saw?
+*Is this what he saw?*
 
 The warmth continued spreading through my body, accompanied by a strange pressure beneath my fingernails. Even my vision was changing. I could make out individual strands of hair clinging to my cheek, the tiny cut on my lip, and even the smallest imperfections in the mirror.
 
@@ -62,7 +62,7 @@ I backed away, a scrap of his coat still caught on one claw. Two grown men, and 
 
 The van’s front passenger door swung open. A third man climbed out, ducking his head and turning one shoulder just to get through the opening. Then he straightened up. I’d thought the other two guys were big. The one sitting against the van could’ve stood up and barely come level with this guy’s shoulder.
 
-Oh, shit.
+*Oh, shit.*
 
 He reached for me. I saw it coming in that same stretched-out second and shoved him with both hands. His boots skidded through the gravel. His back struck the open door, and the whole van lurched on its springs.
 
@@ -154,7 +154,7 @@ Something about that look made me uncomfortable, and it wasn't even directed at 
 
 Behind them, the gold trim along the Trans Am's front bumper gradually straightened. Through the windshield, I caught a faint blue glow coming from the dashboard. It flickered twice before disappearing.
 
-Merlin?
+*Merlin?*
 
 I kept my mouth shut, hoping nobody else had noticed.
 
@@ -200,7 +200,7 @@ The man paused.
 
 “See? That wasn't so difficult, was it?”
 
-I stared at Clayton. In the short time I'd known him, I'd never seen him look so defeated. Even when that vampire had attacked him, he'd acted as though the whole thing was nothing more than an inconvenience. Now, he couldn't even bring himself to look me in the eyes.
+I stared at Clayton. In the short time I'd known him, I'd never seen him look so defeated. Even when that Mana Vampire had attacked him, he'd acted as though the whole thing was nothing more than an inconvenience. Now, he couldn't even bring himself to look me in the eyes.
 
 The man pressed the blade against my arm anyway.
 
@@ -234,7 +234,7 @@ The larger man loosened his grip as he turned toward the approaching car. I tore
 
 For a brief moment, I was looking down at the top of his head.
 
-How the hell did I get up here?!
+*How the hell did I get up here?!*
 
 My legs swung over his shoulder just as the Trans Am plowed into both men beneath me. The knife flew from the man's hand, and I caught a glimpse of the larger man's body rolling across the hood before I lost sight of him.
 
@@ -244,7 +244,7 @@ I stared at the ground, breathing heavily.
 
 There was absolutely no way I'd just done that.
 
-“Miss Solauris!”
+“Stella! Over here!” a crackly voice shouted.
 
 My head snapped up. The Trans Am swung around and skidded to a stop beside me. Its passenger door opened on its own, revealing the illuminated dashboard.
 
@@ -264,7 +264,7 @@ I scrambled to my feet and looked toward Clayton. The two men restraining him ha
 
 I hesitated, looking between him and the open passenger door. Every part of me wanted to run over there and help him, but I could already see the larger man beginning to move again.
 
-“Please, Miss Solauris,” Merlin urged. “We are rapidly running out of time.”
+“Please, miss,” Merlin urged. “We are rapidly running out of time.”
 
 I threw myself into the passenger seat, and the door slammed shut beside me. The dashboard was illuminated, although several warning indicators were still flashing. The engine roared as the Trans Am accelerated, throwing me back against the seat.
 
@@ -318,7 +318,7 @@ I sank back into my seat, wiping my eyes with the back of my hand. A dull sting 
 
 I didn't have the energy to argue anymore. I rested my forehead against the cool passenger window and watched the streetlights pass by. The warmth in my chest was gradually subsiding, and the pressure beneath my fingernails had begun to disappear. I looked down at my hands just in time to see the tips of my claws recede.
 
-What the hell am I?
+*What the hell am I?*
 
 I'd thrown two grown men as though they weighed practically nothing, jumped over another who was nearly twice my size, and watched my own eyes turn into something that clearly wasn't human. Under any other circumstances, I probably would've been losing my mind over it.
 
@@ -330,7 +330,7 @@ Right now, all I could think about was Clayton.
 
 “Attempting?”
 
-“The collision damaged several of my communication systems. They have yet to be fully restored,” Merlin answered.
+“The collision damaged several of my communication systems. They have yet to be fully restored,” Merlin answered, his voice still crackling through the speakers.
 
 I looked toward the dashboard. Most of the warning indicators had disappeared, although a few remained illuminated. Every so often, a faint metallic click came from somewhere inside the passenger door.
 
@@ -384,7 +384,7 @@ I turned around in my seat. Through the cracked rear window, I could still see t
 
 The Trans Am pulled into an empty parking space, and the engine switched off. A final metallic click came from somewhere beneath the dashboard.
 
-“Emma and Mr. Lucas are still in the residential quarters. You will find the entrance just beyond the workshop,” Merlin informed me as the passenger door unlocked.
+“Miss Larethiel and Mr. Miller are still in the residential quarters. You will find the entrance just beyond the workshop,” Merlin informed me as the passenger door unlocked.
 
 I unfastened my seat belt and stepped out, but stopped before closing the door.
 
