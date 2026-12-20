@@ -5,6 +5,7 @@ chapter_number: 13
 book: atherien
 permalink: /atherien/chapter-13/
 prev_url: /atherien/chapter-12/
+next_url: /atherien/chapter-14/
 ---
 
 Fire.
