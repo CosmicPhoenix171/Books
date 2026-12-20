@@ -88,6 +88,13 @@
     "timings": "chapter-13.json",
     "duration": 1861.495,
     "voice": "af_heart",
-    "source_sha256": "486813c56fa674a6b9b128b8cdca258ea286544f63ede9bb4f15f7b9e681172b"
+    "source_sha256": "32b2ca831ff9eb013515c178225388b8129dfaea2904192b918c527fb82c5f5f"
+  },
+  "14": {
+    "audio": "chapter-14.mp3",
+    "timings": "chapter-14.json",
+    "duration": 2231.7,
+    "voice": "af_heart",
+    "source_sha256": "05c249b7520396d7fd0fd2571e55b7f333554d52124fc4085125c931f9945f04"
   }
 }
