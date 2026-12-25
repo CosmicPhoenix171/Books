@@ -1,3 +1,4 @@
+import {readerId} from './reader-account.js?v=5';
 // Send small ranges, never the manuscript, note body, email or device details.
 export function track({auth,db},user){
   const root=document.getElementById('chapter');
@@ -6,7 +7,7 @@ export function track({auth,db},user){
   const status=document.getElementById('finishStatus');
   const lines=root.querySelectorAll('.sentence');
   const events=db.ref(db.getDatabase(auth.app),'readerActivity');
-  const base={uid:user.uid,book:root.dataset.book,chapter:Number(root.dataset.chapter),
+  const base={uid:readerId(user),book:root.dataset.book,chapter:Number(root.dataset.chapter),
     revision:root.dataset.contentId,next:root.dataset.next==='1',session:db.push(events).key};
   const controller=new AbortController();
   const on=(el,type,callback)=>el.addEventListener(type,callback,{signal:controller.signal,passive:true});

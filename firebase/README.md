@@ -7,9 +7,9 @@ Use a private copy of the Realtime Database rules. Replace `__ADMIN_EMAIL__` wit
 1. In the Firebase console open Authentication, then Sign-in method, and enable **Anonymous**.
 2. Publish the whole private rules file from this folder.
 
-A reader types a username and gets a Firebase guest account kept in that browser. Usernames and Google logins use the same records and permissions for notes, progress and activity, and look the same in Analytics. A name already in use gets a suffix such as `~2`. Typed names are not verified, so a familiar name is not proof of who it is.
+A reader types a username and can use the same name on any device. Each device gets its own Firebase guest account. `usernameSessions/<uid>` links that account to `name_<lowercase name>`, and this shared ID is stored with notes, progress and activity. Analytics therefore counts one name as one reader.
 
-There is no password, so a username login cannot move to another device and is lost after signing out or clearing browser data. **Add Google** links a Google account to the same account ID, which keeps the username, notes, place and activity. If that Google account has already been used here, the reader can switch to it, but the two records are not merged. Until Anonymous is enabled the form asks the reader to use Google.
+There is no password. Anyone who types a name can read, change and delete its notes and saved place. The sign-in page says so. A username never opens a Google reader's records or admin access. If a Google reader already has the same handle, the username record gets a suffix such as `~2`. Username records from the first release, which belonged to one device, are not merged. Until Anonymous is enabled the form asks the reader to use Google.
 
 Enabling Anonymous applies to the entire Firebase project. The separate BLACKWELL site uses the same project, including Firestore. Any rule there that only checks for a signed-in user will also accept guests, so check for that first.
 

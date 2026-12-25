@@ -1,4 +1,4 @@
-import {openAccount} from './reader-account.js?v=4';
+import {openAccount} from './reader-account.js?v=5';
 import {DAY,day,unique,group,time,coverage,retention,directory,savedPlaces,reached,activityWindow} from './analytics-model.js?v=2';
 
 const el=id=>document.getElementById(id);
