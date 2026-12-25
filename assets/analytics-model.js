@@ -88,3 +88,26 @@ export function savedPlaces(entry,chapters){
   }
   return places.sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0));
 }
+
+// Older daily summaries have no account or chapter IDs. Only elapsed time
+// can be added across those days without counting returning readers twice.
+export function activityWindow(events,notes,archive,book,days,now){
+  const lifetime=days==='all';
+  const cutoff=lifetime?0:now-days*DAY;
+  const matches=e=>(!book||e.book===book) && e.at>=cutoff;
+  const history=[];
+  let text=0,audio=0;
+  if(lifetime){
+    for(const date of Object.keys(archive).sort().reverse()){
+      for(const [key,summary] of Object.entries(archive[date])){
+        if(book && book!==key)continue;
+        history.push({date,book:key,...summary});
+        text+=summary.text;
+        audio+=summary.audio;
+      }
+    }
+  }
+  // The archive may have advanced between the activity and summary reads.
+  const rows=events.filter(e=>matches(e) && !(history.length && archive[day(e.at)]?.[e.book]));
+  return {rows,feedback:notes.filter(matches),history,text,audio};
+}

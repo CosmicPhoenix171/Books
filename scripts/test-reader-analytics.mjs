@@ -25,3 +25,25 @@ assert.equal(changes[0]['readerActivity/old'],null);
 assert(!('readerActivity/recent' in changes[0]));
 assert.equal(Object.values(changes[0]).find(x=>x)?.text,30000);
 console.log('Archive boundary passed.');
+
+import {activityWindow,day} from '../assets/analytics-model.js';
+const sample=[5,25,45,75,105,130].map(n=>({...base,at:end-n*DAY}));
+const older=day(sample.at(-1).at);
+const archiveData={[older]:{book:{text:1000,audio:2000,active:4},other:{text:20,audio:10,active:2}}};
+for(const [days,count] of [[7,1],[30,2],[60,3],[90,4]]){
+  const window=activityWindow(sample,sample,archiveData,'book',days,end);
+  assert.equal(window.rows.length,count);
+  assert.equal(window.feedback.length,count);
+  assert.deepEqual(window.history,[]);
+  assert.equal(window.text+window.audio,0);
+}
+const lifetime=activityWindow(sample,sample,archiveData,'book','all',end);
+assert.equal(lifetime.rows.length,5);
+assert.equal(lifetime.feedback.length,6);
+assert.equal(lifetime.history.length,1);
+assert.equal(lifetime.audio,2000);
+assert.equal(lifetime.text,1000);
+assert.equal(time(lifetime.rows).active,1);
+assert.equal(activityWindow([],[],archiveData,'','all',end).audio,2010);
+assert.equal(activityWindow(sample,[],{},'book','all',end).rows.length,6);
+console.log('Activity windows, all-time notes, book filtering and archive overlap passed.');

@@ -27,7 +27,7 @@ The catalog uses the chapter layout. Give future chapters a `released_at` front 
 
 ## Retention and checks
 
-The dashboard is read-only and loads up to 90 days of activity on demand. The verified admin's Library visit runs maintenance at most once per day per browser. Complete Chicago days older than 90 days are summarized under `readerDaily/<date>/<book>` with active reader count, reading and listening milliseconds. The daily write and removal of its raw events are atomic. Saved positions and notes are unaffected. Details can persist longer between visits.
+The read-only dashboard offers 7, 30, 60 and 90 days plus All time. It defaults to 30 days. All time loads the remaining detailed activity, current notes from all dates and archived daily totals. Only reading and listening times can include the anonymous daily summaries. The verified admin's Library visit runs maintenance at most once per day per browser. Complete Chicago days older than 90 days are summarized under `readerDaily/<date>/<book>` with active reader count, reading and listening milliseconds. The daily write and removal of its raw events are atomic. Saved positions and notes are unaffected. Details can persist longer between visits.
 
 For unattended retention, run `node scripts/archive-reader-activity.mjs` daily on a trusted host with Node 22.12 or newer, firebase-admin installed, application default credentials for the project and BOOKS_DATABASE_URL set to the correct database URL. Never put service credentials in this repository or the browser. The normal admin visit works without that runner.
 

@@ -1,5 +1,5 @@
 import {openAccount} from './reader-account.js?v=3';
-import {DAY,day,unique,group,time,coverage,retention,directory,savedPlaces,reached} from './analytics-model.js?v=1';
+import {DAY,day,unique,group,time,coverage,retention,directory,savedPlaces,reached,activityWindow} from './analytics-model.js?v=2';
 
 const el=id=>document.getElementById(id);
 const gate=el('reportsGate'),login=el('accessLogin'),message=el('accessMessage'),panel=el('reports');
@@ -103,7 +103,7 @@ function dashboard({auth,authSDK,db},user,session){
   const current=()=>serial===session&&auth.currentUser===user;
   const root=db.ref(db.getDatabase(auth.app));
   let book=names.has('atherien')?'atherien':'',days=30,tab='Overview',person='',chapter='',version='';
-  let users,events,notes,archive,loaded,request=0;
+  let users,events,notes,archive,loaded,request=0,loadedAll=false;
   const status=node('p','report-status','Loading saved places and activity…');
   status.role='status';
   const filters=node('div','filters'),nav=node('nav','report-tabs'),body=node('div','report-body');
@@ -116,18 +116,23 @@ function dashboard({auth,authSDK,db},user,session){
     const generation=++request;
     const valid=()=>current()&&generation===request;
     refresh.disabled=true;
+    for(const control of panel.querySelectorAll('select,.report-tabs button'))control.disabled=true;
     body.replaceChildren();status.textContent='Loading activity…';
     try{
-      const start=Date.now()-90*DAY;
+      const lifetime=days==='all';
+      const activityRef=db.child(root,'readerActivity');
       const get=async path=>(await db.get(db.child(root,path))).val();
-      const [progress,activity,totals,testing,comments]=await Promise.all([
+      const [progress,activity,testing,comments]=await Promise.all([
         get('readerProgress'),
-        db.get(db.query(db.child(root,'readerActivity'),db.orderByChild('at'),db.startAt(start))),
-        get('readerDaily'),get('readerTestAccounts'),
+        db.get(lifetime?activityRef:db.query(activityRef,db.orderByChild('at'),db.startAt(Date.now()-90*DAY))),
+        get('readerTestAccounts'),
         Promise.all(catalog.map(async c=>Object.values(await get('bookReaderNotes/'+id(c))||{})
           .filter(n=>n?.uid&&n.uid!==user.uid).map(n=>({...n,...c,at:n.created}))))
       ]);
       if(!valid())return;
+      const totals=lifetime?await get('readerDaily'):null;
+      if(!valid())return;
+      loadedAll=lifetime;
       const excluded=uid=>uid===user.uid || testing?.[uid]===true;
       users=directory(progress,user.uid);
       for(const uid of users.keys())if(excluded(uid))users.delete(uid);
@@ -147,8 +152,8 @@ function dashboard({auth,authSDK,db},user,session){
   function render(){
     if(!current())return;
     const cs=catalog.filter(c=>!book||c.book===book);
-    const inPeriod=e=>(!book||e.book===book)&&e.at>=loaded-days*DAY;
-    const all=events.filter(inPeriod),feedback=notes.filter(inPeriod);
+    const windowData=activityWindow(events,notes,archive,book,days,loaded);
+    const {rows:all,feedback,history}=windowData;
     const starts=all.filter(e=>e.ms);
     const byChapter=group(all,id),byReader=group(all,'uid'),byNote=group(feedback,'uid');
     const rows=cs.map((c,i)=>{
@@ -167,20 +172,30 @@ function dashboard({auth,authSDK,db},user,session){
     const who=uid=>button(users.get(uid)?.name||'Reader',()=>go('Readers',uid),'report-link');
     const change=()=>go(tab);
     filters.replaceChildren(select('Book',[['','All books'],...names],book,v=>{book=v;change()}),
-      select('Activity window',[7,30,90].map(d=>[d,'Last '+d+' days']),days,v=>{days=+v;change()}));
+      select('Activity window',[...[7,30,60,90].map(d=>[d,'Last '+d+' days']),['all','All time']],days,v=>{
+        days=v==='all'?v:Number(v);
+        version='';
+        if(days==='all'&&!loadedAll)load();
+        else render();
+      }));
     nav.replaceChildren(...['Overview','Chapters','Readers','Audiobook','Feedback'].map(name=>{
       const b=button(name,()=>go(name));b.setAttribute('aria-pressed',name===tab);return b;
     }));
     status.textContent='Updated '+when(loaded)+' CT · Admin excluded · Saved places show the latest state across all dates.';
     body.replaceChildren();
-    if(!all.length)body.append(node('p','empty','No tracked activity in this period. Historical saved places appear under Readers. Time and completion start with new activity.'));
+    if(history.length){
+      const detail=all.length?'Detailed activity starts '+when(all[0].at)+' CT.':'Only archived totals remain for this selection.';
+      body.append(small('All-time reading and listening include archived days. '+detail+' Archived days have no individual reader, session or chapter breakdown.'));
+    }
+    if(!all.length&&!history.length&&!feedback.length)body.append(node('p','empty','No tracked activity in this period. Historical saved places appear under Readers. Time and completion start with new activity.'));
     const totals=time(starts);
+    const reading=totals.text+windowData.text,listening=totals.audio+windowData.audio;
     if(tab==='Overview'){
       const final=rows.filter(x=>!x.next),lastIds=new Set(final.map(x=>id(x.c)));
       const caught=unique(all.filter(e=>lastIds.has(id(e))&&(reached(e)||e.mode==='finished')));
       body.append(grid(metric('Active readers',totals.active,totals.returning+' returned on another day'),
         metric('Caught up',caught,book?'Reached the latest ending':'At least one book'),
-        metric('Audio listeners',unique(starts.filter(e=>e.mode==='audio')),duration(totals.audio)+' listening'),
+        metric('Listening time',duration(listening), 'Distinct listeners · '+unique(starts.filter(e=>e.mode==='audio'))),
         metric('Notes added',feedback.length,'Distinct commenters · '+unique(feedback))));
       const focus=rows.filter(x=>x.eligible&&x.stalled.length).sort((a,b)=>b.stalled.length-a.stalled.length)[0];
       const chart=node('div',book?'chapter-chart':'chapter-chart by-book');
@@ -202,16 +217,15 @@ function dashboard({auth,authSDK,db},user,session){
       else insight.append(node('p','','No measured continuation gap yet. Chapters need a full week with the next release available.'),button('View chapter details',()=>go('Chapters')));
       body.append(node('div','report-split',card(title(book?'How far did readers get?':'Readers by book'),small('Distinct accounts with recorded reading or playback. Select a bar to explore.'),chart),insight));
       body.append(grid(metric('Readers on file',people.length,'Includes older saved positions'),
-        metric('Reading time',duration(totals.text),'Estimated focused time'),
+        metric('Reading time',duration(reading),'Estimated focused time'),
         metric('Sessions',unique(starts,'session'),'Visits with measured activity'),
         metric('Marked finished',unique(all.filter(e=>e.mode==='finished')),'Readers confirming a finish')));
       const daily=Array.from(group(starts,e=>day(e.at)),([date,data])=>{
         const t=time(data);return [date,unique(data),t.active,duration(t.text),duration(t.audio)];
       }).reverse();
       body.append(card(title('Daily activity'),table(['Chicago date','Readers','Active ≥30s','Reading','Listening'],daily)));
-      const history=Object.entries(archive).flatMap(([date,books])=>Object.entries(books).filter(([k])=>!book||k===book)
-        .map(([k,v])=>[date,names.get(k)||k,v.active,duration(v.text),duration(v.audio)])).reverse();
-      if(history.length)body.append(card(title('Archived daily totals'),small('Older than 90 days · All archived dates'),table(['Date','Book','Active','Reading','Listening'],history)));
+      if(history.length)body.append(card(title('Archived daily totals'),small('Included in reading and listening time. Active accounts are counted per book, per day.'),
+        table(['Date','Book','Active','Reading','Listening'],history.map(h=>[h.date,names.get(h.book)||h.book,h.active,duration(h.text),duration(h.audio)]))));
     }
     if(tab==='Chapters'){
       body.append(card(title('Chapter continuation'),small('Each start counts once per reader in this window. Only starts with seven days to continue enter the rate. A final passage or audio ending is separate from a confirmed finish.'),
@@ -275,7 +289,7 @@ function dashboard({auth,authSDK,db},user,session){
     }
     if(tab==='Audiobook'){
       const audio=starts.filter(e=>e.mode==='audio'),cov=coverage(audio,'audio');
-      body.append(grid(metric('Listeners',unique(audio),'Distinct accounts'),metric('Listening',duration(totals.audio),'Elapsed playback'),
+      body.append(grid(metric('Listeners',unique(audio),'Distinct accounts'),metric('Listening',duration(listening),'Elapsed playback'),
         metric('Replayed',duration(cov.repeat),'Recording time heard again'),metric('Unheard gaps',duration(cov.gaps),'Before furthest playback')),
         card(title('Listening by chapter'),small('Coverage counts unique recorded ranges per reader and revision. Unheard ranges can include earlier listening outside the filter.'),
           table(['Chapter','Listeners','Listening','Coverage','End','Replayed','Gaps'],rows.map(r=>{
