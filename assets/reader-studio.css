@@ -83,3 +83,4 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,.sentence:focus
 #publicNotes .note{background:var(--panel2);overflow-wrap:anywhere}
 #publicNotes blockquote{margin:0 0 12px;border-left:2px solid var(--accent);padding-left:10px;color:var(--muted);font-size:13px}
 #publicNotes .comment+.comment{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}
+@media(max-width:600px){.top .account-tools{flex-wrap:wrap}.top .account-tools .reader-settings summary{white-space:nowrap}.top .account-tools #syncStatus:not(:empty){flex-basis:100%}}
