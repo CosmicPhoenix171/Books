@@ -1,4 +1,4 @@
-import {openAccount} from './reader-account.js?v=3';
+import {openAccount} from './reader-account.js?v=4';
 const chapter = document.getElementById('chapter');
 const button = document.getElementById('publishNote');
 const draft = document.getElementById('noteText');

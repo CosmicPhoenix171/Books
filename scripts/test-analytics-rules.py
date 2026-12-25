@@ -8,6 +8,7 @@ def jwt(uid):
                 firebase=dict(sign_in_provider='google.com'),aud='demo-books',iat=1,exp=4102444800)
     if uid=='unverified': claims.update(email='author@example.org',email_verified=False)
     if uid=='password': claims.update(email='author@example.org',firebase=dict(sign_in_provider='password'))
+    if uid.startswith('guest'): claims=dict(sub=uid,user_id=uid,provider_id='anonymous',firebase=dict(sign_in_provider='anonymous'),aud='demo-books',iat=1,exp=4102444800)
     return enc(dict(alg='none',typ='JWT'))+'.'+enc(claims)+'.'
 def call(uid,path,body=None,method='GET',allow=True):
     headers={'Content-Type':'application/json'}
@@ -62,3 +63,18 @@ call('owner','readerTestAccounts/tester',True,'PUT')
 call('alex','readerTestAccounts',allow=False)
 call('author','readerTestAccounts')
 call('tester','readerActivity/'+'t'*20,{**event,'uid':'tester'},'PUT',False)
+name='Nova_7 (guest)'
+safe=name.replace(' ','%20')
+def claim(uid,key,handle,allow): call(uid,'',{'readerProgressKeys/'+uid:key,'readerProgress/'+key:dict(handle=handle,ownerUid=uid)},'PATCH',allow)
+for bad in ['alex','author','Nova_7','a (guest)','bad name (guest)']: claim('guest1',bad,bad,False)
+claim('guest1',name,name,True)
+claim('guest2',name,name,False)
+claim('guest2',name+'~2',name,True)
+call('guest1','readerProgress/'+safe)
+call('guest2','readerProgress/'+safe,allow=False)
+call('guest1','readerPermissions/features')
+for path in ['readerActivity','readerProgress','readerDaily','readerPermissions/admin','readerPermissions/analytics/guest1']: call('guest1',path,allow=False)
+call('guest1','readerActivity/'+'g'*20,{**event,'uid':'guest1'},'PUT')
+call('guest1','readerActivity/'+'h'*20,{**event,'uid':'alex'},'PUT',False)
+call('guest1',note,allow=False)
+print('Passed username login checks.')

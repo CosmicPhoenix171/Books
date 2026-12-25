@@ -2,6 +2,15 @@
 
 Use a private copy of the Realtime Database rules with every occurrence of `__ADMIN_EMAIL__` replaced with the verified Google admin email. Keep that copy outside this repository. Back up the database and check for any additional application rules before publishing.
 
+## Username login
+
+1. In the Firebase console open Authentication, then Sign-in method, and enable **Anonymous**.
+2. Publish the whole private rules file from this folder.
+
+A reader types a username and gets a Firebase guest account kept in that browser. There is no password, so the login cannot move to another device and is lost after signing out or clearing browser data. Two people can pick the same name; the second record gets a suffix such as `~2`. The rules store every such name with ` (guest)` at the end, so it can never match a Google handle or the author. Guests can read and change only their own notes and progress. Until Anonymous is enabled the form asks the reader to use Google.
+
+Enabling Anonymous applies to the entire Firebase project. The separate BLACKWELL site uses the same project, including Firestore. Any rule there that only checks for a signed-in user will also accept guests, so check for that first.
+
 ## Progress storage
 
 The live book data is at `readerProgress/<handle>/<book>`. A handle uses the verified Google email prefix. Periods become commas in database keys. The record stores the exact handle and a permanent owner UID. For a duplicate handle, the next account is assigned a suffix such as `~2`. The private `readerProgressKeys/<uid>` lookup keeps the selected key stable across sessions. Never merge records on the basis of matching handles.
@@ -19,7 +28,7 @@ Notes stay in `bookReaderNotes`. Only the original UID and the verified admin ca
 
 Publish the whole private Realtime Database rules file. Keep the actual email out of the repository. Refresh open tabs after publishing. Until the features probe succeeds, existing notes and progress use the earlier format. The Analytics link appears only after the verified admin probe for this UID succeeds. The static HTML and JavaScript are public. Reports and identities are protected by database rules. Test access both directly and through navigation.
 
-Use a verified Google account in a chapter to create a sample. Move to a passage and leave it visible for several seconds, then bookmark a line. Open Analytics from the author account and refresh. The author's own activity is excluded. Optionally set `readerTestAccounts/<uid>` to boolean true via the private console before using a test account. The rules reject activity for that account and the dashboard excludes its saved places and comments. Existing archived totals are anonymous.
+Use a verified Google account or a username in a chapter to create a sample. Move to a passage and leave it visible for several seconds, then bookmark a line. Keep Analytics open from the author account; it updates by itself, usually within about 20 seconds of continuous reading. The author's own activity is excluded. Optionally set `readerTestAccounts/<uid>` to boolean true via the private console before using a test account. The rules reject activity for that account and the dashboard excludes its saved places and comments. Existing archived totals are anonymous.
 
 The reader appends validated ranges to `readerActivity` with a server timestamp, UID, session, book, chapter, content ID, mode, next-chapter availability and elapsed milliseconds. Text ranges use one-based passage numbers. Audio ranges use recording milliseconds. Each visit to a chapter starts a session. A return after 30 idle minutes starts another. Time overlap within one account is counted once, with audio taking precedence. Browser observations are estimates and a client can misreport its own activity. Notes stay in the original notes system. No history is inferred from older positions.
 
@@ -27,7 +36,7 @@ The catalog uses the chapter layout. Give future chapters a `released_at` front 
 
 ## Retention and checks
 
-The read-only dashboard offers 7, 30, 60 and 90 days plus All time. It defaults to 30 days. All time loads the remaining detailed activity, current notes from all dates and archived daily totals. Only reading and listening times can include the anonymous daily summaries. The verified admin's Library visit runs maintenance at most once per day per browser. Complete Chicago days older than 90 days are summarized under `readerDaily/<date>/<book>` with active reader count, reading and listening milliseconds. The daily write and removal of its raw events are atomic. Saved positions and notes are unaffected. Details can persist longer between visits.
+The read-only dashboard stays subscribed to the database and redraws when activity, notes or saved places change. A hidden tab catches up when reopened. It offers 7, 30, 60 and 90 days plus All time. It defaults to 30 days. All time loads the remaining detailed activity, current notes from all dates and archived daily totals. Only reading and listening times can include the anonymous daily summaries. The verified admin's Library visit runs maintenance at most once per day per browser. Complete Chicago days older than 90 days are summarized under `readerDaily/<date>/<book>` with active reader count, reading and listening milliseconds. The daily write and removal of its raw events are atomic. Saved positions and notes are unaffected. Details can persist longer between visits.
 
 For unattended retention, run `node scripts/archive-reader-activity.mjs` daily on a trusted host with Node 22.12 or newer, firebase-admin installed, application default credentials for the project and BOOKS_DATABASE_URL set to the correct database URL. Never put service credentials in this repository or the browser. The normal admin visit works without that runner.
 

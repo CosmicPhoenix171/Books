@@ -1,4 +1,4 @@
-import {openAccount} from './reader-account.js?v=3';
+import {openAccount} from './reader-account.js?v=4';
 import {DAY,day,unique,group,time,coverage,retention,directory,savedPlaces,reached,activityWindow} from './analytics-model.js?v=2';
 
 const el=id=>document.getElementById(id);
@@ -39,19 +39,23 @@ function select(name,choices,value,change){
   s.onchange=()=>change(s.value);
   return node('label','',small(name),s);
 }
+// Expanded rows survive live redraws of the same view.
+let view='',tableCount=0;
+const expanded=new Map();
 function table(headers,rows,empty='No records for these filters.'){
+  const key=view+'/'+tableCount++;
   if(!rows.length)return node('p','empty',empty);
   const t=node('table','',node('thead','',node('tr','',...headers.map(h=>node('th','',h)))));
   const body=node('tbody');
   let shown=0;
-  const more=button('Show more',add);
-  function add(){
-    for(const values of rows.slice(shown,shown+40)){
+  const more=button('Show more',()=>{add(shown+40);expanded.set(key,shown)});
+  function add(limit){
+    for(const values of rows.slice(shown,limit)){
       body.append(node('tr','',...values.map(v=>node('td','',v))));
     }
-    shown+=40;more.hidden=shown>=rows.length;
+    shown=limit;more.hidden=shown>=rows.length;
   }
-  add();t.append(body);
+  add(expanded.get(key)||40);t.append(body);
   const region=node('div','report-table',t);
   region.tabIndex=0;
   return node('div','',region,more);
@@ -71,15 +75,19 @@ function review(c,index,version,excerpt,notes=false){
   return a;
 }
 
-let serial=0;
+let serial=0,shownUser=null,stopLive=()=>{};
 function clear(){
   serial++;
+  shownUser=null;
+  stopLive();stopLive=()=>{};
   panel.replaceChildren();panel.hidden=true;gate.hidden=false;
   login.hidden=true;login.onclick=null;
 }
 openAccount().then(api=>{
   const {auth,authSDK}=api;
   api.onAccess(({user,admin,checking,features})=>{
+    // Hourly token refreshes recheck access. Keep the open report meanwhile.
+    if(user && user===shownUser && (checking || admin))return;
     clear();
     if(checking){message.textContent='Checking access…';return}
     if(!admin){
@@ -95,6 +103,7 @@ openAccount().then(api=>{
       return;
     }
     gate.hidden=true;panel.hidden=false;
+    shownUser=user;
     dashboard(api,user,serial);
   });
 }).catch(()=>{clear();message.textContent='Could not verify access. Reload to try again.'});
@@ -103,54 +112,113 @@ function dashboard({auth,authSDK,db},user,session){
   const current=()=>serial===session&&auth.currentUser===user;
   const root=db.ref(db.getDatabase(auth.app));
   let book=names.has('atherien')?'atherien':'',days=30,tab='Overview',person='',chapter='',version='';
-  let users,events,notes,archive,loaded,request=0,loadedAll=false;
+  let users,events,notes,archive,loaded,changed=0;
   const status=node('p','report-status','Loading saved places and activity…');
   status.role='status';
   const filters=node('div','filters'),nav=node('nav','report-tabs'),body=node('div','report-body');
   nav.setAttribute('aria-label','Analytics sections');
-  const refresh=button('Refresh',load);
+  const retry=button('Try again',start);
+  retry.hidden=true;
   const heading=node('div','report-head',node('div','',node('span','admin-label','STELLAR VAIL   /   ADMIN'),node('h1','','Reader analytics')),
-    node('div','actions',refresh,button('Sign out',()=>authSDK.signOut(auth))));
+    node('div','actions',retry,button('Sign out',()=>authSDK.signOut(auth))));
   panel.replaceChildren(heading,filters,nav,status,body);
-  async function load(){
-    const generation=++request;
-    const valid=()=>current()&&generation===request;
-    refresh.disabled=true;
-    for(const control of panel.querySelectorAll('select,.report-tabs button'))control.disabled=true;
-    body.replaceChildren();status.textContent='Loading activity…';
-    try{
-      const lifetime=days==='all';
-      const activityRef=db.child(root,'readerActivity');
-      const get=async path=>(await db.get(db.child(root,path))).val();
-      const [progress,activity,testing,comments]=await Promise.all([
-        get('readerProgress'),
-        db.get(lifetime?activityRef:db.query(activityRef,db.orderByChild('at'),db.startAt(Date.now()-90*DAY))),
-        get('readerTestAccounts'),
-        Promise.all(catalog.map(async c=>Object.values(await get('bookReaderNotes/'+id(c))||{})
-          .filter(n=>n?.uid&&n.uid!==user.uid).map(n=>({...n,...c,at:n.created}))))
-      ]);
-      if(!valid())return;
-      const totals=lifetime?await get('readerDaily'):null;
-      if(!valid())return;
-      loadedAll=lifetime;
-      const excluded=uid=>uid===user.uid || testing?.[uid]===true;
-      users=directory(progress,user.uid);
-      for(const uid of users.keys())if(excluded(uid))users.delete(uid);
-      events=Object.values(activity.val()||{}).filter(e=>!excluded(e.uid)&&catalogIndex.has(id(e))).sort((a,b)=>a.at-b.at);
-      archive=totals||{};
-      notes=comments.flat().filter(n=>!excluded(n.uid)).sort((a,b)=>b.at-a.at);
-      for(const {uid} of [...events,...notes])if(!users.has(uid))users.set(uid,{uid,name:'Reader · '+uid.slice(-6)});
-      loaded=Date.now();
-      render();
-    }catch(error){
-      if(!valid())return;
-      body.replaceChildren();nav.replaceChildren();filters.replaceChildren();
-      status.textContent='Reports unavailable. Check your connection and Firebase rules, then refresh.';
-      console.warn('Report load failed',error.code||error.name);
-    }finally{if(valid())refresh.disabled=false}
+  // Every source stays subscribed. Firebase sends only what changed, and
+  // several changes close together become one redraw.
+  const live=new Map(),stops=new Map();
+  const activityRef=db.child(root,'readerActivity');
+  const recent=()=>db.query(activityRef,db.orderByChild('at'),db.startAt(Date.now()-90*DAY));
+  let timer,connected=false,failed=false;
+  function watch(name,source){
+    stops.get(name)?.();
+    live.delete(name);
+    stops.set(name,db.onValue(source,snapshot=>{
+      if(!current())return;
+      live.set(name,snapshot.val());
+      changed=Date.now();
+      schedule();
+    },error=>{if(current())fail(error)}));
   }
-  function render(){
-    if(!current())return;
+  function start(){
+    stop();
+    failed=false;retry.hidden=true;
+    stops.set('connection',db.onValue(db.child(root,'.info/connected'),snapshot=>{
+      connected=snapshot.val()===true;
+      if(current())showStatus();
+    }));
+    watch('readerProgress',db.child(root,'readerProgress'));
+    watch('readerTestAccounts',db.child(root,'readerTestAccounts'));
+    for(const c of catalog)watch('notes/'+id(c),db.child(root,'bookReaderNotes/'+id(c)));
+    watchActivity();
+  }
+  function watchActivity(){
+    const lifetime=days==='all';
+    watch('readerActivity',lifetime?activityRef:recent());
+    if(lifetime)watch('readerDaily',db.child(root,'readerDaily'));
+    showStatus();
+  }
+  function stop(){
+    clearTimeout(timer);timer=null;
+    for(const end of stops.values())end();
+    stops.clear();live.clear();
+  }
+  function fail(error){
+    stop();
+    failed=true;loaded=0;
+    body.replaceChildren();nav.replaceChildren();filters.replaceChildren();
+    retry.hidden=false;
+    showStatus();
+    console.warn('Live report stopped',error.code||error.name);
+  }
+  const ready=()=>[...stops.keys()].every(name=>name==='connection'||live.has(name));
+  function showStatus(){
+    status.classList.toggle('is-live',connected&&!failed&&ready());
+    status.textContent=failed?'Reports unavailable. Check your connection and Firebase rules, then try again.':
+      !ready()?'Loading saved places and activity…':
+      (connected?'Live':'Reconnecting…')+' · Last change received '+when(changed)+' CT · Admin excluded · Saved places show the latest state across all dates.';
+  }
+  function schedule(wait=400){
+    // A hidden tab catches up when it is opened again.
+    if(timer||failed||document.hidden)return;
+    timer=setTimeout(()=>{
+      timer=null;
+      if(!current()||!ready())return;
+      // Do not pull text out from under someone who is selecting it.
+      const picked=getSelection();
+      if(loaded&&picked&&!picked.isCollapsed&&body.contains(picked.anchorNode))return schedule(2000);
+      collect();
+      redraw();
+    },wait);
+  }
+  const resume=()=>{if(!document.hidden)schedule(0)};
+  document.addEventListener('visibilitychange',resume);
+  const minute=setInterval(schedule,60000,0); // Date windows move with the clock.
+  stopLive=()=>{stop();clearInterval(minute);document.removeEventListener('visibilitychange',resume)};
+  function collect(){
+    const testing=live.get('readerTestAccounts');
+    const excluded=uid=>uid===user.uid || testing?.[uid]===true;
+    users=directory(live.get('readerProgress'),user.uid);
+    for(const uid of users.keys())if(excluded(uid))users.delete(uid);
+    events=Object.values(live.get('readerActivity')||{}).filter(e=>!excluded(e.uid)&&catalogIndex.has(id(e))).sort((a,b)=>a.at-b.at);
+    archive=live.get('readerDaily')||{};
+    notes=catalog.flatMap(c=>Object.values(live.get('notes/'+id(c))||{})
+      .filter(n=>n?.uid&&!excluded(n.uid)).map(n=>({...n,...c,at:n.created}))).sort((a,b)=>b.at-a.at);
+    for(const {uid} of [...events,...notes])if(!users.has(uid))users.set(uid,{uid,name:'Reader · '+uid.slice(-6)});
+    loaded=Date.now();
+  }
+  // Redraw in place: keep the page and table scroll, focus and open menus.
+  function redraw(){
+    const scrolls=()=>[...body.querySelectorAll('.report-table,.chapter-chart')];
+    const targets=()=>[...panel.querySelectorAll('button,select,a,.report-table')];
+    const positions=scrolls().map(x=>x.scrollLeft),y=scrollY;
+    const active=document.activeElement,index=targets().indexOf(active);
+    render(active?.tagName==='SELECT'&&filters.contains(active));
+    scrolls().forEach((x,i)=>{x.scrollLeft=positions[i]||0});
+    if(index>=0&&!active.isConnected)targets()[index]?.focus({preventScroll:true});
+    scrollTo({top:y,behavior:'instant'});
+  }
+  function render(keepFilters=false){
+    if(!current()||!loaded)return;
+    view=[tab,book,days,person,chapter,version].join('|');tableCount=0;
     const cs=catalog.filter(c=>!book||c.book===book);
     const windowData=activityWindow(events,notes,archive,book,days,loaded);
     const {rows:all,feedback,history}=windowData;
@@ -171,17 +239,20 @@ function dashboard({auth,authSDK,db},user,session){
     }
     const who=uid=>button(users.get(uid)?.name||'Reader',()=>go('Readers',uid),'report-link');
     const change=()=>go(tab);
-    filters.replaceChildren(select('Book',[['','All books'],...names],book,v=>{book=v;change()}),
+    if(!keepFilters)filters.replaceChildren(select('Book',[['','All books'],...names],book,v=>{book=v;change()}),
       select('Activity window',[...[7,30,60,90].map(d=>[d,'Last '+d+' days']),['all','All time']],days,v=>{
         days=v==='all'?v:Number(v);
         version='';
-        if(days==='all'&&!loadedAll)load();
-        else render();
+        if(days==='all'&&!stops.has('readerDaily')){
+          loaded=0;
+          body.replaceChildren();
+          watchActivity();
+        }else render();
       }));
     nav.replaceChildren(...['Overview','Chapters','Readers','Audiobook','Feedback'].map(name=>{
       const b=button(name,()=>go(name));b.setAttribute('aria-pressed',name===tab);return b;
     }));
-    status.textContent='Updated '+when(loaded)+' CT · Admin excluded · Saved places show the latest state across all dates.';
+    showStatus();
     body.replaceChildren();
     if(history.length){
       const detail=all.length?'Detailed activity starts '+when(all[0].at)+' CT.':'Only archived totals remain for this selection.';
@@ -310,7 +381,7 @@ function dashboard({auth,authSDK,db},user,session){
       const scope=e=>!chapter||id(e)===chapter;
       const rev=e=>e.revision||'Older notes';
       const versions=new Set([...all,...feedback].filter(scope).map(rev));
-      filters.append(select('Chapter',[['','All chapters'],...cs.map(c=>[id(c),book?c.title:label(c)])],chapter,v=>go('Feedback','',v)),
+      if(!keepFilters)filters.append(select('Chapter',[['','All chapters'],...cs.map(c=>[id(c),book?c.title:label(c)])],chapter,v=>go('Feedback','',v)),
         select('Revision',[['','All revisions'],...Array.from(versions,v=>[v,v])],version,v=>{version=v;render()}));
       const matches=e=>scope(e)&&(!version||rev(e)===version);
       const filtered=feedback.filter(matches);
@@ -329,5 +400,5 @@ function dashboard({auth,authSDK,db},user,session){
     }
     body.append(small('Active = at least 30 seconds. Text time is estimated while focused and pauses after 90 seconds idle. Background audio counts. Tracking begins after the new rules are enabled.'));
   }
-  load();
+  start();
 }
