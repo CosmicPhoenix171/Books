@@ -8,13 +8,26 @@ const config = {
   appId: '1:863206331351:web:c7efc55bc179a1b97a7192'
 };
 let connection;
-// A username login is a Firebase guest account kept in this browser. The
-// "(guest)" suffix is enforced by the database rules, so a typed name can
-// never pass for a Google reader or the author.
+// A username login is a Firebase guest account kept in this browser. Its
+// notes, progress and activity use the same records as a Google reader.
 const NAME=/^[A-Za-z0-9_-]{2,24}$/;
 let chosenName='';
 export const isGuest=user=>!!user?.isAnonymous;
 export const isReader=user=>isGuest(user) || !!user?.providerData.some(p=>p.providerId==='google.com');
+// Adding Google keeps the same account ID, so nothing has to be moved.
+export async function addGoogle({auth,authSDK}) {
+  const provider=new authSDK.GoogleAuthProvider();
+  try {
+    await authSDK.linkWithPopup(auth.currentUser,provider);
+    return true;
+  } catch (error) {
+    if (error.code!=='auth/credential-already-in-use') throw error;
+    const credential=authSDK.GoogleAuthProvider.credentialFromError(error);
+    if (!credential || !confirm('This Google account already has its own saved place and notes. Switch to it? The notes and place from this username will not come with you.')) return false;
+    await authSDK.signInWithCredential(auth,credential);
+    return true;
+  }
+}
 export async function signInWithUsername({auth,authSDK},value) {
   const name=value.trim();
   if (!NAME.test(name)) throw Object.assign(new Error('Invalid username'),{code:'invalid-username'});
@@ -76,7 +89,7 @@ function watchAccount(api) {
       const {claims}=token;
       const provider=token.signInProvider || claims.firebase?.sign_in_provider;
       const guest=provider==='anonymous';
-      const handle=guest ? (user.displayName || chosenName || 'Reader')+' (guest)' : claims.email?.split('@')[0];
+      const handle=guest ? user.displayName || chosenName || 'Reader' : claims.email?.split('@')[0];
       if (!current(s) || !handle || !(guest || claims.email_verified && provider==='google.com'))return;
       // Before the new rules are published this path is inaccessible. Use
       // the existing reader until permission is available, then switch once.
@@ -166,6 +179,13 @@ function watchAccess(api) {
       const guest=provider==='anonymous';
       if (!guest && (!token.claims.email_verified || provider!=='google.com'))
         return notify(user);
+      // The rules accept this claim from the author's verified email only.
+      // Every other rule then checks the saved account ID.
+      if (!guest && document.getElementById('reportsGate')) {
+        const claim=db.child(root,'readerAdmin');
+        await db.get(claim).then(saved=>{if(saved.val()!==user.uid)throw 0}).catch(()=>db.set(claim,user.uid)).catch(()=>{});
+        if (!current()) return;
+      }
       // Each account has its own rule-gated probe, including on direct visits.
       const features=await db.get(db.child(root,'readerPermissions/features')).then(()=>true,()=>false);
       if (!current()) return;

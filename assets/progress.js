@@ -1,5 +1,5 @@
 import {open,loadNotes} from './shared-notes.js?v=7';
-import {isGuest,isReader,signInWithUsername} from './reader-account.js?v=4';
+import {isGuest,isReader,signInWithUsername,addGoogle} from './reader-account.js?v=4';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
@@ -43,6 +43,7 @@ async function reviewPassage(owner){
   if(params.has('notes'))el('notesJump').click();
 }
 let stopProgressWatch=()=>{};
+const link=el('linkGoogle');
 const signinGate=el('signinGate'),opening=el('chapterOpening');
 let leaving=false,slowTimer,openingTimer;
 window.addEventListener('pagehide',()=>{leaving=true},{capture:true});
@@ -56,6 +57,7 @@ function readingState(state,user){
   login.hidden=pending;
   login.disabled=pending;
   login.textContent=pending?'':user?'Sign out':'Sign in with Google';
+  link.hidden=pending||!isGuest(user);
   if(!pending){clearTimeout(slowTimer);clearTimeout(openingTimer)}
 }
 function unavailable(){
@@ -175,12 +177,22 @@ open().then(api=>{
   login.onclick=async()=>{
     try{
       if(auth.currentUser){
-        if(isGuest(auth.currentUser) && !confirm('Sign out? A username has no password, so you cannot get back to this saved place or these notes after signing out.'))return;
+        if(isGuest(auth.currentUser) && !confirm('Sign out? You cannot get back to this saved place or these notes. To keep them, press Cancel, then Add Google.'))return;
         saveView();save();await authSDK.signOut(auth)}
       else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
   };
   el('googleGate').onclick=login.onclick;
+  link.onclick=async()=>{
+    const user=auth.currentUser;
+    if(!isGuest(user))return;
+    saveView();save();
+    link.disabled=true;
+    try{
+      if(await addGoogle(api) && auth.currentUser===user){link.hidden=true;status.textContent='Google added. Your notes and place are kept.'}
+    }catch(e){if(!['auth/popup-closed-by-user','auth/cancelled-popup-request'].includes(e.code))status.textContent='Could not add Google. Please try again.'}
+    finally{link.disabled=false}
+  };
   nameForm.onsubmit=async event=>{
     event.preventDefault();
     if(auth.currentUser)return;

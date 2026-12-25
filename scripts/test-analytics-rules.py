@@ -23,6 +23,10 @@ def call(uid,path,body=None,method='GET',allow=True):
 rules=json.loads(Path('firebase/book-notes.rules.json').read_text().replace('__ADMIN_EMAIL__','author@example.org'))
 call('owner','.settings/rules',rules,'PUT')
 call('owner','',{},'PUT')
+for u in [None,'alex','unverified','password','guest1']: call(u,'readerAdmin',u,'PUT',False)
+call('author','readerAdmin','alex','PUT',False)
+call('author','readerActivity',allow=False)
+call('author','readerAdmin','author','PUT')
 event=dict(uid='alex',book='atherien',chapter=3,mode='text',revision='a'*16,ms=5000,at={'.sv':'timestamp'},
            session='s'*20,total=124,to=10,**{'from':1,'next':True})
 for u in [None,'alex','unverified','password','author']:
@@ -63,10 +67,10 @@ call('owner','readerTestAccounts/tester',True,'PUT')
 call('alex','readerTestAccounts',allow=False)
 call('author','readerTestAccounts')
 call('tester','readerActivity/'+'t'*20,{**event,'uid':'tester'},'PUT',False)
-name='Nova_7 (guest)'
-safe=name.replace(' ','%20')
+name='Nova_7'
+safe=name
 def claim(uid,key,handle,allow): call(uid,'',{'readerProgressKeys/'+uid:key,'readerProgress/'+key:dict(handle=handle,ownerUid=uid)},'PATCH',allow)
-for bad in ['alex','author','Nova_7','a (guest)','bad name (guest)']: claim('guest1',bad,bad,False)
+for bad in ['a','bad name','x@y','A'*25]: claim('guest1',bad,bad,False)
 claim('guest1',name,name,True)
 claim('guest2',name,name,False)
 claim('guest2',name+'~2',name,True)

@@ -1,13 +1,15 @@
 # Reading studio permissions
 
-Use a private copy of the Realtime Database rules with every occurrence of `__ADMIN_EMAIL__` replaced with the verified Google admin email. Keep that copy outside this repository. Back up the database and check for any additional application rules before publishing.
+Use a private copy of the Realtime Database rules. Replace `__ADMIN_EMAIL__` with the verified Google admin email. It appears once, in `readerAdmin`. After publishing, sign in and open Analytics once: the site saves the author's account ID there and every other rule checks that ID. Until then nobody has admin access. Keep that copy outside this repository. Back up the database and check for any additional application rules before publishing.
 
 ## Username login
 
 1. In the Firebase console open Authentication, then Sign-in method, and enable **Anonymous**.
 2. Publish the whole private rules file from this folder.
 
-A reader types a username and gets a Firebase guest account kept in that browser. There is no password, so the login cannot move to another device and is lost after signing out or clearing browser data. Two people can pick the same name; the second record gets a suffix such as `~2`. The rules store every such name with ` (guest)` at the end, so it can never match a Google handle or the author. Guests can read and change only their own notes and progress. Until Anonymous is enabled the form asks the reader to use Google.
+A reader types a username and gets a Firebase guest account kept in that browser. Usernames and Google logins use the same records and permissions for notes, progress and activity, and look the same in Analytics. A name already in use gets a suffix such as `~2`. Typed names are not verified, so a familiar name is not proof of who it is.
+
+There is no password, so a username login cannot move to another device and is lost after signing out or clearing browser data. **Add Google** links a Google account to the same account ID, which keeps the username, notes, place and activity. If that Google account has already been used here, the reader can switch to it, but the two records are not merged. Until Anonymous is enabled the form asks the reader to use Google.
 
 Enabling Anonymous applies to the entire Firebase project. The separate BLACKWELL site uses the same project, including Firestore. Any rule there that only checks for a signed-in user will also accept guests, so check for that first.
 
