@@ -1,4 +1,5 @@
-import {open,loadNotes} from './shared-notes.js?v=6';
+import {open,loadNotes} from './shared-notes.js?v=7';
+import {isGuest,isReader,signInWithUsername,addGoogle} from './reader-account.js?v=4';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
@@ -42,6 +43,7 @@ async function reviewPassage(owner){
   if(params.has('notes'))el('notesJump').click();
 }
 let stopProgressWatch=()=>{};
+const link=el('linkGoogle');
 const signinGate=el('signinGate'),opening=el('chapterOpening');
 let leaving=false,slowTimer,openingTimer;
 window.addEventListener('pagehide',()=>{leaving=true},{capture:true});
@@ -55,6 +57,7 @@ function readingState(state,user){
   login.hidden=pending;
   login.disabled=pending;
   login.textContent=pending?'':user?'Sign out':'Sign in with Google';
+  link.hidden=pending||!isGuest(user);
   if(!pending){clearTimeout(slowTimer);clearTimeout(openingTimer)}
 }
 function unavailable(){
@@ -159,14 +162,46 @@ function showSaved(state){
   resume.textContent=bookmark?'Go to bookmark':otherPlace?otherPlace.label:saved?.kind==='audio'?'Resume audio':'Go to saved place';
 }
 login.disabled=true;
+const nameForm=el('usernameLogin'),nameInput=el('usernameInput'),nameStatus=el('usernameStatus');
+function loginError(code){
+  if(code==='invalid-username')return 'Use 2 to 24 letters, numbers, dashes or underscores.';
+  if(['auth/operation-not-allowed','auth/admin-restricted-operation','auth/configuration-not-found'].includes(code))
+    return 'Username login is not switched on yet. Please use Google for now.';
+  if(code==='auth/network-request-failed')return 'No connection. Please try again.';
+  if(code==='auth/too-many-requests')return 'Too many tries. Please wait a little and try again.';
+  return 'Could not log in. Please try again.';
+}
 open().then(api=>{
   const {auth,db:database,authSDK}=api;
   db=database;
   login.onclick=async()=>{
     try{
-      if(auth.currentUser){saveView();save();await authSDK.signOut(auth)}
+      if(auth.currentUser){
+        if(isGuest(auth.currentUser) && !confirm('Sign out? You cannot get back to this saved place or these notes. To keep them, press Cancel, then Add Google.'))return;
+        saveView();save();await authSDK.signOut(auth)}
       else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
+  };
+  el('googleGate').onclick=login.onclick;
+  link.onclick=async()=>{
+    const user=auth.currentUser;
+    if(!isGuest(user))return;
+    saveView();save();
+    link.disabled=true;
+    try{
+      if(await addGoogle(api) && auth.currentUser===user){link.hidden=true;status.textContent='Google added. Your notes and place are kept.'}
+    }catch(e){if(!['auth/popup-closed-by-user','auth/cancelled-popup-request'].includes(e.code))status.textContent='Could not add Google. Please try again.'}
+    finally{link.disabled=false}
+  };
+  nameForm.onsubmit=async event=>{
+    event.preventDefault();
+    if(auth.currentUser)return;
+    const submit=nameForm.querySelector('button');
+    submit.disabled=true;
+    nameStatus.textContent='Logging in…';
+    try{await signInWithUsername(api,nameInput.value);nameStatus.textContent=''}
+    catch(e){nameStatus.textContent=loginError(e.code);nameInput.focus()}
+    finally{submit.disabled=false}
   };
   let generation=0,studioUser=null;
   api.onAccess(async access=>{
@@ -183,10 +218,9 @@ open().then(api=>{
     delete root.dataset.analyticsEnabled;
     root.toggleAttribute('data-admin',admin);
     el('reviewStatus').hidden=true;
-    // A restored Firebase Google session is enough for ordinary chapters.
+    // A restored Google or username session is enough for ordinary chapters.
     // Analytics and review links still wait for their database permissions.
-    const google=user?.providerData.some(p=>p.providerId==='google.com');
-    const allowed=google && (!review || admin);
+    const allowed=isReader(user) && (!review || admin);
     const nextUser=allowed?user:null;
     if(studioUser!==nextUser){
       studioUser=nextUser;

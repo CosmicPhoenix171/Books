@@ -20,6 +20,7 @@ body.inner-page .site-main{max-width:1240px;padding-top:30px}
 #reports .report-tabs button{background:none;padding:12px 0;border:0;border-radius:0;border-bottom:3px solid transparent;color:var(--muted)}
 #reports .report-tabs button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
 .report-status{margin:12px 0 18px}
+.report-status.is-live::before{content:'';display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#3fbf7f}
 .report-body,.report-grid,.report-split{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .report-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .report-split{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}

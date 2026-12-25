@@ -12,6 +12,12 @@ body.auth-required .layout{display:none}
 .signin-gate h1{font-size:clamp(32px,5vw,48px)}
 .signin-gate p{color:var(--muted)}
 .signin-gate[hidden]{display:none}
+.username-login{max-width:400px;margin:22px auto;text-align:left}
+.username-login label{font-size:14px}
+.username-login div{display:flex;gap:8px;margin-top:6px}
+.username-login input[type=text]{flex:1;min-width:0;font-size:16px;color:inherit;background:var(--panel2)}
+.username-login p{font-size:13px;margin:8px 0 0}
+.signin-gate .signin-privacy{font-size:13px;margin-top:22px}
 .main{min-width:0;padding:30px clamp(20px,4vw,64px) 88px}.side{border-left:1px solid var(--edge);background:var(--panel);padding:18px;position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto}
 h1{font:700 clamp(37px,5vw,60px)/1.05 Georgia,serif;letter-spacing:-.035em;margin:8px 0 5px}h2{font:700 21px Georgia,serif;margin:0 0 6px}.subtitle{color:var(--muted);font-size:14px}.intro{padding-bottom:20px;border-bottom:1px solid var(--edge);margin-bottom:22px}
 .toolbar{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.btn{background:var(--panel2);border:1px solid var(--edge);border-radius:8px;padding:9px 12px;font-weight:650}.btn:hover{border-color:var(--accent)}.primary{background:var(--accent);color:#1b1711;border-color:var(--accent)}.small{font-size:12px;padding:7px 9px}
@@ -77,3 +83,4 @@ button:focus-visible,select:focus-visible,textarea:focus-visible,.sentence:focus
 #publicNotes .note{background:var(--panel2);overflow-wrap:anywhere}
 #publicNotes blockquote{margin:0 0 12px;border-left:2px solid var(--accent);padding-left:10px;color:var(--muted);font-size:13px}
 #publicNotes .comment+.comment{margin-top:12px;border-top:1px solid var(--edge);padding-top:12px}
+@media(max-width:600px){.top .account-tools{flex-wrap:wrap}.top .account-tools .reader-settings summary{white-space:nowrap}.top .account-tools #syncStatus:not(:empty){flex-basis:100%}}
