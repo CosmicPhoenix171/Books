@@ -1,9 +1,46 @@
-import {open,loadNotes} from './shared-notes.js?v=5';
+import {open,loadNotes} from './shared-notes.js?v=6';
 const el = id => document.getElementById(id);
 const login = el('googleLogin'), resume = el('resumeLatest'), status = el('syncStatus');
 const {book,chapter} = el('chapter').dataset;
 let account, db, ref, saved, last, dirty = false, ready = false;
-let lastChapter, stopKey=()=>{};
+let otherPlace=null;
+let features=false, stopKey=()=>{}, stopActivity=()=>{};
+const params=new URLSearchParams(location.hash.slice(1));
+const review=params.has('review');
+const root=el('chapter');
+const linesReady=new Promise(resolve=>{
+  if(root.querySelector('.sentence'))resolve();
+  else document.addEventListener('studio-ready',resolve,{once:true});
+});
+const content=linesReady.then(async()=>{
+  const lines=[...root.querySelectorAll('.sentence')].map(x=>x.textContent.trim());
+  root.dataset.contentId=await fingerprint(lines.join('\n'));
+  return lines;
+});
+async function fingerprint(value){
+  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value));
+  return Array.from(new Uint8Array(bytes).slice(0,8),x=>x.toString(16).padStart(2,'0')).join('');
+}
+async function reviewPassage(owner){
+  const lines=await content;
+  let index=Number(params.get('review'));
+  const excerpt=params.get('line');
+  if(excerpt && await fingerprint(lines[index]?.slice(0,1500)||'')!==excerpt){
+    const ids=await Promise.all(lines.map(x=>fingerprint(x.slice(0,1500))));
+    if(ids[index]!==excerpt)index=ids.indexOf(excerpt)===ids.lastIndexOf(excerpt)?ids.indexOf(excerpt):-1;
+  }else if(!excerpt && params.get('v')!==root.dataset.contentId)index=-1;
+  if(owner!==account)return;
+  const target=root.querySelectorAll('.sentence')[index];
+  const msg=el('reviewStatus');
+  msg.hidden=false;
+  msg.textContent=target?'Review mode · Your saved place will not change.':'Review mode · The passage changed or could not be matched.';
+  if(target){
+    target.focus({preventScroll:true});
+    target.scrollIntoView({block:'center'});
+    target.style.outline='2px solid currentColor';
+  }
+  if(params.has('notes'))el('notesJump').click();
+}
 let stopProgressWatch=()=>{};
 document.body.classList.add('auth-required');
 const signinGate=el('signinGate');
@@ -13,14 +50,14 @@ function setReadingAccess(allowed){
 }
 const progressTime=p=>Number(p?.updatedAt)||0;
 function save(){
-  const p = window.readerPosition?.snapshot();
+  const p = window.readerPosition?.snapshot(!features);
   if (!ready || !dirty || !p) return;
   dirty=false;
   const key=JSON.stringify(p);
   if (key===last) return;
   const owner=account;
   last=key;
-  db.update(ref, {['chapters/'+chapter]:{...p,url:location.pathname},latest:chapter}).then(()=>{
+  db.update(ref, {['chapters/'+chapter]:{...p,url:location.pathname,...(features?{kind:'audio'}:{})},latest:chapter}).then(()=>{
     if(owner===account)status.textContent='Progress saved.';
   }).catch(()=>{
     if(owner===account){last=null;dirty=true;status.textContent='Sync failed. Check your connection or Firebase permissions.'}
@@ -66,16 +103,32 @@ audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused){viewPending=fa
 audio.addEventListener('pause',save);
 setInterval(()=>{if(ready && window.readerPosition?.narrating())dirty=true;save()},5000);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){saveView();save()}});
-document.addEventListener('reader-progress-changed',()=>{if(ready){viewPending=false;dirty=true;save()}});
+document.addEventListener('reader-progress-changed',()=>{
+  if(!ready)return;
+  viewPending=false;
+  if(!features){dirty=true;save();return}
+  const pos=window.readerPosition.bookmark(),owner=account;
+  if(pos)db.set(db.child(ref,'bookmarks/'+chapter),{...pos,updatedAt:db.serverTimestamp()})
+    .catch(()=>{if(owner===account)status.textContent='Bookmark saved on this device only.'});
+});
 resume.onclick=()=>{
-  if(!saved){window.resumeLatest?.();return}
-  if(!saved)return;
-  if(lastChapter!==chapter){
-    const to=sessionStorage.getItem('readerResumeUrl:'+book+':'+lastChapter);
-    if(to && new URL(to,location.origin).origin===location.origin){location.href=to;return}
-  }
-  if(window.readerPosition?.restore(saved)){dirty=false;last=JSON.stringify(saved);status.textContent='Saved place restored.'}
+  if(!ready)return;
+  if(window.readerPosition.bookmark())el('restore').click();
+  else if(otherPlace)location.assign(otherPlace.url);
+  else if(saved)window.readerPosition.restore(saved);
 };
+function showSaved(state){
+  otherPlace=null;
+  const newest=Object.entries(state?.bookmarks||{}).filter(([,p])=>p).sort((a,b)=>progressTime(b[1])-progressTime(a[1]))[0];
+  const number=newest?.[0]||String(state?.latest||chapter);
+  if(number!==chapter && (newest||state?.chapters?.[number])){
+    const link=Array.from(el('bookRoutes').content.querySelectorAll('a')).find(a=>a.dataset.number===number);
+    if(link)otherPlace={url:link.getAttribute('href')+(newest?'#bookmark':''),label:(newest?'Bookmark':'Resume')+' · Ch. '+number};
+  }
+  const bookmark=window.readerPosition.bookmark();
+  resume.hidden=!bookmark&&!saved&&!otherPlace;
+  resume.textContent=bookmark?'Go to bookmark':otherPlace?otherPlace.label:saved?.kind==='audio'?'Resume audio':'Go to saved place';
+}
 login.disabled=true;
 open().then(api=>{
   const {auth,db:database,authSDK}=api;
@@ -83,68 +136,69 @@ open().then(api=>{
   login.disabled=false;
   login.onclick=async()=>{
     try{
-      if(account){saveView();save();await authSDK.signOut(auth)}
+      if(auth.currentUser){saveView();save();await authSDK.signOut(auth)}
       else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
   };
-  authSDK.onAuthStateChanged(auth,async user=>{
-    stopKey();
-    stopProgressWatch();
-    stopProgressWatch=()=>{};
-    account=user?.providerData.some(p=>p.providerId==='google.com')?user:null;
-    ready=false;dirty=false;last=null;saved=null;
+  let generation=0;
+  api.onAccess(async access=>{
+    const {user,admin,checking}=access;
+    if(checking && user===account)return;
+    if(!checking && account && user===account && features===access.features && admin===root.hasAttribute('data-admin'))return;
+    const id=++generation;
+    stopActivity();stopKey();stopProgressWatch();
+    otherPlace=null;
+    stopKey=stopActivity=stopProgressWatch=()=>{};
+    account=null;ready=dirty=false;last=saved=ref=null;
     clearTimeout(viewTimer);
     viewPending=false;manualUntil=0;
     resume.hidden=true;
-    loadNotes(api,account);
-    login.textContent=account?'Sign out':'Sign in with Google';
-    setReadingAccess(Boolean(account));
-    if(!account){status.textContent='';return}
-    const owner=account;
+    delete root.dataset.analyticsEnabled;
+    root.toggleAttribute('data-admin',admin);
+    el('reviewStatus').hidden=true;
+    const allowed=!checking && user?.providerData.some(p=>p.providerId==='google.com') && (!review||admin);
+    window.readerPosition.account(allowed?user.uid:null);
+    setReadingAccess(!!allowed);
+    login.textContent=user?'Sign out':'Sign in with Google';
+    loadNotes(api,allowed?user:null);
+    status.textContent=checking?'Checking account…':review&&!allowed?'Admin access required.':'';
+    if(!allowed)return;
+    account=user;
+    features=access.features;
+    if(features)root.dataset.analyticsEnabled='1';
+    if(review){reviewPassage(user);return}
+    if(features&&!admin)content.then(()=>import('./reader-activity.js?v=1')).then(module=>{
+      if(id===generation)stopActivity=module.track(api,user);
+    }).catch(()=>{ /* Progress and notes still work when measurements are unavailable. */ });
     status.textContent='Loading saved progress…';
-    stopKey=api.onProgressKey(user,async key=>{
+    await linesReady;
+    if(id!==generation)return;
+    stopKey=api.onProgressKey(user,key=>{
       stopProgressWatch();
       ready=false;
-      const target=db.ref(db.getDatabase(auth.app),'readerProgress/'+key+'/'+book);
-      ref=target;
-      try{
-        const snapshot=await db.get(ref);
-        if(owner!==account || target!==ref)return;
+      const target=ref=db.ref(db.getDatabase(auth.app),'readerProgress/'+key+'/'+book);
+      const current=()=>id===generation && target===ref && auth.currentUser===user;
+      stopProgressWatch=db.onValue(target,snapshot=>{
+        if(!current())return;
         const state=snapshot.val();
-        lastChapter=String(state?.latest||chapter);
-        const remoteSaved=state?.chapters?.[chapter];
-        const localSaved=window.readerPosition?.snapshot();
-        const keepLocal=localSaved && progressTime(localSaved)>progressTime(remoteSaved);
-        saved=keepLocal?localSaved:remoteSaved;
-        const restoreCurrent=!keepLocal && Boolean(remoteSaved) && lastChapter===chapter;
-        resume.textContent='Go to bookmark';
-        if(!keepLocal && lastChapter!==chapter && state?.chapters?.[lastChapter]?.url){
-          const url=new URL(state.chapters[lastChapter].url,location.origin);
-          if(url.origin===location.origin && url.pathname.startsWith('/Books/')){
-            sessionStorage.setItem('readerResumeUrl:'+book+':'+lastChapter,url.pathname);
-            saved=state.chapters[lastChapter];resume.textContent='Go to bookmark';
-          }
-        }else resume.textContent='Go to bookmark';
-        if(restoreCurrent)window.readerPosition?.restore(remoteSaved);
-        if(saved)resume.hidden=false;
-        ready=true;
-        if(keepLocal){
-          dirty=true;
-          save();
+        const remote=state?.chapters?.[chapter];
+        const bookmark=state?.bookmarks?.[chapter];
+        const studio=window.readerPosition;
+        const local=studio.snapshot(!features);
+        if(bookmark && progressTime(bookmark)>=progressTime(studio.bookmark()))studio.setBookmark(bookmark);
+        const newer=progressTime(local)>progressTime(remote);
+        saved=newer?local:remote;
+        if(remote && !newer && (!ready||progressTime(remote)>progressTime(local)) && !studio.narrating()){
+          studio.restore(remote,!ready && String(state.latest)===chapter);
         }
-        stopProgressWatch=db.onValue(ref,liveSnapshot=>{
-          if(owner!==account || target!==ref)return;
-          const liveState=liveSnapshot.val();
-          const remote=liveState?.chapters?.[chapter];
-          const local=window.readerPosition?.snapshot();
-          if(!remote || !local || progressTime(remote)<=progressTime(local))return;
-          saved=remote;
-          lastChapter=String(liveState?.latest||chapter);
-          if(lastChapter===chapter)window.readerPosition?.restore(remote);
-          status.textContent='A newer saved place was synced.';
-        });
-        status.textContent=saved?'Signed in. Your saved place is available.':'Signed in. Progress sync is on.';
-      }catch{if(owner===account && ref===target)status.textContent='Signed in. Firebase denied or could not load saved progress.'}
+        showSaved(state);
+        if(!ready && location.hash==='#bookmark' && studio.bookmark())el('restore').click();
+        if(!ready){
+          ready=true;
+          status.textContent='Signed in. Progress sync is on.';
+          if(newer){dirty=true;save()}
+        }
+      },()=>{if(current()){ready=false;status.textContent='Could not sync saved progress.'}});
     });
   });
 }).catch(()=>{login.disabled=true;status.textContent='Google sign-in is unavailable.'});

@@ -25,6 +25,12 @@
             },
             "$other": {
               ".validate": false
+            },
+            "revision": {
+              ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{16}$/) && (!data.exists() || newData.val() === data.val())"
+            },
+            "passage": {
+              ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0 && newData.val() <= 1000000 && (!data.exists() || newData.val() === data.val())"
             }
           }
         }
@@ -67,6 +73,9 @@
               },
               "$other": {
                 ".validate": false
+              },
+              "kind": {
+                ".validate": "newData.val() === 'audio'"
               }
             }
           },
@@ -89,6 +98,23 @@
           },
           "$other": {
             ".validate": false
+          },
+          "bookmarks": {
+            "$chapter": {
+              ".validate": "newData.hasChildren(['index','excerpt','updatedAt'])",
+              "index": {
+                ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() <= 1000000"
+              },
+              "excerpt": {
+                ".validate": "newData.isString() && newData.val().length <= 1500"
+              },
+              "updatedAt": {
+                ".validate": "newData.val() === now || newData.val() === data.val() || (newData.isNumber() && newData.val() >= 0 && !root.child('readerProgress').child($key).exists())"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
           }
         }
       }
@@ -96,6 +122,14 @@
     "readerPermissions": {
       "admin": {
         ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'"
+      },
+      "analytics": {
+        "$uid": {
+          ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__' && auth.uid === $uid"
+        }
+      },
+      "features": {
+        ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true"
       }
     },
     "readersByName": {
@@ -120,6 +154,79 @@
         ".write": "!data.exists() && newData.isString() && ((auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.uid === $uid) || (auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'))",
         ".validate": "newData.val() !== $uid && newData.val().matches(/^[^.#$\\[\\]\\/]+$/) && newData.parent().parent().child('readerProgress').child(newData.val()).child('ownerUid').val() === $uid"
       }
+    },
+    "readerDaily": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'",
+      "$date": {
+        "$book": {
+          ".write": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__' && !data.exists() && newData.exists() && $date.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/) && $book.matches(/^[a-z0-9-]{1,80}$/)",
+          ".validate": "newData.hasChildren(['text','audio','active'])",
+          "text": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+          },
+          "audio": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+          },
+          "active": {
+            ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      }
+    },
+    "readerActivity": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'",
+      ".indexOn": [
+        "at"
+      ],
+      "$event": {
+        ".write": "(auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email !== '__ADMIN_EMAIL__' && root.child('readerTestAccounts').child(auth.uid).val() !== true && !data.exists() && newData.exists() && newData.child('uid').val() === auth.uid && $event.matches(/^[-_a-zA-Z0-9]{20}$/)) || (auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__' && !newData.exists() && data.child('at').isNumber() && data.child('at').val() < now - 7776000000)",
+        ".validate": "newData.hasChildren(['uid', 'book', 'chapter', 'revision', 'mode', 'at', 'ms', 'to', 'total', 'session', 'from', 'next']) && newData.child('from').val() <= newData.child('to').val() && newData.child('to').val() <= newData.child('total').val() && ((newData.child('mode').val() === 'audio' && newData.child('to').val() - newData.child('from').val() <= newData.child('ms').val() * 2 + 500) || (newData.child('mode').val() !== 'audio' && newData.child('total').val() <= 1000000 && newData.child('from').val() > 0)) && ((newData.child('ms').val() > 0 && (newData.child('mode').val() === 'text' || newData.child('mode').val() === 'audio')) || (newData.child('ms').val() === 0 && (newData.child('mode').val() === 'finished' || newData.child('mode').val() === 'bookmark')))",
+        "uid": {
+          ".validate": "newData.isString()"
+        },
+        "book": {
+          ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9-]{1,80}$/)"
+        },
+        "chapter": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0 && newData.val() <= 1000000"
+        },
+        "revision": {
+          ".validate": "newData.isString() && newData.val().matches(/^[a-f0-9]{16}$/)"
+        },
+        "mode": {
+          ".validate": "newData.isString()"
+        },
+        "at": {
+          ".validate": "newData.val() === now"
+        },
+        "ms": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0 && newData.val() <= 60000"
+        },
+        "to": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+        },
+        "total": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0 && newData.val() > 0 && newData.val() <= 86400000"
+        },
+        "session": {
+          ".validate": "newData.isString() && newData.val().matches(/^[-_a-zA-Z0-9]{20}$/)"
+        },
+        "from": {
+          ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() % 1 === 0"
+        },
+        "next": {
+          ".validate": "newData.isBoolean()"
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "readerTestAccounts": {
+      ".read": "auth != null && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email === '__ADMIN_EMAIL__'"
     }
   }
 }

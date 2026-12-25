@@ -10,11 +10,12 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/assets/brand.svg' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=recorded1">
 <script>try{const t=localStorage.getItem('sv:theme');if(['cosmic','night','paper'].includes(t))document.documentElement.dataset.theme=t}catch(e){}</script>
+{% if page.analytics %}<meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="{{ '/assets/analytics.css' | relative_url }}?v=1">{% endif %}
 </head>
 <body class="{% if page.url == '/' %}home-page{% elsif page.layout == 'chapter' %}reading-page{% else %}inner-page{% endif %}">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="top universal-top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a><span>/ Stories</span></div>
-<nav aria-label="Main navigation" style="display:flex;gap:14px;flex-wrap:wrap"><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Library</a><a href="{{ '/table-of-contents/' | relative_url }}"{% if page.url == '/table-of-contents/' %} aria-current="page"{% endif %}>Contents</a><a href="https://cosmicphoenix171.github.io/StellarVail/">Music ↗</a></nav>
+<nav aria-label="Main navigation" style="display:flex;gap:14px;flex-wrap:wrap"><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Library</a><a href="{{ '/table-of-contents/' | relative_url }}"{% if page.url == '/table-of-contents/' %} aria-current="page"{% endif %}>Contents</a><a id="adminAnalytics" href="{{ '/analytics/' | relative_url }}" hidden style="display:none"{% if page.url == '/analytics/' %} aria-current="page"{% endif %}>Analytics</a><a href="https://cosmicphoenix171.github.io/StellarVail/">Music ↗</a></nav>
 <div class="account-tools"><button class="theme-button" id="theme-toggle" type="button" aria-label="Change color theme" title="Change color theme"><span id="theme-name">Cosmic</span></button></div></header>
 <main id="main-content" class="site-main" tabindex="-1">{{ content }}</main>
 <footer class="site-footer"><div><a class="footer-brand" href="{{ '/' | relative_url }}">STELLAR VAIL / STORIES</a><p>Journey through worlds.</p></div><div class="footer-links"><a href="{{ '/table-of-contents/' | relative_url }}">Table of contents</a><a href="https://cosmicphoenix171.github.io/StellarVail/">Journey through sound ↗</a><small>© {{ site.time | date: '%Y' }} Stellar Vail</small></div></footer>
@@ -30,7 +31,7 @@
 })();
 </script>
 <script type="module">
-import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=2";
+import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=3";
 openAccount().catch(()=>{}); // Public pages still work when sign-in is unavailable.
 </script>
 </body>

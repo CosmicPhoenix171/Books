@@ -1,5 +1,4 @@
-import {watchReaders} from "./reader-positions.js?v=3";
-import {openAccount} from './reader-account.js?v=2';
+import {openAccount} from './reader-account.js?v=3';
 const chapter = document.getElementById('chapter');
 const button = document.getElementById('publishNote');
 const draft = document.getElementById('noteText');
@@ -106,7 +105,7 @@ function render(notes) {
 }
 function reset() {
   session?.stopNotes?.();
-  session?.stopReaders?.();
+
   session = null;
   retry.onclick = null;
   button.disabled = true;
@@ -138,9 +137,18 @@ export async function loadNotes(api,user) {
     const role = db.ref(db.getDatabase(auth.app),'readerPermissions/admin');
     const admin = await db.get(role).then(()=>true,()=>false);
     if (!current()) return;
-    if (admin) ctx.stopReaders = watchReaders(api,user,labels => {
-      if (current()) {ctx.labels = labels; updateLabels()}
-    });
+    // Resolve only the people who actually commented in this chapter.
+    async function label(uid) {
+      if (!admin || uid===user.uid || ctx.labels.has(uid) || !/^[\w-]+$/.test(uid)) return;
+      ctx.labels.set(uid,'Reader · '+uid.slice(-6));
+      try {
+        const root=db.ref(db.getDatabase(auth.app));
+        const key=(await db.get(db.child(root,'readerProgressKeys/'+uid))).val();
+        if (!current()) return;
+        const handle=(await db.get(db.child(root,'readerProgress/'+(key||uid)+'/handle'))).val();
+        if (current() && handle) {ctx.labels.set(uid,handle+(key?.match(/~\d+$/)?.[0]||''));updateLabels()}
+      } catch { /* Keep the short account label if the handle is unavailable. */ }
+    }
     const source = admin ? ref : db.query(ref,db.orderByChild('uid'),db.equalTo(user.uid));
     ctx.stopNotes = db.onValue(source,snapshot => {
       if (!current()) return;
@@ -150,6 +158,7 @@ export async function loadNotes(api,user) {
         if (typeof note?.text !== 'string' || typeof note.uid !== 'string' || (!admin && note.uid !== user.uid)) return;
         notes.push({id:child.key,uid:note.uid,text:note.text,excerpt:note.excerpt || '',created:note.created});
       });
+      for (const note of notes) label(note.uid);
       render(notes.sort((a,b)=>b.created-a.created));
       ctx.ready = true;
       button.disabled = !!ctx.posting;
@@ -169,7 +178,13 @@ button.onclick = async () => {
   selected = normalize(excerpt);
   button.disabled = ctx.posting = true;
   try {
-    await ctx.db.push(ctx.ref,{uid:ctx.user.uid,text,excerpt,created:ctx.db.serverTimestamp()});
+    const note={uid:ctx.user.uid,text,excerpt,created:ctx.db.serverTimestamp()};
+    if (chapter.dataset.analyticsEnabled && chapter.dataset.contentId) {
+      note.revision=chapter.dataset.contentId;
+      const line=chapter.querySelector('.active-note');
+      if (line && excerpt) note.passage=Number(line.dataset.i);
+    }
+    await ctx.db.push(ctx.ref,note);
     if (session !== ctx) return;
     if (draft.value.trim() === text) draft.value = '';
     status.textContent = 'Note saved.';

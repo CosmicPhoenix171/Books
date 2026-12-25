@@ -1,0 +1,20 @@
+---
+layout: default
+permalink: /analytics/
+title: Reader analytics
+analytics: true
+---
+<section id="reportsGate" aria-live="polite">
+  <h1>Restricted page</h1>
+  <p id="accessMessage">Checking access…</p>
+  <button id="accessLogin" type="button" hidden>Sign in with Google</button>
+  <a href="{{ '/' | relative_url }}">Back to library</a>
+</section>
+<template id="reportCatalog">
+{% assign catalog = site.pages | where: "layout", "chapter" | sort: "chapter_number" %}
+{% for item in catalog %}
+  <a data-book="{{ item.book | escape }}" data-name="{{ item.book_title | default: item.book | escape }}" data-chapter="{{ item.chapter_number | default: 1 }}" data-released="{{ item.released_at | escape }}" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+{% endfor %}
+</template>
+<section id="reports" hidden></section>
+<script type="module" src="{{ '/assets/analytics.js' | relative_url }}?v=1"></script>

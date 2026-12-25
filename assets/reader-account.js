@@ -12,7 +12,9 @@ async function connect() {
   const [appSDK,db,authSDK] = await Promise.all(['firebase-app.js','firebase-database.js','firebase-auth.js'].map(name => import(sdk + name)));
   const app = appSDK.initializeApp(config,'book-notes');
   const api = {db,auth:authSDK.getAuth(app),authSDK};
-  watchAccount(api);
+  // The reports page must never migrate or write reader records.
+  if (!document.getElementById('reportsGate')) watchAccount(api);
+  watchAccess(api);
   return api;
 }
 export function openAccount() {
@@ -86,7 +88,7 @@ function watchAccount(api) {
       }
       const admin=await db.get(db.child(root,'readerPermissions/admin')).then(()=>true,()=>false);
       if (!current(s)) return;
-      if (admin) await migrateKnown(api,user);
+      if (admin && !document.getElementById('chapter')) await migrateKnown(api,user);
       if (!current(s)) return;
       warning('indexStatus',false);
       s.done=true;
@@ -111,4 +113,53 @@ function watchAccount(api) {
   window.addEventListener('online',resume);
   window.addEventListener('pageshow',resume);
   document.addEventListener('visibilitychange',resume);
+}
+
+
+function watchAccess(api) {
+  const {db,auth,authSDK}=api;
+  const root=db.ref(db.getDatabase(auth.app));
+  const link=document.getElementById('adminAnalytics');
+  const listeners=new Set();
+  let state, epoch=0, cancel=()=>{};
+  function notify(user,admin=false,features=false,checking=false) {
+    state={user,admin,features,checking};
+    if (admin && document.body.classList.contains('home-page')) {
+      import('./reader-archive.js?v=1').then(module=>module.maintain(api,user))
+        .catch(error=>console.warn(error.code||error.name,'Daily analytics maintenance will retry on the next library visit.'));
+    }
+    if (link) {
+      link.hidden=!admin;
+      link.style.display=admin?'':'none';
+    }
+    for (const fn of listeners) fn(state);
+  }
+  api.onAccess=fn=>{
+    listeners.add(fn);
+    if (state) fn(state);
+    return ()=>listeners.delete(fn);
+  };
+  function check(user) {
+    const id=++epoch;
+    cancel();
+    notify(user,false,false,!!user);
+    if (!user) return;
+    const current=()=>epoch===id && auth.currentUser===user;
+    user.getIdTokenResult().then(async token=>{
+      if (!current()) return;
+      if (!token.claims.email_verified || (token.signInProvider || token.claims.firebase?.sign_in_provider)!=='google.com')
+        return notify(user);
+      // Each account has its own rule-gated probe, including on direct visits.
+      const features=await db.get(db.child(root,'readerPermissions/features')).then(()=>true,()=>false);
+      if (!current()) return;
+      if (!features) return notify(user);
+      cancel=db.onValue(db.child(root,'readerPermissions/analytics/'+user.uid),
+        ()=>{if(current())notify(user,true,true)},
+        ()=>{if(current())notify(user,false,true)});
+    }).catch(()=>{if(current())notify(user)});
+  }
+  authSDK.onIdTokenChanged(auth,check);
+  window.addEventListener('online',()=>check(auth.currentUser));
+  window.addEventListener('pagehide',()=>{epoch++;cancel();notify(null)});
+  window.addEventListener('pageshow',e=>{if(e.persisted)check(auth.currentUser)});
 }

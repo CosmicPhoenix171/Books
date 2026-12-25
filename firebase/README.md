@@ -8,8 +8,27 @@ The live book data is at `readerProgress/<handle>/<book>`. A handle uses the ver
 
 After publishing the rules, open the site as the admin to migrate records with verified handles. Unidentified records stay under their old keys until the owner returns. The updated site handles restored sessions and retries if a tab was opened before the rules were published. Tabs running an older site release need to reload.
 
-The rules freeze legacy writes. The client creates the destination and lookup together, checks the destination against the source, and only then removes the old progress entry and retired indexes. A mismatch leaves the source intact for review. The migration is safe to resume. Bookmarks and audio remain under `chapters`. Silent reading stays under `reading`.
+The rules freeze legacy writes. The client creates the destination and lookup together, checks the destination against the source, and only then removes the old progress entry and retired indexes. A mismatch leaves the source intact for review. The migration is safe to resume. Recordings use `chapters`, explicit line bookmarks use `bookmarks`, and silent reading stays under `reading`. Older combined records remain accessible as saved places.
 
 ## Notes
 
 Notes stay in `bookReaderNotes`. Only the original UID and the verified admin can read, edit or delete a note. Reader queries must use `orderByChild('uid')` with `equalTo(user.uid)`. The admin can see all reader positions. Each reader can change only their own saved progress.
+
+
+## Reader analytics
+
+Publish the whole private Realtime Database rules file. Keep the actual email out of the repository. Refresh open tabs after publishing. Until the features probe succeeds, existing notes and progress use the earlier format. The Analytics link appears only after the verified admin probe for this UID succeeds. The static HTML and JavaScript are public. Reports and identities are protected by database rules. Test access both directly and through navigation.
+
+Use a verified Google account in a chapter to create a sample. Move to a passage and leave it visible for several seconds, then bookmark a line. Open Analytics from the author account and refresh. The author's own activity is excluded. Optionally set `readerTestAccounts/<uid>` to boolean true via the private console before using a test account. The rules reject activity for that account and the dashboard excludes its saved places and comments. Existing archived totals are anonymous.
+
+The reader appends validated ranges to `readerActivity` with a server timestamp, UID, session, book, chapter, content ID, mode, next-chapter availability and elapsed milliseconds. Text ranges use one-based passage numbers. Audio ranges use recording milliseconds. Each visit to a chapter starts a session. A return after 30 idle minutes starts another. Time overlap within one account is counted once, with audio taking precedence. Browser observations are estimates and a client can misreport its own activity. Notes stay in the original notes system. No history is inferred from older positions.
+
+The catalog uses the chapter layout. Give future chapters a `released_at` front matter value in ISO 8601 with timezone. When a chapter was unavailable at the time of a start and its release is unknown, that reader stays pending. The first observed start in the selected period sets the seven-day window. Readers reaching the latest ending count as caught up.
+
+## Retention and checks
+
+The dashboard is read-only and loads up to 90 days of activity on demand. The verified admin's Library visit runs maintenance at most once per day per browser. Complete Chicago days older than 90 days are summarized under `readerDaily/<date>/<book>` with active reader count, reading and listening milliseconds. The daily write and removal of its raw events are atomic. Saved positions and notes are unaffected. Details can persist longer between visits.
+
+For unattended retention, run `node scripts/archive-reader-activity.mjs` daily on a trusted host with Node 22.12 or newer, firebase-admin installed, application default credentials for the project and BOOKS_DATABASE_URL set to the correct database URL. Never put service credentials in this repository or the browser. The normal admin visit works without that runner.
+
+Run `node scripts/test-reader-analytics.mjs` to test metrics and archiving. With a disposable local Realtime Database emulator on port 9123, run `python scripts/test-analytics-rules.py`. This resets only the local demo-books namespace and uses invented users.
