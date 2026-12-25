@@ -1,4 +1,4 @@
-import {openAccount} from './reader-account.js?v=4';
+import {openAccount,readerId,identify} from './reader-account.js?v=5';
 const chapter = document.getElementById('chapter');
 const button = document.getElementById('publishNote');
 const draft = document.getElementById('noteText');
@@ -29,7 +29,7 @@ document.addEventListener('chapter-note-selected',event => {
 function updateLabels() {
   for (const tag of list.querySelectorAll('[data-author]')) {
     const uid = tag.dataset.author;
-    tag.textContent = uid === session.user.uid ? 'You' : session.labels.get(uid) || 'Reader · '+uid.slice(-6);
+    tag.textContent = uid === session.id ? 'You' : session.labels.get(uid) || 'Reader · '+uid.slice(-6);
   }
 }
 function control(name,action) {
@@ -119,7 +119,7 @@ export async function loadNotes(api,user) {
   }
   reset();
   if (!user) {status.textContent = 'Sign in to view notes.';return}
-  const ctx = session = {...api,user,labels:new Map(),ready:false};
+  const ctx = session = {...api,user,id:readerId(user),labels:new Map(),ready:false};
   const {db,auth,ref} = api;
   const current = () => session === ctx && auth.currentUser === user;
   const failed = () => {
@@ -133,13 +133,15 @@ export async function loadNotes(api,user) {
   status.textContent = 'Loading notes…';
   retry.onclick = () => {if (current()) loadNotes(api,user)};
   try {
+    await identify(api,user);
+    if (!current()) return;
     // Only the verified admin may read this path, even when the path is empty.
     const role = db.ref(db.getDatabase(auth.app),'readerPermissions/admin');
     const admin = await db.get(role).then(()=>true,()=>false);
     if (!current()) return;
     // Resolve only the people who actually commented in this chapter.
     async function label(uid) {
-      if (!admin || uid===user.uid || ctx.labels.has(uid) || !/^[\w-]+$/.test(uid)) return;
+      if (!admin || uid===ctx.id || ctx.labels.has(uid) || !/^[\w-]+$/.test(uid)) return;
       ctx.labels.set(uid,'Reader · '+uid.slice(-6));
       try {
         const root=db.ref(db.getDatabase(auth.app));
@@ -149,13 +151,13 @@ export async function loadNotes(api,user) {
         if (current() && handle) {ctx.labels.set(uid,handle+(key?.match(/~\d+$/)?.[0]||''));updateLabels()}
       } catch { /* Keep the short account label if the handle is unavailable. */ }
     }
-    const source = admin ? ref : db.query(ref,db.orderByChild('uid'),db.equalTo(user.uid));
+    const source = admin ? ref : db.query(ref,db.orderByChild('uid'),db.equalTo(ctx.id));
     ctx.stopNotes = db.onValue(source,snapshot => {
       if (!current()) return;
       const notes = [];
       snapshot.forEach(child => {
         const note = child.val();
-        if (typeof note?.text !== 'string' || typeof note.uid !== 'string' || (!admin && note.uid !== user.uid)) return;
+        if (typeof note?.text !== 'string' || typeof note.uid !== 'string' || (!admin && note.uid !== ctx.id)) return;
         notes.push({id:child.key,uid:note.uid,text:note.text,excerpt:note.excerpt || '',created:note.created});
       });
       for (const note of notes) label(note.uid);
@@ -178,7 +180,7 @@ button.onclick = async () => {
   selected = normalize(excerpt);
   button.disabled = ctx.posting = true;
   try {
-    const note={uid:ctx.user.uid,text,excerpt,created:ctx.db.serverTimestamp()};
+    const note={uid:ctx.id,text,excerpt,created:ctx.db.serverTimestamp()};
     if (chapter.dataset.analyticsEnabled && chapter.dataset.contentId) {
       note.revision=chapter.dataset.contentId;
       const line=chapter.querySelector('.active-note');

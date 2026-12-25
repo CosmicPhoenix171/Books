@@ -8,32 +8,42 @@ const config = {
   appId: '1:863206331351:web:c7efc55bc179a1b97a7192'
 };
 let connection;
-// A username login is a Firebase guest account kept in this browser. Its
-// notes, progress and activity use the same records as a Google reader.
+// Each device gets its own Firebase guest account. The database links that
+// account to the typed name, so one name opens the same records everywhere.
 const NAME=/^[A-Za-z0-9_-]{2,24}$/;
 let chosenName='';
 export const isGuest=user=>!!user?.isAnonymous;
-export const isReader=user=>isGuest(user) || !!user?.providerData.some(p=>p.providerId==='google.com');
-// Adding Google keeps the same account ID, so nothing has to be moved.
-export async function addGoogle({auth,authSDK}) {
-  const provider=new authSDK.GoogleAuthProvider();
-  try {
-    await authSDK.linkWithPopup(auth.currentUser,provider);
-    return true;
-  } catch (error) {
-    if (error.code!=='auth/credential-already-in-use') throw error;
-    const credential=authSDK.GoogleAuthProvider.credentialFromError(error);
-    if (!credential || !confirm('This Google account already has its own saved place and notes. Switch to it? The notes and place from this username will not come with you.')) return false;
-    await authSDK.signInWithCredential(auth,credential);
-    return true;
+const guestName=user=>{
+  const name=user.displayName || chosenName;
+  return NAME.test(name) ? name : '';
+};
+// The ID stored with notes, progress and activity.
+export const readerId=user=>isGuest(user) ? 'name_'+guestName(user).toLowerCase() : user.uid;
+export const isReader=user=>isGuest(user) ? !!guestName(user) : !!user?.providerData.some(p=>p.providerId==='google.com');
+const linked=new WeakMap();
+// Resolves once the rules will accept this account for its reader ID.
+export function identify({auth,db},user) {
+  if (!isGuest(user)) return Promise.resolve(user.uid);
+  if (!linked.has(user)) {
+    const id=readerId(user);
+    const target=db.ref(db.getDatabase(auth.app),'usernameSessions/'+user.uid);
+    const job=db.get(target).then(async saved=>{
+      if (saved.val()!==id) await db.set(target,id);
+      return id;
+    });
+    linked.set(user,job);
+    job.catch(()=>linked.delete(user));
   }
+  return linked.get(user);
 }
 export async function signInWithUsername({auth,authSDK},value) {
   const name=value.trim();
   if (!NAME.test(name)) throw Object.assign(new Error('Invalid username'),{code:'invalid-username'});
   chosenName=name; // Available before Firebase announces the new session.
   const {user}=await authSDK.signInAnonymously(auth);
-  try {await authSDK.updateProfile(user,{displayName:name})} catch { /* The saved record also keeps the name. */ }
+  // The name must survive a reload, so a failure here fails the login.
+  try {await authSDK.updateProfile(user,{displayName:name})}
+  catch (error) {await authSDK.signOut(auth);throw error}
 }
 async function connect() {
   const [appSDK,db,authSDK] = await Promise.all(['firebase-app.js','firebase-database.js','firebase-auth.js'].map(name => import(sdk + name)));
@@ -89,15 +99,17 @@ function watchAccount(api) {
       const {claims}=token;
       const provider=token.signInProvider || claims.firebase?.sign_in_provider;
       const guest=provider==='anonymous';
-      const handle=guest ? user.displayName || chosenName || 'Reader' : claims.email?.split('@')[0];
+      const handle=guest ? guestName(user) : claims.email?.split('@')[0];
       if (!current(s) || !handle || !(guest || claims.email_verified && provider==='google.com'))return;
+      const id=await identify(api,user);
+      if (!current(s)) return;
       // Before the new rules are published this path is inaccessible. Use
       // the existing reader until permission is available, then switch once.
       try {
-        await db.get(db.child(root,'readerProgressKeys/'+user.uid));
+        await db.get(db.child(root,'readerProgressKeys/'+id));
       } catch {
         if (!current(s)) return;
-        use(s,user.uid);
+        use(s,id);
         // Capture a verified handle for the admin's later migration even if
         // this reader leaves before the new rules are published.
         if (!guest && !s.legacyAttempted) {
@@ -108,8 +120,8 @@ function watchAccount(api) {
         return;
       }
       if (!current(s)) return;
-      if (!s.key || s.key===user.uid) {
-        const key=await moveProgress(api,user,user.uid,handle);
+      if (!s.key || s.key===id) {
+        const key=await moveProgress(api,user,id,handle);
         if (!current(s)) return;
         use(s,key);
         warning('identityStatus',false);
@@ -122,7 +134,7 @@ function watchAccount(api) {
       s.done=true;
     } catch {
       if (!current(s)) return;
-      warning(s.key && s.key!==user.uid ? 'indexStatus' : 'identityStatus',true);
+      warning(s.key && s.key!==readerId(user) ? 'indexStatus' : 'identityStatus',true);
       retry(s);
     } finally {s.busy=false}
   }
@@ -186,6 +198,8 @@ function watchAccess(api) {
         await db.get(claim).then(saved=>{if(saved.val()!==user.uid)throw 0}).catch(()=>db.set(claim,user.uid)).catch(()=>{});
         if (!current()) return;
       }
+      if (guest) await identify(api,user);
+      if (!current()) return;
       // Each account has its own rule-gated probe, including on direct visits.
       const features=await db.get(db.child(root,'readerPermissions/features')).then(()=>true,()=>false);
       if (!current()) return;

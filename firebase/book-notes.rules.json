@@ -8,16 +8,16 @@
     "bookReaderNotes": {
       "$book": {
         "$chapter": {
-          ".read": "auth != null && ((query.orderByChild === 'uid' && query.equalTo === auth.uid) || root.child('readerAdmin').val() === auth.uid)",
+          ".read": "auth != null && ((query.orderByChild === 'uid' && query.equalTo !== null && (query.equalTo === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && query.equalTo === root.child('usernameSessions').child(auth.uid).val()))) || root.child('readerAdmin').val() === auth.uid)",
           ".indexOn": [
             "uid"
           ],
           "$note": {
-            ".read": "auth != null && (data.child('uid').val() === auth.uid || root.child('readerAdmin').val() === auth.uid)",
-            ".write": "auth != null && ((data.exists() && (data.child('uid').val() === auth.uid || root.child('readerAdmin').val() === auth.uid)) || (!data.exists() && newData.child('uid').val() === auth.uid && ((auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true) || auth.token.firebase.sign_in_provider === 'anonymous')))",
+            ".read": "auth != null && data.exists() && ((data.child('uid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && data.child('uid').val() === root.child('usernameSessions').child(auth.uid).val())) || root.child('readerAdmin').val() === auth.uid)",
+            ".write": "auth != null && ((data.exists() && ((data.child('uid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && data.child('uid').val() === root.child('usernameSessions').child(auth.uid).val())) || root.child('readerAdmin').val() === auth.uid)) || (!data.exists() && newData.child('uid').isString() && (newData.child('uid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && newData.child('uid').val() === root.child('usernameSessions').child(auth.uid).val())) && ((auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true) || auth.token.firebase.sign_in_provider === 'anonymous')))",
             ".validate": "newData.hasChildren(['uid','text','excerpt','created'])",
             "uid": {
-              ".validate": "(!data.exists() && newData.val() === auth.uid) || (data.exists() && newData.val() === data.val())"
+              ".validate": "(!data.exists() && (newData.val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && newData.val() === root.child('usernameSessions').child(auth.uid).val()))) || (data.exists() && newData.val() === data.val())"
             },
             "text": {
               ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 2000"
@@ -44,8 +44,8 @@
     "readerProgress": {
       ".read": "auth != null && root.child('readerAdmin').val() === auth.uid",
       "$key": {
-        ".read": "auth != null && (data.child('ownerUid').val() === auth.uid || (!data.child('ownerUid').exists() && $key === auth.uid))",
-        ".write": "auth != null && ((data.child('ownerUid').val() === auth.uid && newData.child('ownerUid').val() === auth.uid && newData.child('handle').val() === data.child('handle').val()) || (!data.exists() && newData.child('ownerUid').val() === auth.uid && ((auth.token.firebase.sign_in_provider === 'anonymous' && newData.child('handle').val().matches(/^[A-Za-z0-9_-]{2,24}$/)) || (auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email.beginsWith(newData.child('handle').val() + '@')))) || (!data.exists() && root.child('readerAdmin').val() === auth.uid && root.child('readerProgress').child(newData.child('ownerUid').val()).child('handle').val() === newData.child('handle').val() && !root.child('readerProgress').child(newData.child('ownerUid').val()).child('ownerUid').exists()) || (data.exists() && !data.child('ownerUid').exists() && !newData.exists() && ($key === auth.uid || root.child('readerAdmin').val() === auth.uid) && root.child('readerProgressKeys').child($key).isString() && root.child('readerProgress').child(root.child('readerProgressKeys').child($key).val()).child('ownerUid').val() === $key))",
+        ".read": "auth != null && ((data.child('ownerUid').exists() && (data.child('ownerUid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && data.child('ownerUid').val() === root.child('usernameSessions').child(auth.uid).val()))) || (!data.child('ownerUid').exists() && ($key === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && $key === root.child('usernameSessions').child(auth.uid).val()))))",
+        ".write": "auth != null && ((data.child('ownerUid').exists() && (data.child('ownerUid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && data.child('ownerUid').val() === root.child('usernameSessions').child(auth.uid).val())) && newData.child('ownerUid').val() === data.child('ownerUid').val() && newData.child('handle').val() === data.child('handle').val()) || (!data.exists() && ((auth.token.firebase.sign_in_provider === 'anonymous' && root.child('usernameSessions').child(auth.uid).exists() && newData.child('ownerUid').val() === root.child('usernameSessions').child(auth.uid).val() && 'name_' + newData.child('handle').val().toLowerCase() === newData.child('ownerUid').val()) || (newData.child('ownerUid').val() === auth.uid && auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true && auth.token.email.beginsWith(newData.child('handle').val() + '@')))) || (!data.exists() && root.child('readerAdmin').val() === auth.uid && root.child('readerProgress').child(newData.child('ownerUid').val()).child('handle').val() === newData.child('handle').val() && !root.child('readerProgress').child(newData.child('ownerUid').val()).child('ownerUid').exists()) || (data.exists() && !data.child('ownerUid').exists() && !newData.exists() && ($key === auth.uid || root.child('readerAdmin').val() === auth.uid) && root.child('readerProgressKeys').child($key).isString() && root.child('readerProgress').child(root.child('readerProgressKeys').child($key).val()).child('ownerUid').val() === $key))",
         ".validate": "newData.hasChildren(['handle','ownerUid']) && newData.child('ownerUid').isString() && newData.child('handle').isString() && newData.child('handle').val().length > 0 && !newData.child('handle').val().contains('@') && newData.parent().parent().child('readerProgressKeys').child(newData.child('ownerUid').val()).val() === $key && ($key === newData.child('handle').val().replace('%','%25').replace(',','%2C').replace('.',',').replace('#','%23').replace('$','%24').replace('[','%5B').replace(']','%5D').replace('/','%2F').replace('~','%7E') || ($key.beginsWith(newData.child('handle').val().replace('%','%25').replace(',','%2C').replace('.',',').replace('#','%23').replace('$','%24').replace('[','%5B').replace(']','%5D').replace('/','%2F').replace('~','%7E') + '~') && $key.matches(/.*~[0-9]+$/)))",
         "ownerUid": {
           ".validate": "newData.isString()"
@@ -155,8 +155,8 @@
     },
     "readerProgressKeys": {
       "$uid": {
-        ".read": "auth != null && (auth.uid === $uid || root.child('readerAdmin').val() === auth.uid)",
-        ".write": "auth != null && !data.exists() && newData.isString() && (auth.uid === $uid || root.child('readerAdmin').val() === auth.uid)",
+        ".read": "auth != null && ($uid === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && $uid === root.child('usernameSessions').child(auth.uid).val()) || root.child('readerAdmin').val() === auth.uid)",
+        ".write": "auth != null && !data.exists() && newData.isString() && ($uid === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && $uid === root.child('usernameSessions').child(auth.uid).val()) || root.child('readerAdmin').val() === auth.uid)",
         ".validate": "newData.val() !== $uid && newData.val().matches(/^[^.#$\\[\\]\\/]+$/) && newData.parent().parent().child('readerProgress').child(newData.val()).child('ownerUid').val() === $uid"
       }
     },
@@ -187,7 +187,7 @@
         "at"
       ],
       "$event": {
-        ".write": "auth != null && ((!data.exists() && newData.child('uid').val() === auth.uid && ((auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true) || auth.token.firebase.sign_in_provider === 'anonymous') && root.child('readerAdmin').val() !== auth.uid && root.child('readerTestAccounts').child(auth.uid).val() !== true && $event.matches(/^[-_a-zA-Z0-9]{20}$/)) || (!newData.exists() && root.child('readerAdmin').val() === auth.uid && data.child('at').val() < now - 7776000000))",
+        ".write": "auth != null && ((!data.exists() && (newData.child('uid').val() === auth.uid || (root.child('usernameSessions').child(auth.uid).exists() && newData.child('uid').val() === root.child('usernameSessions').child(auth.uid).val())) && ((auth.token.firebase.sign_in_provider === 'google.com' && auth.token.email_verified === true) || auth.token.firebase.sign_in_provider === 'anonymous') && root.child('readerAdmin').val() !== auth.uid && root.child('readerTestAccounts').child(newData.child('uid').val()).val() !== true && $event.matches(/^[-_a-zA-Z0-9]{20}$/)) || (!newData.exists() && root.child('readerAdmin').val() === auth.uid && data.child('at').val() < now - 7776000000))",
         ".validate": "newData.hasChildren(['uid', 'book', 'chapter', 'revision', 'mode', 'at', 'ms', 'to', 'total', 'session', 'from', 'next']) && newData.child('from').val() <= newData.child('to').val() && newData.child('to').val() <= newData.child('total').val() && ((newData.child('mode').val() === 'audio' && newData.child('to').val() - newData.child('from').val() <= newData.child('ms').val() * 2 + 500) || (newData.child('mode').val() !== 'audio' && newData.child('total').val() <= 1000000 && newData.child('from').val() > 0)) && ((newData.child('ms').val() > 0 && (newData.child('mode').val() === 'text' || newData.child('mode').val() === 'audio')) || (newData.child('ms').val() === 0 && (newData.child('mode').val() === 'finished' || newData.child('mode').val() === 'bookmark')))",
         "uid": {
           ".validate": "newData.isString()"
@@ -232,6 +232,13 @@
     },
     "readerTestAccounts": {
       ".read": "auth != null && root.child('readerAdmin').val() === auth.uid"
+    },
+    "usernameSessions": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid && auth.token.firebase.sign_in_provider === 'anonymous'",
+        ".validate": "newData.isString() && newData.val().matches(/^name_[a-z0-9_-]{2,24}$/)"
+      }
     }
   }
 }

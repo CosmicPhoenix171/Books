@@ -29,16 +29,16 @@
 <link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=8"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
 <script type="module">
   // Start restoring the session before the reader splits the chapter into passages.
-  import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=4";
+  import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=5";
   openAccount().catch(()=>{}); // The chapter script handles errors and retry.
 </script>
-<link rel="modulepreload" href="{{ '/assets/shared-notes.js' | relative_url }}?v=7">
-<link rel="modulepreload" href="{{ '/assets/progress.js' | relative_url }}?v=11">
+<link rel="modulepreload" href="{{ '/assets/shared-notes.js' | relative_url }}?v=8">
+<link rel="modulepreload" href="{{ '/assets/progress.js' | relative_url }}?v=12">
 {% assign reader_modules = 'app,auth,database' | split: ',' %}
 {% for sdk_file in reader_modules %}<link rel="modulepreload" crossorigin="anonymous" href="https://www.gstatic.com/firebasejs/11.10.0/firebase-{{ sdk_file }}.js">
 {% endfor %}
 <style>
-#googleLogin[hidden],#linkGoogle[hidden],#signinGate[hidden],#chapterOpening[hidden]{display:none!important}
+#googleLogin[hidden],#signinGate[hidden],#chapterOpening[hidden]{display:none!important}
 /* Keep the same book heading in place while Firebase restores the session. */
 body.session-pending .layout{display:block}
 body.session-pending .layout>:not(.main),
@@ -48,11 +48,11 @@ body.session-pending .intro .toolbar{display:none!important}
 </style>
 </head><body class="auth-required session-pending">
 <header class="top"><div class="brand"><a class="studio-home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/brand.svg' | relative_url }}" alt="">STELLAR VAIL</a> {{ book_name | escape }} <span>/ Reading Studio</span></div>
-<nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a><a id="adminAnalytics" href="{{ '/analytics/' | relative_url }}" hidden style="display:none"{% if page.url == '/analytics/' %} aria-current="page"{% endif %}>Analytics</a></nav><div class="account-tools"><details class="reader-settings"><summary>Settings</summary><div class="reader-settings-menu"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"><label for="readerTheme">Page color</label><select id="readerTheme"><option value="cosmic">Cosmic</option><option value="night">Night</option><option value="paper">Paper</option></select><label id="followSetting" hidden><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div></details><button id="resumeLatest" class="btn small" hidden>Go to bookmark</button><button id="linkGoogle" class="btn small" type="button" hidden>Add Google</button><button id="googleLogin" class="btn small" hidden disabled></button><span id="syncStatus" role="status"></span></div></header>
+<nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a><a id="adminAnalytics" href="{{ '/analytics/' | relative_url }}" hidden style="display:none"{% if page.url == '/analytics/' %} aria-current="page"{% endif %}>Analytics</a></nav><div class="account-tools"><details class="reader-settings"><summary>Settings</summary><div class="reader-settings-menu"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"><label for="readerTheme">Page color</label><select id="readerTheme"><option value="cosmic">Cosmic</option><option value="night">Night</option><option value="paper">Paper</option></select><label id="followSetting" hidden><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div></details><button id="resumeLatest" class="btn small" hidden>Go to bookmark</button><button id="googleLogin" class="btn small" hidden disabled></button><span id="syncStatus" role="status"></span></div></header>
 <noscript>Enable JavaScript to open the reader.</noscript>
-<section class="signin-gate" id="signinGate" hidden role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Pick a username, or use Google. No password needed.</p>
-<form id="usernameLogin" class="username-login"><label for="usernameInput">Username</label><div><input id="usernameInput" type="text" autocomplete="nickname" autocapitalize="none" spellcheck="false" maxlength="24" required aria-describedby="usernameHelp usernameStatus"><button class="btn primary" type="submit">Start reading</button></div><p id="usernameHelp">This works on this device. You can add Google later and keep everything.</p><p id="usernameStatus" role="status"></p></form>
-<button id="googleGate" class="btn" type="button">Sign in with Google</button><p>Google keeps your place on every device.</p>
+<section class="signin-gate" id="signinGate" hidden role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Use a username or Google. Both save your place and notes on every device.</p>
+<form id="usernameLogin" class="username-login"><label for="usernameInput">Username</label><div><input id="usernameInput" type="text" autocomplete="nickname" autocapitalize="none" spellcheck="false" maxlength="24" required aria-describedby="usernameHelp usernameStatus"><button class="btn primary" type="submit">Start reading</button></div><p id="usernameHelp">No password. Anyone who types this name can open its place and notes, so pick one that is hard to guess.</p><p id="usernameStatus" role="status"></p></form>
+<button id="googleGate" class="btn" type="button">Sign in with Google</button>
 <p class="signin-privacy">The author can see your username (for Google, the part before @), notes, bookmarks, and what you read or listen to and for how long.</p></section>
 <div class="layout"><main class="main"><section class="chapter-updates" id="chapterUpdates" hidden aria-live="polite">
 <div class="chapter-updates-copy"><strong id="chapterUpdatesTitle">Chapter update</strong><span id="chapterUpdatesSummary"></span></div>
@@ -79,7 +79,7 @@ body.session-pending .intro .toolbar{display:none!important}
 <nav class="studio-navigation" aria-label="Chapter navigation">{% if prev %}<a href="{{ prev.url | relative_url }}">← Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next →</a>{% endif %}</nav></main>
 <div class="notes-drawer" id="notesDrawer" aria-hidden="true"><aside class="side" id="notesPanel" aria-label="Revision notes"><div class="drawer-head"><h2>Revision notes</h2><button class="drawer-close" id="closeNotes" type="button" aria-label="Close notes">×</button></div><div class="sectionhead"><span class="eyebrow" id="count">0 notes</span></div>
 <div id="chosen" class="hint" aria-live="polite"></div>
-<p class="hint">Only you and the author can view, edit or delete your notes.</p>
+<p class="hint">Only you and the author can view, edit or delete your notes. If you use a username, so can anyone who types it.</p>
 <label for="noteText">Your comment or requested change</label><textarea id="noteText" placeholder="Example: Make this dialogue more natural; slow down the tension here..."></textarea>
 <div class="toolbar"><button class="btn primary" id="publishNote" disabled>Post note</button><button class="btn" id="playSelection" hidden>▶ Read selection</button><button class="btn" id="clearSelection">Clear selection</button></div>
 <p id="publicStatus" role="status">Loading notes…</p><button class="btn" id="retryNotes" hidden>Retry loading notes</button><div id="publicNotes"></div>
@@ -87,4 +87,4 @@ body.session-pending .intro .toolbar{display:none!important}
 
 <div class="chapter-update-drawer" id="chapterUpdateDrawer" aria-hidden="true"><aside class="side" aria-label="Chapter changes"><div class="drawer-head"><h2 id="chapterUpdateHeading">Chapter changes</h2><button class="drawer-close" id="closeChapterUpdate" type="button" aria-label="Close chapter changes">×</button></div><p class="status" id="chapterUpdateMeta"></p><label class="chapter-highlight-setting"><input id="highlightChapterChanges" type="checkbox" checked> Highlight changed lines in the chapter</label><ol class="chapter-change-list" id="chapterChangeList"></ol></aside></div>
 
-<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=15" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=7"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=11"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>
+<script src="{{ '/assets/reader-studio.js' | relative_url }}?v=15" defer></script><script type="module" src="{{ '/assets/shared-notes.js' | relative_url }}?v=8"></script><script type="module" src="{{ '/assets/progress.js' | relative_url }}?v=12"></script><script type="module" src="{{ '/assets/chapter-updates.js' | relative_url }}?v=2"></script></body></html>
