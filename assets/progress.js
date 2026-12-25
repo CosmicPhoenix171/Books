@@ -42,12 +42,34 @@ async function reviewPassage(owner){
   if(params.has('notes'))el('notesJump').click();
 }
 let stopProgressWatch=()=>{};
-document.body.classList.add('auth-required');
-const signinGate=el('signinGate');
-function setReadingAccess(allowed){
-  document.body.classList.toggle('auth-required',!allowed);
-  if(signinGate)signinGate.hidden=allowed;
+const signinGate=el('signinGate'),opening=el('chapterOpening');
+let leaving=false,slowTimer,openingTimer;
+window.addEventListener('pagehide',()=>{leaving=true},{capture:true});
+window.addEventListener('pageshow',()=>{leaving=false},{capture:true});
+function readingState(state,user){
+  const pending=state==='opening';
+  document.body.classList.toggle('auth-required',state!=='reading');
+  document.body.classList.toggle('session-pending',pending);
+  signinGate.hidden=state!=='guest';
+  opening.hidden=!pending;
+  login.hidden=pending;
+  login.disabled=pending;
+  login.textContent=pending?'':user?'Sign out':'Sign in with Google';
+  if(!pending){clearTimeout(slowTimer);clearTimeout(openingTimer)}
 }
+function unavailable(){
+  clearTimeout(openingTimer);clearTimeout(slowTimer);
+  if(opening.hidden || leaving)return;
+  opening.querySelector('.status').textContent='Could not open the reader yet.';
+  const retry=document.createElement('button');
+  retry.className='btn small';
+  retry.textContent='Retry';
+  retry.onclick=()=>location.reload();
+  opening.querySelector('button')?.remove();
+  opening.append(retry);
+}
+openingTimer=setTimeout(()=>{opening.querySelector('.status').textContent='Opening chapter…'},700);
+slowTimer=setTimeout(unavailable,15000);
 const progressTime=p=>Number(p?.updatedAt)||0;
 function save(){
   const p = window.readerPosition?.snapshot(!features);
@@ -64,9 +86,12 @@ function save(){
   });
 }
 // Silent reading has its own position so scrolling never moves a bookmark.
-let manualUntil = 0, viewPending = false, viewTimer;
+let manualUntil = 0, viewPending = false, viewTimer, pendingBookmark=false, interacted=false;
 function manualScroll() {
-  if (ready && !document.body.classList.contains('notes-open')) manualUntil = Date.now()+1500;
+  if (!document.body.classList.contains('auth-required') && !document.body.classList.contains('notes-open')) {
+    interacted=true;
+    manualUntil=Date.now()+1500;
+  }
 }
 window.addEventListener('wheel',manualScroll,{passive:true});
 window.addEventListener('touchmove',manualScroll,{passive:true});
@@ -75,7 +100,7 @@ window.addEventListener('keydown',e=>{
 });
 window.addEventListener('pointerdown',e=>{if (e.clientX >= document.documentElement.clientWidth) manualScroll()});
 window.addEventListener('scroll',()=>{
-  if (!ready || Date.now()>manualUntil || window.readerPosition?.narrating()) return;
+  if (Date.now()>manualUntil || window.readerPosition?.narrating()) return;
   viewPending=true;
   clearTimeout(viewTimer);
   viewTimer=setTimeout(saveView,900);
@@ -103,14 +128,18 @@ audio.addEventListener('timeupdate',()=>{if(ready&&!audio.paused){viewPending=fa
 audio.addEventListener('pause',save);
 setInterval(()=>{if(ready && window.readerPosition?.narrating())dirty=true;save()},5000);
 document.addEventListener('visibilitychange',()=>{if(document.hidden){saveView();save()}});
-document.addEventListener('reader-progress-changed',()=>{
-  if(!ready)return;
+document.addEventListener('reader-progress-changed',saveBookmark);
+function saveBookmark(){
+  if(review || document.body.classList.contains('auth-required'))return;
+  interacted=true;
+  if(!ready){pendingBookmark=true;return}
+  pendingBookmark=false;
   viewPending=false;
   if(!features){dirty=true;save();return}
   const pos=window.readerPosition.bookmark(),owner=account;
   if(pos)db.set(db.child(ref,'bookmarks/'+chapter),{...pos,updatedAt:db.serverTimestamp()})
     .catch(()=>{if(owner===account)status.textContent='Bookmark saved on this device only.'});
-});
+}
 resume.onclick=()=>{
   if(!ready)return;
   if(window.readerPosition.bookmark())el('restore').click();
@@ -133,36 +162,47 @@ login.disabled=true;
 open().then(api=>{
   const {auth,db:database,authSDK}=api;
   db=database;
-  login.disabled=false;
   login.onclick=async()=>{
     try{
       if(auth.currentUser){saveView();save();await authSDK.signOut(auth)}
       else await authSDK.signInWithPopup(auth,new authSDK.GoogleAuthProvider());
     }catch(e){status.textContent='Google sign-in could not finish ('+e.code+').'}
   };
-  let generation=0;
+  let generation=0,studioUser=null;
   api.onAccess(async access=>{
     const {user,admin,checking}=access;
-    if(checking && user===account)return;
+    if(checking && user && user===account)return;
     if(!checking && account && user===account && features===access.features && admin===root.hasAttribute('data-admin'))return;
     const id=++generation;
     stopActivity();stopKey();stopProgressWatch();
     otherPlace=null;
     stopKey=stopActivity=stopProgressWatch=()=>{};
     account=null;ready=dirty=false;last=saved=ref=null;
-    clearTimeout(viewTimer);
-    viewPending=false;manualUntil=0;
+
     resume.hidden=true;
     delete root.dataset.analyticsEnabled;
     root.toggleAttribute('data-admin',admin);
     el('reviewStatus').hidden=true;
-    const allowed=!checking && user?.providerData.some(p=>p.providerId==='google.com') && (!review||admin);
-    window.readerPosition.account(allowed?user.uid:null);
-    setReadingAccess(!!allowed);
-    login.textContent=user?'Sign out':'Sign in with Google';
-    loadNotes(api,allowed?user:null);
-    status.textContent=checking?'Checking account…':review&&!allowed?'Admin access required.':'';
-    if(!allowed)return;
+    // A restored Firebase Google session is enough for ordinary chapters.
+    // Analytics and review links still wait for their database permissions.
+    const google=user?.providerData.some(p=>p.providerId==='google.com');
+    const allowed=google && (!review || admin);
+    const nextUser=allowed?user:null;
+    if(studioUser!==nextUser){
+      studioUser=nextUser;
+      clearTimeout(viewTimer);
+      pendingBookmark=viewPending=interacted=false;manualUntil=0;
+      window.readerPosition.account(studioUser?.uid||null);
+      loadNotes(api,studioUser);
+    }
+    if(leaving || (checking && !allowed)){
+      readingState('opening');
+      status.textContent='';
+      return;
+    }
+    readingState(allowed?'reading':user?'restricted':'guest',user);
+    status.textContent=!allowed&&user?'This account does not have access.':'';
+    if(!allowed || checking)return;
     account=user;
     features=access.features;
     if(features)root.dataset.analyticsEnabled='1';
@@ -185,20 +225,22 @@ open().then(api=>{
         const bookmark=state?.bookmarks?.[chapter];
         const studio=window.readerPosition;
         const local=studio.snapshot(!features);
-        if(bookmark && progressTime(bookmark)>=progressTime(studio.bookmark()))studio.setBookmark(bookmark);
+        if(!pendingBookmark && bookmark && progressTime(bookmark)>=progressTime(studio.bookmark()))studio.setBookmark(bookmark);
         const newer=progressTime(local)>progressTime(remote);
         saved=newer?local:remote;
-        if(remote && !newer && (!ready||progressTime(remote)>progressTime(local)) && !studio.narrating()){
-          studio.restore(remote,!ready && String(state.latest)===chapter);
+        if(remote && !pendingBookmark && !newer && (!ready||progressTime(remote)>progressTime(local)) && !studio.narrating()){
+          studio.restore(remote,!ready && !interacted && String(state.latest)===chapter);
         }
         showSaved(state);
         if(!ready && location.hash==='#bookmark' && studio.bookmark())el('restore').click();
         if(!ready){
           ready=true;
-          status.textContent='Signed in. Progress sync is on.';
+          status.textContent='Progress sync is on.';
+          if(pendingBookmark)saveBookmark();
+          if(viewPending)saveView();
           if(newer){dirty=true;save()}
         }
       },()=>{if(current()){ready=false;status.textContent='Could not sync saved progress.'}});
     });
   });
-}).catch(()=>{login.disabled=true;status.textContent='Google sign-in is unavailable.'});
+}).catch(unavailable);
