@@ -26,7 +26,7 @@
 {% assign cover = page.image %}{% if page.book == 'atherien' %}{% assign cover = '/assets/covers/atherien.webp' %}{% endif %}
 {% if cover %}<meta property="og:image" content="{{ cover | absolute_url }}">{% endif %}
 <link rel="icon" href="{{ '/assets/brand.svg' | relative_url }}" type="image/svg+xml">
-<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=8"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
+<link rel="stylesheet" href="{{ '/assets/reader-studio.css' | relative_url }}?v=9"><link rel="stylesheet" href="{{ '/assets/studio.css' | relative_url }}?v=heart-only">
 <script type="module">
   // Start restoring the session before the reader splits the chapter into passages.
   import {openAccount} from "{{ '/assets/reader-account.js' | relative_url }}?v=5";
@@ -51,9 +51,9 @@ body.session-pending .intro .toolbar{display:none!important}
 <nav aria-label="Chapters" style="display:flex;gap:14px;flex-wrap:wrap">{% if prev %}<a href="{{ prev.url | relative_url }}">Previous</a>{% elsif page.prev_url %}<a href="{{ page.prev_url | relative_url }}">Previous</a>{% endif %}<a href="{{ book_url | relative_url }}">All chapters</a>{% if next %}<a href="{{ next.url | relative_url }}">Next</a>{% elsif page.next_url %}<a href="{{ page.next_url | relative_url }}">Next</a>{% endif %}<a href="{{ '/' | relative_url }}">All books</a><a id="adminAnalytics" href="{{ '/analytics/' | relative_url }}" hidden style="display:none"{% if page.url == '/analytics/' %} aria-current="page"{% endif %}>Analytics</a></nav><div class="account-tools"><details class="reader-settings"><summary>Settings</summary><div class="reader-settings-menu"><label for="fontSize">Text size <span id="fontLabel">19px</span></label><input id="fontSize" type="range" min="16" max="25" value="19" step="1"><label for="readerTheme">Page color</label><select id="readerTheme"><option value="cosmic">Cosmic</option><option value="night">Night</option><option value="paper">Paper</option></select><label id="followSetting" hidden><input id="autoScroll" type="checkbox" checked> Follow narration as it reads</label></div></details><button id="resumeLatest" class="btn small" hidden>Go to bookmark</button><button id="googleLogin" class="btn small" hidden disabled></button><span id="syncStatus" role="status"></span></div></header>
 <noscript>Enable JavaScript to open the reader.</noscript>
 <section class="signin-gate" id="signinGate" hidden role="dialog" aria-labelledby="signinGateTitle"><h1 id="signinGateTitle">Sign in to read</h1><p>Use a username or Google. Both save your place and notes on every device.</p>
-<form id="usernameLogin" class="username-login"><label for="usernameInput">Username</label><div><input id="usernameInput" type="text" autocomplete="nickname" autocapitalize="none" spellcheck="false" maxlength="24" required aria-describedby="usernameHelp usernameStatus"><button class="btn primary" type="submit">Start reading</button></div><p id="usernameHelp">No password. Anyone who types this name can open its place and notes, so pick one that is hard to guess.</p><p id="usernameStatus" role="status"></p></form>
-<button id="googleGate" class="btn" type="button">Sign in with Google</button>
-<p class="signin-privacy">The author can see your username (for Google, the part before @), notes, bookmarks, and what you read or listen to and for how long.</p></section>
+<form id="usernameLogin" class="username-login"><label for="usernameInput">Username</label><div><input id="usernameInput" type="text" autocomplete="nickname" autocapitalize="none" spellcheck="false" maxlength="24" required aria-describedby="usernameStatus"><button class="btn primary" type="submit">Start reading</button></div><p id="usernameStatus" role="status"></p></form>
+<p class="signin-or">OR</p>
+<button id="googleGate" class="btn" type="button">Sign in with Google</button></section>
 <div class="layout"><main class="main"><section class="chapter-updates" id="chapterUpdates" hidden aria-live="polite">
 <div class="chapter-updates-copy"><strong id="chapterUpdatesTitle">Chapter update</strong><span id="chapterUpdatesSummary"></span></div>
 <button class="btn small" id="chapterUpdatesView" type="button">View changes</button>
