@@ -5,6 +5,7 @@ chapter_number: 15
 book: atherien
 permalink: /atherien/chapter-15/
 prev_url: /atherien/chapter-14/
+next_url: /atherien/chapter-16/
 ---
 
 By the time I made it to the kitchen, Emma already had a plan.
