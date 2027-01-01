@@ -5,6 +5,7 @@ chapter_number: 14
 book: atherien
 permalink: /atherien/chapter-14/
 prev_url: /atherien/chapter-13/
+next_url: /atherien/chapter-15/
 ---
 
 “Okay!” Emma clapped her hands together. “Try to knock me down.”
@@ -495,7 +496,7 @@ Emma giggled, then squirmed and tugged at something under her shirt. “This str
 
 “You never said you were sorry,” I told him.
 
-Lucas sat back up. His ears were bright red. “I'm sorry,” he told his plate. “I'm sorry I panicked. I'm sorry I know what's in that drawer. Can we please go back to the part where I shot a guy in the face?”
+Lucas sat back up. His ears were bright red. “I'm sorry,” he said, shifting on his stool and staring down at his plate. “I'm sorry I panicked. I'm sorry I know what's in that drawer. Can we please go back to the part where I shot a guy in the face?”
 
 “A paper guy,” Emma said, patting him on the back.
 
@@ -559,7 +560,7 @@ The Mana Vamp had picked me out of an entire cafeteria. I dried the plate a litt
 
 “Marshal,” Merlin said from somewhere overhead. “The precinct would like to know, for the fifth time today, when you plan on coming back to work.”
 
-“Tell 'em I am workin',” Clayton told him. He glanced at me. “I'll be out lookin' for Dorian soon as your mama gets here. And I got business over at that school of yours anyway. You'll see me around.”
+“Tell 'em I am workin',” Clayton told him. He glanced at me. “I'll be out lookin' for Dorian first thing tomorrow. And I got business over at that school of yours anyway. You'll see me around.”
 
 “So now I'll have a cowboy following me to biology.” I put the plate on the stack without looking at it. “I have rent due in two weeks. There's a basket of laundry on my floor that I was actually going to fold this time.” My voice was climbing, and I couldn't seem to get it back down. “When do I get my normal life back?”
 
